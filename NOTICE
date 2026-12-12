@@ -1,0 +1,14 @@
+GrantPilot
+Copyright (c) 2026 GrantPilot contributors
+
+The source code is licensed under the MIT License (see LICENSE).
+
+Third-party content (not covered by the MIT License)
+
+backend/catalogue/snapshots/ and the French quotes in backend/catalogue/ are
+extracts of official publications, reproduced for verification with their
+source URL and capture date:
+  - Service-Public / DILA and entreprises.gouv.fr: Licence Ouverte / Etalab 2.0
+  - European Commission (eic.ec.europa.eu): CC BY 4.0, (c) European Union
+  - Initiative France and La French Tech: short quotations only, with source;
+    their full texts are not redistributed (see sources.json "reuse_note").

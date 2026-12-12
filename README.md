@@ -127,7 +127,7 @@ Official texts are quoted for verification with their source.
 
 ## Licence and source texts
 
-Code: [MIT](LICENSE). Source texts are not covered by the MIT licence:
+Code: [MIT](LICENSE). Source texts are not covered by the MIT licence (see [NOTICE](NOTICE)):
 
 - Service-Public / DILA and entreprises.gouv.fr: reused under the Licence Ouverte / Etalab 2.0.
 - European Commission: CC BY 4.0.
