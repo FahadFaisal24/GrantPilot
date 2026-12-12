@@ -80,7 +80,7 @@ GrantPilot was built by a solo developer **with AI assistance**:
 
 | Tool | Provider | Model | Plan | Used for |
 |---|---|---|---|---|
-| Claude Code (VS Code extension) | Anthropic | Claude Opus 5.5 | Claude Pro (paid individual subscription) | code generation, tests, catalogue curation specs, documentation, review of official sources |
+| Claude Code (VS Code extension) | Anthropic | Claude Opus 5.5 | Claude Free | code generation, tests, catalogue curation specs, documentation, review of official sources |
 | GroqCloud | Groq | gpt-oss-120b | Free | first-pass extraction of rules from official pages (section 2) |
 
 The coding assistant used no secrets: the Groq key lives only in `backend/.env` (gitignored) and was never
@@ -88,5 +88,5 @@ printed. Human decisions made during the build are in [HUMAN_JUDGMENT.md](HUMAN_
 
 **Runtime vs. development.** Everything GrantPilot runs uses free-tier, open-weight models: the Groq Free plan,
 Apache-2.0 weights, plus a no-AI mode. No paid API, paid fallback or paid dependency is involved, and judges need
-no account or key. The paid Claude Pro subscription was used only as a coding assistant during development. It is
-not part of the product, and no Anthropic API is called at runtime.
+no account or key. Claude (Free plan) was used only as a coding assistant during development. It is not part of
+the product, and no Anthropic API is called at runtime.
