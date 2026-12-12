@@ -1,0 +1,206 @@
+{
+  "id": "eic_accelerator",
+  "name": "EIC Accelerator (European Innovation Council)",
+  "scheme_scope": "EIC Accelerator grant / blended finance for start-ups and SMEs (Work Programme 2027).",
+  "funding_type": "equity_or_blended",
+  "summary_en": "EU funding for high-risk, high-potential innovations at TRL 6-8: grant up to EUR 2.5M and/or equity EUR 1-10M, with a 3-stage selection including a jury interview.",
+  "availability": "open",
+  "availability_quote": "Short proposals, which may be submitted at any time, will be evaluated remotely by EIC expert evaluators.",
+  "deadline_iso": null,
+  "deadline_quote": null,
+  "amount_quote": "Grant component up to EUR 2.5M for innovation activities (TRL 6 to 8)",
+  "benefit_en": "Grant component up to EUR 2.5M (TRL 6-8) and/or investment of EUR 1M-10M (TRL 6-9).",
+  "verification_state": "source_verified",
+  "sources": [
+    {
+      "source_id": "eic_accelerator_page",
+      "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
+      "authority": "European Innovation Council (European Commission)",
+      "retrieved_at": "2026-12-08T20:50:05+00:00",
+      "text_sha256": "1785b992354f26560ff827490f7b1d02fb230f7d99ebee4b29c85fdbbdf39648",
+      "capture": "automated_fetch",
+      "available": true,
+      "access_note": null,
+      "page_verified_date_quote": "5 November 2026"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "eic_accelerator.sme_established_eu",
+      "programme_id": "eic_accelerator",
+      "description_en": "SME established in an EU Member State or Horizon Europe Associated Country.",
+      "category": "applicant",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "member_state_eu_or_associated",
+          "operator": "is_true",
+          "value_number": null,
+          "value_text": null,
+          "value_date": null
+        },
+        {
+          "field": "employees",
+          "operator": "lt",
+          "value_number": 250.0,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "EIC Accelerator grant / blended finance for start-ups and SMEs (Work Programme 2027).",
+      "group_id": "applicant",
+      "group_logic": "any",
+      "group_label": "Applicant type: established SME OR person intending to establish one",
+      "depends_on_programme": null,
+      "quote_fr": "SMEs established within a Member State or an Associated Country",
+      "source_id": "eic_accelerator_page",
+      "source_text_sha256": "1785b992354f26560ff827490f7b1d02fb230f7d99ebee4b29c85fdbbdf39648",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Source is in English; 'quote_fr' holds the verbatim English text.",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "eic_accelerator.person_intending_sme",
+      "programme_id": "eic_accelerator",
+      "description_en": "Natural person from a Member State or Associated Country intending to establish an SME.",
+      "category": "applicant",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "company_not_yet_created",
+          "operator": "is_true",
+          "value_number": null,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "EIC Accelerator grant / blended finance for start-ups and SMEs (Work Programme 2027).",
+      "group_id": "applicant",
+      "group_logic": "any",
+      "group_label": "Applicant type: established SME OR person intending to establish one",
+      "depends_on_programme": null,
+      "quote_fr": "from a Member State or an Associated Country intending to establish an SME or small mid-cap",
+      "source_id": "eic_accelerator_page",
+      "source_text_sha256": "1785b992354f26560ff827490f7b1d02fb230f7d99ebee4b29c85fdbbdf39648",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Pre-creation founders may apply; the company must exist before contract signature.",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "eic_accelerator.trl_6_plus",
+      "programme_id": "eic_accelerator",
+      "description_en": "Innovation at technology readiness level 6 or higher.",
+      "category": "innovation",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "project_trl",
+          "operator": "gte",
+          "value_number": 6.0,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "EIC Accelerator grant / blended finance for start-ups and SMEs (Work Programme 2027).",
+      "group_id": null,
+      "group_logic": "all",
+      "group_label": null,
+      "depends_on_programme": null,
+      "quote_fr": "Develop and scaleup innovations with the potential to create or disrupt markets (TRL 6-8)",
+      "source_id": "eic_accelerator_page",
+      "source_text_sha256": "1785b992354f26560ff827490f7b1d02fb230f7d99ebee4b29c85fdbbdf39648",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "TRL 6-8 for the grant; investment can go to TRL 9, so only the lower bound is enforced. Typical pre-seed projects (TRL 3-5) fail here: an honest 'not yet' outcome.",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "eic_accelerator.market_creating",
+      "programme_id": "eic_accelerator",
+      "description_en": "Innovative, game-changing product, service or business model that could create new markets or disrupt existing ones.",
+      "category": "innovation",
+      "evaluation": "llm_assessed",
+      "conditions": [],
+      "scheme": "EIC Accelerator grant / blended finance for start-ups and SMEs (Work Programme 2027).",
+      "group_id": null,
+      "group_logic": "all",
+      "group_label": null,
+      "depends_on_programme": null,
+      "quote_fr": "have a innovative, game changing product, service or business model that could create new markets or disrupt existing ones in Europe and even worldwide",
+      "source_id": "eic_accelerator_page",
+      "source_text_sha256": "1785b992354f26560ff827490f7b1d02fb230f7d99ebee4b29c85fdbbdf39648",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Qualitative; judged from the project description.",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "eic_accelerator.scale_up_ambition",
+      "programme_id": "eic_accelerator",
+      "description_en": "Ambition and commitment to scale up.",
+      "category": "project",
+      "evaluation": "llm_assessed",
+      "conditions": [],
+      "scheme": "EIC Accelerator grant / blended finance for start-ups and SMEs (Work Programme 2027).",
+      "group_id": null,
+      "group_logic": "all",
+      "group_label": null,
+      "depends_on_programme": null,
+      "quote_fr": "have the ambition and commitment to scale up",
+      "source_id": "eic_accelerator_page",
+      "source_text_sha256": "1785b992354f26560ff827490f7b1d02fb230f7d99ebee4b29c85fdbbdf39648",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Qualitative.",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "eic_accelerator.jury_interview",
+      "programme_id": "eic_accelerator",
+      "description_en": "Selection ends with a face-to-face interview with the EIC jury.",
+      "category": "procedure",
+      "evaluation": "expert_review",
+      "conditions": [],
+      "scheme": "EIC Accelerator grant / blended finance for start-ups and SMEs (Work Programme 2027).",
+      "group_id": null,
+      "group_logic": "all",
+      "group_label": null,
+      "depends_on_programme": null,
+      "quote_fr": "Face to face interview with the EIC Jury",
+      "source_id": "eic_accelerator_page",
+      "source_text_sha256": "1785b992354f26560ff827490f7b1d02fb230f7d99ebee4b29c85fdbbdf39648",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Human selection step; never predicted.",
+      "reviewer_note": null,
+      "extraction_note": null
+    }
+  ],
+  "rejected_candidates": [],
+  "known_limitations": [
+    "Highly competitive; eligibility says nothing about selection odds.",
+    "Small mid-caps (up to 499 employees, equity-only) are not encoded.",
+    "Full proposals are batched on fixed cut-off dates published in the Work Programme."
+  ],
+  "key_dates": [],
+  "catalogue_version": 1,
+  "review_status": "curated",
+  "extraction": {
+    "model_calls": 2,
+    "cached_calls": 0,
+    "total_tokens": 5425,
+    "models": [
+      "openai/gpt-oss-120b"
+    ],
+    "llm_draft_requirements": 5,
+    "llm_draft_rejected_quotes": 0,
+    "draft_file": "drafts/eic_accelerator.json"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "id": "pret_honneur_initiative_france",
+  "name": "Prêt d'honneur Initiative France",
+  "scheme_scope": "Zero-interest personal honour loan granted by a local Initiative France association.",
+  "funding_type": "honour_loan",
+  "summary_en": "Zero-interest personal loan with no guarantee, granted to the founder by a local committee; strengthens equity and helps obtain bank loans.",
+  "availability": "rolling",
+  "availability_quote": null,
+  "deadline_iso": null,
+  "deadline_quote": null,
+  "amount_quote": "Notre prêt d’honneur à taux zéro est accessible à toutes et à tous, sans condition de ressources !",
+  "benefit_en": "Zero-interest personal loan, no guarantee, no means test. Amounts and terms are set by each local association (not published on this page).",
+  "verification_state": "source_verified",
+  "sources": [
+    {
+      "source_id": "pret_honneur_initiative",
+      "url": "https://www.initiative-france.fr/espace-info/entrepreneuriat/454-comment-obtenir-le-pret-d-honneur-a-taux-zero-d-initiative-france.html",
+      "authority": "Initiative France",
+      "retrieved_at": "2026-12-08T20:50:02+00:00",
+      "text_sha256": "3e9b2dd586a8aec8e3471c28d5cc07f87b2bf2427e037dcb72161a459b4fcdf5",
+      "capture": "automated_fetch",
+      "available": true,
+      "access_note": null,
+      "page_verified_date_quote": "Publié le 20 juin 2023"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "pret_honneur_initiative_france.has_project",
+      "programme_id": "pret_honneur_initiative_france",
+      "description_en": "Anyone with a business creation, takeover or development project, any sector.",
+      "category": "applicant",
+      "evaluation": "llm_assessed",
+      "conditions": [],
+      "scheme": "Zero-interest personal honour loan granted by a local Initiative France association.",
+      "group_id": null,
+      "group_logic": "all",
+      "group_label": null,
+      "depends_on_programme": null,
+      "quote_fr": "Toutes les personnes qui ont un projet de création, reprise et développement d’entreprise, tous secteurs confondus.",
+      "source_id": "pret_honneur_initiative",
+      "source_text_sha256": "3e9b2dd586a8aec8e3471c28d5cc07f87b2bf2427e037dcb72161a459b4fcdf5",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Broad; confirmed from the project description.",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "pret_honneur_initiative_france.business_plan",
+      "programme_id": "pret_honneur_initiative_france",
+      "description_en": "Have a well-advanced business plan (written project + financial forecast) before meeting an adviser.",
+      "category": "procedure",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "has_business_plan",
+          "operator": "is_true",
+          "value_number": null,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "Zero-interest personal honour loan granted by a local Initiative France association.",
+      "group_id": null,
+      "group_logic": "all",
+      "group_label": null,
+      "depends_on_programme": null,
+      "quote_fr": "Votre business plan bien avancé en poche, vous pouvez prendre rendez-vous avec un conseiller du réseau Initiative",
+      "source_id": "pret_honneur_initiative",
+      "source_text_sha256": "3e9b2dd586a8aec8e3471c28d5cc07f87b2bf2427e037dcb72161a459b4fcdf5",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Practical prerequisite; a missing plan becomes a gap-to-action item.",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "pret_honneur_initiative_france.local_association",
+      "programme_id": "pret_honneur_initiative_france",
+      "description_en": "Apply through one of the local Initiative associations.",
+      "category": "procedure",
+      "evaluation": "expert_review",
+      "conditions": [],
+      "scheme": "Zero-interest personal honour loan granted by a local Initiative France association.",
+      "group_id": null,
+      "group_logic": "all",
+      "group_label": null,
+      "depends_on_programme": null,
+      "quote_fr": "Pour faire une demande de prêt d’honneur, vous devez vous adresser à une des 206 associations locales du réseau Initiative.",
+      "source_id": "pret_honneur_initiative",
+      "source_text_sha256": "3e9b2dd586a8aec8e3471c28d5cc07f87b2bf2427e037dcb72161a459b4fcdf5",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Procedure; shown as next action.",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "pret_honneur_initiative_france.committee_decision",
+      "programme_id": "pret_honneur_initiative_france",
+      "description_en": "A local committee of business owners and bankers decides whether to grant the loan.",
+      "category": "procedure",
+      "evaluation": "expert_review",
+      "conditions": [],
+      "scheme": "Zero-interest personal honour loan granted by a local Initiative France association.",
+      "group_id": null,
+      "group_logic": "all",
+      "group_label": null,
+      "depends_on_programme": null,
+      "quote_fr": "Le comité d’agrément, c’est un groupe d’experts de votre territoire qui décide d’accorder (ou non) des prêts d’honneur à taux zéro.",
+      "source_id": "pret_honneur_initiative",
+      "source_text_sha256": "3e9b2dd586a8aec8e3471c28d5cc07f87b2bf2427e037dcb72161a459b4fcdf5",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Human decision outside GrantPilot's scope; never predicted.",
+      "reviewer_note": null,
+      "extraction_note": null
+    }
+  ],
+  "rejected_candidates": [],
+  "known_limitations": [
+    "Source is a 2023 national guidance article; local associations set their own amounts, terms and extra conditions.",
+    "Approval is a committee decision that cannot be predicted from eligibility criteria."
+  ],
+  "key_dates": [],
+  "catalogue_version": 1,
+  "review_status": "curated",
+  "extraction": {
+    "model_calls": 1,
+    "cached_calls": 0,
+    "total_tokens": 3118,
+    "models": [
+      "openai/gpt-oss-120b"
+    ],
+    "llm_draft_requirements": 2,
+    "llm_draft_rejected_quotes": 0,
+    "draft_file": "drafts/pret_honneur_initiative_france.json"
+  }
+}

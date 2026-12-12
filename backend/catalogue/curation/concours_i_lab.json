@@ -1,0 +1,30 @@
+{
+  "programme_id": "concours_i_lab",
+  "name": "Concours d'innovation i-Lab",
+  "scheme_scope": "i-Lab strand of the State innovation competition (deep-tech start-ups from public research).",
+  "funding_type": "competition",
+  "summary_en": "National competition rewarding deep-tech company creation projects built on public research results; winners receive grant funding and support.",
+  "benefit_en": "Grant and support for winners (amounts in the yearly rules, not available from an accessible official source).",
+  "availability": "unknown",
+  "default_source_id": "ilab_dge_page",
+  "page_verified_quote": {"ilab_dge_page": "Publié le : 30 Jul 2024"},
+  "known_limitations": [
+    "The current rules and deadlines are published on bpifrance.fr, which blocked our access (HTTP 403). Only a 2024 ministry overview was retrievable.",
+    "Without the rules, eligibility cannot be asserted beyond the programme's stated purpose: treat this as a lead to investigate, not an assessment."
+  ],
+  "groups": {},
+  "requirements": [
+    {"key": "deep_tech_from_research", "category": "innovation", "evaluation": "llm_assessed",
+     "description_en": "Highly innovative company creation project stemming from (public) cutting-edge French research.",
+     "quote_fr": "Le Concours d'innovation a pour objectif de soutenir et encourager la création et le développement d'entreprises fortement innovantes nées de la recherche de pointe française.",
+     "rationale": "Only purpose-level condition available from an accessible official source."},
+    {"key": "valorise_public_research", "category": "innovation", "evaluation": "llm_assessed",
+     "description_en": "Project valorises public research results through an innovative-technology company.",
+     "quote_fr": "Ce volet valorise les résultats de la recherche publique à travers la création d’entreprises à technologies innovantes depuis 1999.",
+     "rationale": "i-Lab-specific purpose statement."},
+    {"key": "check_current_rules", "category": "procedure", "evaluation": "expert_review",
+     "description_en": "Detailed eligibility, amounts and deadline must be checked in the current rules on Bpifrance's site.",
+     "quote_fr": "Il se décline en trois volets complémentaires : i-PhD, i-Lab et i-Nov.",
+     "rationale": "Explicit pointer that the authoritative rules are elsewhere."}
+  ]
+}

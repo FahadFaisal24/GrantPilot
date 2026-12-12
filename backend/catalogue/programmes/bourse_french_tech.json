@@ -1,0 +1,36 @@
+{
+  "id": "bourse_french_tech",
+  "name": "Bourse French Tech",
+  "scheme_scope": null,
+  "funding_type": null,
+  "summary_en": null,
+  "availability": "unknown",
+  "availability_quote": null,
+  "deadline_iso": null,
+  "deadline_quote": null,
+  "amount_quote": null,
+  "benefit_en": null,
+  "verification_state": "source_unverified",
+  "sources": [
+    {
+      "source_id": "bft_bpifrance",
+      "url": "https://www.bpifrance.fr/catalogue-offres/bourse-french-tech",
+      "authority": "Bpifrance",
+      "retrieved_at": null,
+      "text_sha256": null,
+      "capture": null,
+      "available": false,
+      "access_note": "bpifrance.fr returns HTTP 403 to automated clients (CloudFront), including robots.txt. Requires a browser-saved copy in catalogue/manual/.",
+      "page_verified_date_quote": null
+    }
+  ],
+  "requirements": [],
+  "rejected_candidates": [],
+  "known_limitations": [
+    "Official source could not be retrieved; no eligibility rules are asserted."
+  ],
+  "key_dates": [],
+  "catalogue_version": 1,
+  "review_status": "draft",
+  "extraction": {}
+}

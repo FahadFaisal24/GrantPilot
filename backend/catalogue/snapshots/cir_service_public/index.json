@@ -1,0 +1,24 @@
+{
+  "source": {
+    "id": "cir_service_public",
+    "programme_id": "cir",
+    "authority": "Service-Public (DILA)",
+    "kind": "html",
+    "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23533?lang=fr"
+  },
+  "versions": [
+    {
+      "version": 1,
+      "retrieved_at": "2026-12-08T20:49:50+00:00",
+      "last_checked_at": "2026-12-08T21:01:33+00:00",
+      "capture": "automated_fetch",
+      "final_url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23533?lang=fr",
+      "content_type": "text/html",
+      "raw_sha256": "263893db77f5960c157023d3630395e616dd22f2012be3cced1637fd5d538490",
+      "text_sha256": "db4a5bcfcfc63e395745f39741c324f8a75096b979d676ea19dc32b689fc20b7",
+      "text_chars": 14740,
+      "snapshot_file": "snapshots/cir_service_public/db4a5bcfcfc6.txt",
+      "previous_text_sha256": null
+    }
+  ]
+}

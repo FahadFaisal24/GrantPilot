@@ -1,0 +1,57 @@
+{
+  "programme_id": "french_tech_tremplin",
+  "name": "French Tech Tremplin (Incubation)",
+  "scheme_scope": "2026 Incubation call for entrepreneurs from under-represented backgrounds.",
+  "funding_type": "competition",
+  "summary_en": "Programme supporting founders from under-represented backgrounds (e.g. QPV or rural-revitalisation residents, social-benefit recipients) with funding and incubation.",
+  "benefit_en": "Grant and a year of incubation for selected founders (amount in the rules PDF; not machine-readable in our copy).",
+  "availability": "unknown",
+  "default_source_id": "ftt_reglement_2026",
+  "known_limitations": [
+    "Most pages of the 2026 rules PDF did not yield extractable text (likely image-based); only part of the eligibility criteria could be quoted.",
+    "Application window for the 2026 call could not be confirmed from the extracted text; it may be closed. Check lafrenchtech.gouv.fr before applying."
+  ],
+  "groups": {
+    "diversity": {
+      "logic": "any",
+      "label": "At least ONE diversity criterion (only some are readable in our copy of the rules)"
+    }
+  },
+  "requirements": [
+    {
+      "key": "residence_qpv_or_rural",
+      "category": "applicant",
+      "evaluation": "llm_assessed",
+      "description_en": "One diversity criterion: living in a priority urban neighbourhood (QPV) or a rural revitalisation zone.",
+      "quote_fr": "Résider dans un quartier prioritaire de la ville (QPV), tel que défini par les décrets précités, ou dans une zone de revitalisation rurale (ZRR)",
+      "rationale": "Residence of the founder (not business location); other diversity criteria are in unreadable pages.",
+      "group": "diversity"
+    },
+    {
+      "key": "qpv_300m",
+      "category": "applicant",
+      "evaluation": "llm_assessed",
+      "description_en": "Living within 300 metres of a QPV perimeter also counts as the residence criterion.",
+      "quote_fr": "Le critère s’applique également aux residents situés à moins de 300 mètres du périmètre QPV",
+      "rationale": "Extension of the residence criterion.",
+      "group": "diversity"
+    },
+    {
+      "key": "other_diversity_criteria",
+      "category": "applicant",
+      "evaluation": "expert_review",
+      "group": "diversity",
+      "description_en": "Other diversity criteria are on pages of the rules we could not read; the rules' data section mentions social status (social-benefit recipient, current or former scholarship student, refugee, temporary or subsidiary protection). Check the official rules.",
+      "quote_fr": "Données relatives au statut social (bénéficiaire d’un minima social, étudiant boursier ou anciennement boursier, réfugié, personne placée sous protection temporaire ou subsidiaire)",
+      "rationale": "The eligibility bullets before the QPV criterion are unreadable (image-based PDF). This quote is from the data-protection section, not the eligibility list, so it only signals which statuses are relevant: an expert/official check is required, and failing the readable criteria must not block the programme."
+    },
+    {
+      "key": "check_full_rules",
+      "category": "procedure",
+      "evaluation": "expert_review",
+      "description_en": "Full criteria and dates must be checked in the official rules.",
+      "quote_fr": "La vérification de l’éligibilité du candidat",
+      "rationale": "Our copy of the rules is incomplete."
+    }
+  ]
+}

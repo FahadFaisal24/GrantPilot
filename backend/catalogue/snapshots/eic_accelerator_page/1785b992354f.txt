@@ -1,0 +1,143 @@
+What for Develop and scaleup innovations
+Develop and scaleup innovations with the potential to create or disrupt markets (TRL 6-8). Patient capital principle.
+Who can apply Startups and SMEs
+Single start-ups and SMEs, individuals intending to launch a SME and small mid-caps (can apply for equity only).
+What you get Grants and investments
+Grant only, blended finance, investment only, coaching & mentoring, networking.
+What is the EIC Accelerator ?
+The EIC Accelerator is a funding programme under Horizon Europe that offers support to start-ups and SMEs that:
+have a innovative, game changing product, service or business model that could create new markets or disrupt existing ones in Europe and even worldwide,
+have the ambition and commitment to scale up,
+are looking for substantial funding, but the risks involved are too high for private investors alone to invest
+Grant funding
+Grant component up to EUR 2.5M for innovation activities (TRL 6 to 8)
+Grant component in the case of blended finance support (grant and investment)
+Grant only under certain conditions,tobe provided only once during the implementation period of the Horizon Europe programme (2021-2027)
+Investment component
+Investment component of EUR 1M up to EUR 10M for scaling up and other activities (TRL 6 to 9)
+Equity component in the case of blended finance support (grant and investment)
+Equity only under certain conditions
+Direct equity or quasi-equity such as convertible loans via an investment agreement
+Higher amounts available in STEP ScaleUP.
+EIC Accelerator Challenges
+For projects that match any of the pre-defined topics of the EIC Accelerator Challenges. The overall budget in 2027 is EUR 150 million.
+Accelerator Challenges
+EIC Accelerator Open
+For projects that don't match the EIC Accelerator topics, the EIC Accelerator Open is open to proposals in any field of technology. The overall budget for the EIC Accelerator Open in 2027 is EUR 428 million.
+Accelerator Open
+Extensive support
+Access to a range of tailor-made Business Acceleration Services (BAS) for beneficiaries to leverage investments:
+Access to global partners
+Access to coaches, mentors, expertise and training
+Access to innovation ecosystem and peers
+Streamlined application process
+EIC Accelerator selection process comprises 3 steps. Each step passed successfully give access to the next step:
+Writing a short proposal
+Submission of a full proposal
+Face to face interview with the EIC Jury
+EIC Work Programme 2027
+This document presents the 2027 European Innovation Council (EIC) Work Programme funded by the European Union’s Horizon Europe Framework Programme for Research and Innovation. It sets out how the EIC will allocate its funding of for the year 2027 and has been prepared following the advice of the EIC Board.
+Version: current version
+General publications
+5 November 2026
+Who can apply?
+SMEs established within a Member State or an Associated Country
+Small mid-cap (up to 499 employees) established in a Member State or an Associated Country, but only for “investment component only” support or for “blended finance” in exceptional cases for rapid scale up purposes
+One or more natural persons (including individual entrepreneurs) or legal entities, which are either:
+from a Member State or an Associated Country intending to establish an SME or small mid-cap
+intending to invest in an SME or small mid-cap established in a Member State or an Associated Country
+from a non-associated third country intending to establish an SME (including start-ups) or to relocate an existing SME to a Member State or an Associated Country.
+How to apply for the EIC Accelerator?
+The application process consists of 4 steps:
+Step 1
+Write your short proposal
+Short proposals, which may be submitted at any time, will be evaluated remotely by EIC expert evaluators. Successful short-proposal applicants will be invited to prepare a full proposal. Applicants will have access to dedicated support from an EIC business coach (non-mandatory) to refine their case:
+A short 12-page form where you must summarise your proposal and respond to a set of questions on your innovation, your potential market and your team;
+A pitch-deck of up to ten slides in PDF format;
+A video pitch of up to three minutes where the core members of your team (up to three people) should provide the motivation for your proposal.
+You will normally receive feedback within approximately 4-6 weeks. If your application meets the basic criteria for EIC Accelerator funding, you will be invited to prepare a full proposal to submit to one of the periodic batching dates for Accelerator Open or Accelerator Challenge funding.
+Step 2
+Prepare your full proposal
+If your short proposal receives a GO, you can submit your full proposal to any of the 2027 batching dates.
+Prepare your full proposal on Funding and Tenders portal. The full proposal consists of
+A form of up to a maximum of 20 pages, with a template aligned with the short application for the relevant questions (you may reuse the same information as in short proposal stage or you may update or revise it based on feedback received).
+A pitch-deck in pdf format and video pitch of up to three minutes (you may choose to reuse or update these from your short proposal)
+Additional data annexes on:
+Financial data and company structure (cap-table)
+IP strategy (including a Freedom to operate (FTO) analysis if available)
+Implementation plan (including proposed milestones) for proposals requesting a grant component (grant only, blended finance)
+Lump Sum budget table for proposals requesting a grant component (grant only, blended finance).
+Full proposals are reviewed by a technology expert evaluator and assessed by an evaluation panel. The technology expert conducts an in-depth assessment —including an online meeting with the applicants to clarify questions from the proposal. The evaluation panel assesses the proposals in the batch and provides a score and ranking of proposals to invite to interview with an EIC jury for selected applicants as the final step in the selection process
+Proposals will be batched for evaluation at 5pm Brussels time on the following dates:
+20/01/2027
+17/03/2027
+01/09/2027
+04/11/2027
+Step 3
+Pitch your innovation
+If your company is included in the selection established by the Evaluation Panel, you will be invited to an interview with EIC Juries.
+Interview sessions with EIC juries will be organised two times per year (indicative dates will be published on the EIC website) and you will be invited at least 2 weeks in advance. Detailed information about the format of the interview will be communicated to you in the invitation.
+The Agency will inform you about the result of the interview within approximately two to three weeks after the finalisation of the interview session. In case your application is not successful you will receive an official rejection letter (and your Seal of Excellence and Sovereignty (STEP) Seal, if awarded).
+Step 4
+Sign the grant component, start due diligence for investment component
+Grant component (grant only, blended finance): you will be invited to prepare the grant agreement.
+Equity component (blended finance, equity only): a single award decision will be adopted by the Commission covering both grant and investment components.
+Relevant information of the project will be transmitted to the EIC Fund and the investment need will be assessed. BAS will support you in search of other investors.
+If the due diligence outcome concludes you are not mature for investment yet, you will start with the grant component. The case will be re-examined within defined milestones.
+Applications that reach the minimum threshold of 13/15 at the remote evaluation stage but are not invited to interview as well as the proposals which are not recommended selected for funding by the EIC jury will be awarded a Seal of Excellence (and STEP seal if applying to the Challenges) to help them secure funding from other sources.
+EIC Accelerator guide for applicants
+This guide aims to assist potential applicants to the EIC Accelerator
+General publications
+20 November 2025
+Annexes for the EIC Accelerator full proposal (WP2026)
+These annexes give the opportunity to applicants who received a GO for Short proposal (Step 1) to familiarise themselves with the required information to prepare their full application.
+General information
+9 July 2026
+Apply for the EIC Accelerator
+Direct submissions
+Fast Track scheme
+The Fast Track scheme allows specific treatment of proposals that result from existing Horizon Europe or Horizon 2020 projects. Such projects can submit projects directly to the full application stage of the EIC Accelerator subject to a review of the ongoing project.
+Plug-In scheme
+The Plug-In scheme is equivalent to the Fast Track, except that it applies to proposals that result from existing national or regional programmes. So far, 50 programmes have been certified for the scheme.
+Do you need help ?
+NCPs
+The network of National Contact Points (NCPs) is the main structure to provide guidance, practical information and assistance on all aspects of participation in Horizon Europe.
+Find your National Contact Point
+FAQs
+Find answers to questions frequently asked by applicants about types of funding, eligibility, submission of proposals and much more
+Check the frequently asked questions
+BAS
+All EIC supported projects and companies get access to coaching, mentoring, partnering and other EIC Business Acceleration Services (BAS).
+Read more about the Business Acceleration Services
+News
+News article
+30 November 2026
+€30 million for Western Balkans in additional funding through the EIC Pre-Accelerator and Accelerator
+The initiative aims to help promising companies turn breakthrough technologies into successful businesses, strengthen the region's innovation ecosystem and create new opportunities for entrepreneurs and researchers.
+1 min read
+News article
+17 November 2026
+EIC Fund companies highlight its role in supporting fundraising and growth
+Companies gave their EIC experience a positive assessment, with an average score of 8.6 out of 10 when asked how likely they would be to recommend applying to the EIC to similar companies.
+2 min read
+News article
+16 November 2026
+The European Innovation Council selects 35 deep tech companies for its Accelerator support
+35 innovative start-ups and SMEs will receive €84 in grant funding and 32 of them will be assessed for equity investments of up to €10 million each by the EIC Fund.
+3 min read
+News article
+5 November 2026
+European Innovation Council launches €1.8 billion in funding for 2027
+The European Commission has adopted the 2027 EIC Work Programme, unlocking €1.8 billion to support Europe’s most promising deep tech entrepreneurs and researchers.
+1 min read
+News article
+19 October 2026
+Bring new talent and expertise into your company with InnoNext
+EIC-supported companies can host talented researchers and innovators for up to six months, fully funded.
+2 min read
+News article
+27 August 2026
+European Commission updates EIC Fund Investment Guidelines for the EIC Accelerator and STEP Scaleup
+European Commission updates EIC Fund Investment Guidelines for the EIC Accelerator and STEP Scaleup
+1 min read
+See all

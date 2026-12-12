@@ -1,0 +1,24 @@
+{
+  "source": {
+    "id": "jei_service_public",
+    "programme_id": "jei",
+    "authority": "Service-Public (DILA)",
+    "kind": "html",
+    "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31188?lang=fr"
+  },
+  "versions": [
+    {
+      "version": 1,
+      "retrieved_at": "2026-12-08T20:49:48+00:00",
+      "last_checked_at": "2026-12-08T21:01:31+00:00",
+      "capture": "automated_fetch",
+      "final_url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31188?lang=fr",
+      "content_type": "text/html",
+      "raw_sha256": "52b93e0fea158a818c8820174a0cd740523aa67f9611412413923deca6a6dc0c",
+      "text_sha256": "86c577f666732400f69a84504fdfed844eccbc3ffec084bb1196a2cae987d36e",
+      "text_chars": 43265,
+      "snapshot_file": "snapshots/jei_service_public/86c577f66673.txt",
+      "previous_text_sha256": null
+    }
+  ]
+}

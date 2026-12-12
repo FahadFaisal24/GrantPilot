@@ -1,0 +1,133 @@
+{
+  "id": "concours_i_lab",
+  "name": "Concours d'innovation i-Lab",
+  "scheme_scope": "i-Lab strand of the State innovation competition (deep-tech start-ups from public research).",
+  "funding_type": "competition",
+  "summary_en": "National competition rewarding deep-tech company creation projects built on public research results; winners receive grant funding and support.",
+  "availability": "unknown",
+  "availability_quote": null,
+  "deadline_iso": null,
+  "deadline_quote": null,
+  "amount_quote": null,
+  "benefit_en": "Grant and support for winners (amounts in the yearly rules, not available from an accessible official source).",
+  "verification_state": "source_verified",
+  "sources": [
+    {
+      "source_id": "ilab_bpifrance_page",
+      "url": "https://www.bpifrance.fr/nos-appels-a-projets-concours/concours-dinnovation-i-lab",
+      "authority": "Bpifrance",
+      "retrieved_at": null,
+      "text_sha256": null,
+      "capture": null,
+      "available": false,
+      "access_note": "bpifrance.fr returns HTTP 403 to automated clients (CloudFront), including robots.txt. Requires a browser-saved copy in catalogue/manual/.",
+      "page_verified_date_quote": null
+    },
+    {
+      "source_id": "ilab_reglement_28",
+      "url": "https://www.bpifrance.fr/download/media-file/622208",
+      "authority": "Bpifrance / Ministère de l'Enseignement supérieur et de la Recherche",
+      "retrieved_at": null,
+      "text_sha256": null,
+      "capture": null,
+      "available": false,
+      "access_note": "bpifrance.fr returns HTTP 403 to automated clients (CloudFront), including robots.txt. Requires a browser-saved copy in catalogue/manual/.",
+      "page_verified_date_quote": null
+    },
+    {
+      "source_id": "ilab_dge_page",
+      "url": "https://www.entreprises.gouv.fr/fr/innovation/concours-d-innovation-trois-volets-i-phd-i-lab-et-i-nov",
+      "authority": "Direction générale des Entreprises (Ministère de l'Économie)",
+      "retrieved_at": "2026-12-08T21:00:58+00:00",
+      "text_sha256": "5d07f4e0743b4711371a28922d59e5654485c5ab1567fc0b869ed064f6cc97d4",
+      "capture": "automated_fetch",
+      "available": true,
+      "access_note": null,
+      "page_verified_date_quote": "Publié le : 30 Jul 2024"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "concours_i_lab.deep_tech_from_research",
+      "programme_id": "concours_i_lab",
+      "description_en": "Highly innovative company creation project stemming from (public) cutting-edge French research.",
+      "category": "innovation",
+      "evaluation": "llm_assessed",
+      "conditions": [],
+      "scheme": "i-Lab strand of the State innovation competition (deep-tech start-ups from public research).",
+      "group_id": null,
+      "group_logic": "all",
+      "group_label": null,
+      "depends_on_programme": null,
+      "quote_fr": "Le Concours d'innovation a pour objectif de soutenir et encourager la création et le développement d'entreprises fortement innovantes nées de la recherche de pointe française.",
+      "source_id": "ilab_dge_page",
+      "source_text_sha256": "5d07f4e0743b4711371a28922d59e5654485c5ab1567fc0b869ed064f6cc97d4",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Only purpose-level condition available from an accessible official source.",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "concours_i_lab.valorise_public_research",
+      "programme_id": "concours_i_lab",
+      "description_en": "Project valorises public research results through an innovative-technology company.",
+      "category": "innovation",
+      "evaluation": "llm_assessed",
+      "conditions": [],
+      "scheme": "i-Lab strand of the State innovation competition (deep-tech start-ups from public research).",
+      "group_id": null,
+      "group_logic": "all",
+      "group_label": null,
+      "depends_on_programme": null,
+      "quote_fr": "Ce volet valorise les résultats de la recherche publique à travers la création d’entreprises à technologies innovantes depuis 1999.",
+      "source_id": "ilab_dge_page",
+      "source_text_sha256": "5d07f4e0743b4711371a28922d59e5654485c5ab1567fc0b869ed064f6cc97d4",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "i-Lab-specific purpose statement.",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "concours_i_lab.check_current_rules",
+      "programme_id": "concours_i_lab",
+      "description_en": "Detailed eligibility, amounts and deadline must be checked in the current rules on Bpifrance's site.",
+      "category": "procedure",
+      "evaluation": "expert_review",
+      "conditions": [],
+      "scheme": "i-Lab strand of the State innovation competition (deep-tech start-ups from public research).",
+      "group_id": null,
+      "group_logic": "all",
+      "group_label": null,
+      "depends_on_programme": null,
+      "quote_fr": "Il se décline en trois volets complémentaires : i-PhD, i-Lab et i-Nov.",
+      "source_id": "ilab_dge_page",
+      "source_text_sha256": "5d07f4e0743b4711371a28922d59e5654485c5ab1567fc0b869ed064f6cc97d4",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Explicit pointer that the authoritative rules are elsewhere.",
+      "reviewer_note": null,
+      "extraction_note": null
+    }
+  ],
+  "rejected_candidates": [],
+  "known_limitations": [
+    "The current rules and deadlines are published on bpifrance.fr, which blocked our access (HTTP 403). Only a 2024 ministry overview was retrievable.",
+    "Without the rules, eligibility cannot be asserted beyond the programme's stated purpose: treat this as a lead to investigate, not an assessment."
+  ],
+  "key_dates": [],
+  "catalogue_version": 1,
+  "review_status": "curated",
+  "extraction": {
+    "model_calls": 1,
+    "cached_calls": 0,
+    "total_tokens": 2305,
+    "models": [
+      "openai/gpt-oss-120b"
+    ],
+    "llm_draft_requirements": 2,
+    "llm_draft_rejected_quotes": 0,
+    "draft_file": "drafts/concours_i_lab.json"
+  }
+}

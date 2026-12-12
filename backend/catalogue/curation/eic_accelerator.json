@@ -1,0 +1,51 @@
+{
+  "programme_id": "eic_accelerator",
+  "name": "EIC Accelerator (European Innovation Council)",
+  "scheme_scope": "EIC Accelerator grant / blended finance for start-ups and SMEs (Work Programme 2027).",
+  "funding_type": "equity_or_blended",
+  "summary_en": "EU funding for high-risk, high-potential innovations at TRL 6-8: grant up to EUR 2.5M and/or equity EUR 1-10M, with a 3-stage selection including a jury interview.",
+  "benefit_en": "Grant component up to EUR 2.5M (TRL 6-8) and/or investment of EUR 1M-10M (TRL 6-9).",
+  "amount_quote": "Grant component up to EUR 2.5M for innovation activities (TRL 6 to 8)",
+  "availability": "open",
+  "availability_quote": "Short proposals, which may be submitted at any time, will be evaluated remotely by EIC expert evaluators.",
+  "default_source_id": "eic_accelerator_page",
+  "page_verified_quote": {"eic_accelerator_page": "5 November 2026"},
+  "known_limitations": [
+    "Highly competitive; eligibility says nothing about selection odds.",
+    "Small mid-caps (up to 499 employees, equity-only) are not encoded.",
+    "Full proposals are batched on fixed cut-off dates published in the Work Programme."
+  ],
+  "groups": {
+    "applicant": {"logic": "any", "label": "Applicant type: established SME OR person intending to establish one"}
+  },
+  "requirements": [
+    {"key": "sme_established_eu", "category": "applicant", "evaluation": "deterministic", "group": "applicant",
+     "description_en": "SME established in an EU Member State or Horizon Europe Associated Country.",
+     "quote_fr": "SMEs established within a Member State or an Associated Country",
+     "conditions": [{"field": "member_state_eu_or_associated", "operator": "is_true"},
+                    {"field": "employees", "operator": "lt", "value_number": 250}],
+     "rationale": "Source is in English; 'quote_fr' holds the verbatim English text."},
+    {"key": "person_intending_sme", "category": "applicant", "evaluation": "deterministic", "group": "applicant",
+     "description_en": "Natural person from a Member State or Associated Country intending to establish an SME.",
+     "quote_fr": "from a Member State or an Associated Country intending to establish an SME or small mid-cap",
+     "conditions": [{"field": "company_not_yet_created", "operator": "is_true"}],
+     "rationale": "Pre-creation founders may apply; the company must exist before contract signature."},
+    {"key": "trl_6_plus", "category": "innovation", "evaluation": "deterministic",
+     "description_en": "Innovation at technology readiness level 6 or higher.",
+     "quote_fr": "Develop and scaleup innovations with the potential to create or disrupt markets (TRL 6-8)",
+     "conditions": [{"field": "project_trl", "operator": "gte", "value_number": 6}],
+     "rationale": "TRL 6-8 for the grant; investment can go to TRL 9, so only the lower bound is enforced. Typical pre-seed projects (TRL 3-5) fail here: an honest 'not yet' outcome."},
+    {"key": "market_creating", "category": "innovation", "evaluation": "llm_assessed",
+     "description_en": "Innovative, game-changing product, service or business model that could create new markets or disrupt existing ones.",
+     "quote_fr": "have a innovative, game changing product, service or business model that could create new markets or disrupt existing ones in Europe and even worldwide",
+     "rationale": "Qualitative; judged from the project description."},
+    {"key": "scale_up_ambition", "category": "project", "evaluation": "llm_assessed",
+     "description_en": "Ambition and commitment to scale up.",
+     "quote_fr": "have the ambition and commitment to scale up",
+     "rationale": "Qualitative."},
+    {"key": "jury_interview", "category": "procedure", "evaluation": "expert_review",
+     "description_en": "Selection ends with a face-to-face interview with the EIC jury.",
+     "quote_fr": "Face to face interview with the EIC Jury",
+     "rationale": "Human selection step; never predicted."}
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "id": "jei",
+  "name": "Jeune entreprise innovante (JEI)",
+  "scheme_scope": "JEI status - company created on or after 1 January 2023 (pre-seed scope). JEC, JEU and JEII variants on the same page are out of scope.",
+  "funding_type": "tax_status",
+  "summary_en": "Tax/social status for young R&D-intensive SMEs. Gives an exemption from employer social contributions for R&D staff and, by local decision, CFE / property-tax exemptions.",
+  "availability": "rolling",
+  "availability_quote": null,
+  "deadline_iso": null,
+  "deadline_quote": null,
+  "amount_quote": "Une jeune entreprise innovante créée avant le 31 décembre 2028 peut bénéficier d'une exonération de cotisations patronales d'assurances sociales et d'allocations familiales.",
+  "benefit_en": "Employer social-contribution exemption for R&D staff (companies created before 31 Dec 2028). JEIs created from 1 Jan 2024 no longer get the corporate-tax exemption.",
+  "verification_state": "source_verified",
+  "sources": [
+    {
+      "source_id": "jei_service_public",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31188?lang=fr",
+      "authority": "Service-Public (DILA)",
+      "retrieved_at": "2026-12-08T20:49:48+00:00",
+      "text_sha256": "86c577f666732400f69a84504fdfed844eccbc3ffec084bb1196a2cae987d36e",
+      "capture": "automated_fetch",
+      "available": true,
+      "access_note": null,
+      "page_verified_date_quote": "Vérifié le 01 décembre 2026"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "jei.created_from_2023",
+      "programme_id": "jei",
+      "description_en": "Company created on or after 1 January 2023 (scope of these rules).",
+      "category": "timing",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "company_registration_date",
+          "operator": "gte",
+          "value_number": null,
+          "value_text": null,
+          "value_date": "2023-01-01"
+        }
+      ],
+      "scheme": "JEI status - company created on or after 1 January 2023 (pre-seed scope). JEC, JEU and JEII variants on the same page are out of scope.",
+      "group_id": null,
+      "group_logic": "all",
+      "group_label": null,
+      "depends_on_programme": null,
+      "quote_fr": "Entreprise créée à partir du 1er janvier 2023",
+      "source_id": "jei_service_public",
+      "source_text_sha256": "86c577f666732400f69a84504fdfed844eccbc3ffec084bb1196a2cae987d36e",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "The page splits JEI rules by creation date. Older companies follow the 11-year variant, which is out of scope.",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "jei.sme_headcount",
+      "programme_id": "jei",
+      "description_en": "Fewer than 250 employees.",
+      "category": "size",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "employees",
+          "operator": "lt",
+          "value_number": 250.0,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "JEI status - company created on or after 1 January 2023 (pre-seed scope). JEC, JEU and JEII variants on the same page are out of scope.",
+      "group_id": null,
+      "group_logic": "all",
+      "group_label": null,
+      "depends_on_programme": null,
+      "quote_fr": "elle doit employer moins de 250 personnes",
+      "source_id": "jei_service_public",
+      "source_text_sha256": "86c577f666732400f69a84504fdfed844eccbc3ffec084bb1196a2cae987d36e",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "First half of the PME definition; always mandatory.",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "jei.sme_turnover",
+      "programme_id": "jei",
+      "description_en": "Annual turnover below EUR 50 million.",
+      "category": "size",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "annual_revenue_eur",
+          "operator": "lt",
+          "value_number": 50000000.0,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "JEI status - company created on or after 1 January 2023 (pre-seed scope). JEC, JEU and JEII variants on the same page are out of scope.",
+      "group_id": "sme_financial",
+      "group_logic": "any",
+      "group_label": "SME financial ceiling: turnover OR balance-sheet test",
+      "depends_on_programme": null,
+      "quote_fr": "réaliser un chiffre d'affaire inférieur à 50 millions €",
+      "source_id": "jei_service_public",
+      "source_text_sha256": "86c577f666732400f69a84504fdfed844eccbc3ffec084bb1196a2cae987d36e",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Text says turnover < 50M 'ou' balance sheet < 43M: either test suffices, so both are in an any-group.",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "jei.sme_balance_sheet",
+      "programme_id": "jei",
+      "description_en": "Balance-sheet total below EUR 43 million.",
+      "category": "size",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "balance_sheet_total_eur",
+          "operator": "lt",
+          "value_number": 43000000.0,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "JEI status - company created on or after 1 January 2023 (pre-seed scope). JEC, JEU and JEII variants on the same page are out of scope.",
+      "group_id": "sme_financial",
+      "group_logic": "any",
+      "group_label": "SME financial ceiling: turnover OR balance-sheet test",
+      "depends_on_programme": null,
+      "quote_fr": "doit avoir un bilan total inférieur à 43 millions €",
+      "source_id": "jei_service_public",
+      "source_text_sha256": "86c577f666732400f69a84504fdfed844eccbc3ffec084bb1196a2cae987d36e",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Alternative to the turnover test (see sme_turnover).",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "jei.age_under_8",
+      "programme_id": "jei",
+      "description_en": "Company less than 8 years old.",
+      "category": "company_age",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "company_age_years",
+          "operator": "lt",
+          "value_number": 8.0,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "JEI status - company created on or after 1 January 2023 (pre-seed scope). JEC, JEU and JEII variants on the same page are out of scope.",
+      "group_id": null,
+      "group_logic": "all",
+      "group_label": null,
+      "depends_on_programme": null,
+      "quote_fr": "Elle doit avoir été créée depuis moins de 8 ans pour bénéficier des exonérations sociale et fiscale",
+      "source_id": "jei_service_public",
+      "source_text_sha256": "86c577f666732400f69a84504fdfed844eccbc3ffec084bb1196a2cae987d36e",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Post-2023 rule (8 years). The 11-year rule applies only to companies created before 2023.",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "jei.rd_ratio_20",
+      "programme_id": "jei",
+      "description_en": "R&D expenses represent at least 20% of total expenses.",
+      "category": "financial",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "rd_expense_ratio",
+          "operator": "gte",
+          "value_number": 0.2,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "JEI status - company created on or after 1 January 2023 (pre-seed scope). JEC, JEU and JEII variants on the same page are out of scope.",
+      "group_id": null,
+      "group_logic": "all",
+      "group_label": null,
+      "depends_on_programme": null,
+      "quote_fr": "Elle doit réaliser des dépenses de R&D représentant au moins 20 % des charges.",
+      "source_id": "jei_service_public",
+      "source_text_sha256": "86c577f666732400f69a84504fdfed844eccbc3ffec084bb1196a2cae987d36e",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Current threshold. The 5-20% range in the LLM draft belongs to the JEC/JEII variants and was dropped.",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "jei.capital_held_50",
+      "programme_id": "jei",
+      "description_en": "At least 50% of capital held by natural persons or other eligible holders (eligible SMEs, research bodies, other JEIs, investment companies...).",
+      "category": "ownership",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "capital_held_by_eligible_holders_ratio",
+          "operator": "gte",
+          "value_number": 0.5,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "JEI status - company created on or after 1 January 2023 (pre-seed scope). JEC, JEU and JEII variants on the same page are out of scope.",
+      "group_id": null,
+      "group_logic": "all",
+      "group_label": null,
+      "depends_on_programme": null,
+      "quote_fr": "Son capital doit être détenu pour 50 % au minimum par les personnes ou entités suivantes",
+      "source_id": "jei_service_public",
+      "source_text_sha256": "86c577f666732400f69a84504fdfed844eccbc3ffec084bb1196a2cae987d36e",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "The eligible-holder list is long; the founder declares the eligible share, and the cap table should be checked in review.",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "jei.new_activity",
+      "programme_id": "jei",
+      "description_en": "Genuinely new activity, not created through a merger, restructuring, extension or takeover of existing activities.",
+      "category": "exclusion",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "is_new_activity_not_restructuring",
+          "operator": "is_true",
+          "value_number": null,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "JEI status - company created on or after 1 January 2023 (pre-seed scope). JEC, JEU and JEII variants on the same page are out of scope.",
+      "group_id": null,
+      "group_logic": "all",
+      "group_label": null,
+      "depends_on_programme": null,
+      "quote_fr": "Elle exerce une activité nouvelle : c'est-à-dire qu'elle n'a pas été créée dans le cadre d'une concentration",
+      "source_id": "jei_service_public",
+      "source_text_sha256": "86c577f666732400f69a84504fdfed844eccbc3ffec084bb1196a2cae987d36e",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Binary exclusion declared by the founder.",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "jei.rd_qualification_check",
+      "programme_id": "jei",
+      "description_en": "Whether declared expenses qualify as R&D is a tax question; the company may request a formal opinion (rescrit) from the tax administration.",
+      "category": "procedure",
+      "evaluation": "expert_review",
+      "conditions": [],
+      "scheme": "JEI status - company created on or after 1 January 2023 (pre-seed scope). JEC, JEU and JEII variants on the same page are out of scope.",
+      "group_id": null,
+      "group_logic": "all",
+      "group_label": null,
+      "depends_on_programme": null,
+      "quote_fr": "peut envoyer à l'administration fiscale une demande d'avis",
+      "source_id": "jei_service_public",
+      "source_text_sha256": "86c577f666732400f69a84504fdfed844eccbc3ffec084bb1196a2cae987d36e",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "GrantPilot must not decide tax qualification. Surfaces the official route for certainty.",
+      "reviewer_note": null,
+      "extraction_note": null
+    }
+  ],
+  "rejected_candidates": [],
+  "known_limitations": [
+    "Only the post-2023 JEI rules are encoded; JEC (growth), JEU (university) and JEII (impact) variants on the same page are not assessed.",
+    "Transitional 15% R&D threshold (fiscal years closed before 1 March 2025 under IS / 2024 under IR) is not encoded; it does not apply to companies whose first fiscal year closes after those dates.",
+    "Which expenses count as R&D is a tax qualification question; GrantPilot only checks the founder-declared ratio.",
+    "Conditions must hold at the close of each fiscal year; GrantPilot assesses the current declared situation only."
+  ],
+  "key_dates": [
+    {
+      "date": "2028-12-31",
+      "kind": "scheme_end",
+      "label_en": "JEI social-contribution exemption: only for companies created before this date",
+      "quote_fr": "Une jeune entreprise innovante créée avant le 31 décembre 2028 peut bénéficier d'une exonération de cotisations patronales",
+      "source_id": "jei_service_public",
+      "relevant_if": {
+        "field": "company_not_yet_created",
+        "operator": "is_true",
+        "value_number": null,
+        "value_text": null,
+        "value_date": null
+      }
+    }
+  ],
+  "catalogue_version": 1,
+  "review_status": "curated",
+  "extraction": {
+    "model_calls": 2,
+    "cached_calls": 2,
+    "total_tokens": 8941,
+    "models": [
+      "openai/gpt-oss-120b"
+    ],
+    "llm_draft_requirements": 22,
+    "llm_draft_rejected_quotes": 10,
+    "draft_file": "drafts/jei.json"
+  }
+}

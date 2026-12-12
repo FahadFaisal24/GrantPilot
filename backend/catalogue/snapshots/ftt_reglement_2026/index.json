@@ -1,0 +1,24 @@
+{
+  "source": {
+    "id": "ftt_reglement_2026",
+    "programme_id": "french_tech_tremplin",
+    "authority": "Mission French Tech",
+    "kind": "pdf",
+    "url": "https://lafrenchtech.gouv.fr/app/uploads/2023/08/Reglement-French-Tech-Tremplin-Incubation-2026-Entrepreneurs.pdf"
+  },
+  "versions": [
+    {
+      "version": 1,
+      "retrieved_at": "2026-12-08T20:49:44+00:00",
+      "last_checked_at": "2026-12-08T21:01:27+00:00",
+      "capture": "automated_fetch",
+      "final_url": "https://lafrenchtech.gouv.fr/app/uploads/2023/08/Reglement-French-Tech-Tremplin-Incubation-2026-Entrepreneurs.pdf",
+      "content_type": "application/pdf",
+      "raw_sha256": "7fe3168c91ece697f3f6b8bc39636f252211d685d0642e30c82578da866ea93f",
+      "text_sha256": "17c7849d9328ea1e67bbf090c807f2e3fba426c4d4f1bcf9fd06e94727a80768",
+      "text_chars": 9889,
+      "snapshot_file": "snapshots/ftt_reglement_2026/17c7849d9328.txt",
+      "previous_text_sha256": null
+    }
+  ]
+}

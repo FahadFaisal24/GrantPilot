@@ -1,0 +1,143 @@
+{
+  "programme_id": "cii",
+  "name": "Crédit d'impôt innovation (CII)",
+  "scheme_scope": "CII for SMEs, mainland France (Métropole) rate.",
+  "funding_type": "tax_credit",
+  "summary_en": "Tax credit for SMEs on expenses for designing prototypes or pilot installations of new products, claimed after the expenses are incurred.",
+  "benefit_en": "20% of eligible expenses in mainland France (60% overseas), on at most EUR 400,000 of expenses per year. Applies to expenses until 31 Dec 2027.",
+  "amount_quote": "Le taux du crédit d'impôt innovation est de 20 %.",
+  "availability": "rolling",
+  "availability_quote": "s'applique aux dépenses effectuées jusqu'au 31 décembre 2027",
+  "default_source_id": "cii_service_public",
+  "page_verified_quote": {
+    "cii_service_public": "Vérifié le 20 février 2026"
+  },
+  "known_limitations": [
+    "Retrospective: the credit applies to expenses already incurred and is claimed with the tax return; it is not upfront funding.",
+    "Expense eligibility (prototype design vs production phase, subcontractor approval) needs an accountant's review.",
+    "Corsica and overseas rates are not used in calculations."
+  ],
+  "groups": {
+    "sme_financial": {
+      "logic": "any",
+      "label": "SME financial ceiling: turnover OR balance-sheet test"
+    },
+    "tax_situation": {
+      "logic": "any",
+      "label": "Tax situation: real regime OR an exempted category"
+    }
+  },
+  "requirements": [
+    {
+      "key": "sme_headcount",
+      "category": "size",
+      "evaluation": "deterministic",
+      "description_en": "SME: fewer than 250 employees.",
+      "quote_fr": "Entreprise qui emploie entre 50 et 250 personnes",
+      "conditions": [
+        {
+          "field": "employees",
+          "operator": "lt",
+          "value_number": 250
+        }
+      ],
+      "rationale": "CII is reserved to PME. The page gives 250 as the upper bound of the medium-size tier; the EU SME definition is strictly fewer than 250. Exactly 250 is a boundary case for review."
+    },
+    {
+      "key": "sme_turnover",
+      "category": "size",
+      "evaluation": "deterministic",
+      "group": "sme_financial",
+      "description_en": "Annual turnover not exceeding EUR 50 million.",
+      "quote_fr": "dont le chiffre d'affaires annuel n'excède pas 50 millions €",
+      "conditions": [
+        {
+          "field": "annual_revenue_eur",
+          "operator": "lte",
+          "value_number": 50000000
+        }
+      ],
+      "rationale": "Turnover 'ou' balance sheet: either test suffices."
+    },
+    {
+      "key": "sme_balance_sheet",
+      "category": "size",
+      "evaluation": "deterministic",
+      "group": "sme_financial",
+      "description_en": "Balance-sheet total not exceeding EUR 43 million.",
+      "quote_fr": "dont le total du bilan annuel n'excède pas 43 millions €",
+      "conditions": [
+        {
+          "field": "balance_sheet_total_eur",
+          "operator": "lte",
+          "value_number": 43000000
+        }
+      ],
+      "rationale": "Alternative to turnover test."
+    },
+    {
+      "key": "real_tax_regime",
+      "category": "financial",
+      "evaluation": "deterministic",
+      "group": "tax_situation",
+      "description_en": "Subject to corporate or income tax under a real (normal or simplified) regime.",
+      "quote_fr": "Soit elle est soumise à un régime réel (normal ou simplifié) de l'impôt sur les sociétés (IS) ou de l'impôt sur le revenu IR).",
+      "conditions": [
+        {
+          "field": "subject_to_real_tax_regime",
+          "operator": "is_true"
+        }
+      ],
+      "rationale": "Most SAS/SARL qualify. Micro-entreprises are typically not on a real regime."
+    },
+    {
+      "key": "exempt_category",
+      "category": "financial",
+      "evaluation": "expert_review",
+      "group": "tax_situation",
+      "description_en": "Alternatively: tax-exempt company in an eligible category (JEI, takeover of a company in difficulty, certain zones).",
+      "quote_fr": "Soit elle exonérée d'impôt et correspond à l'une des catégories suivantes :",
+      "rationale": "Zone and exemption status need confirmation by an accountant."
+    },
+    {
+      "key": "new_product",
+      "category": "innovation",
+      "evaluation": "llm_assessed",
+      "description_en": "The project creates a new product, not merely an improvement of an existing service.",
+      "quote_fr": "Le projet doit porter sur la création d'un nouveau produit, et non sur la seule amélioration d’un service existant.",
+      "rationale": "Qualitative; judged against the founder's project description with evidence quotes."
+    },
+    {
+      "key": "not_yet_on_market",
+      "category": "innovation",
+      "evaluation": "llm_assessed",
+      "description_en": "The new product has not yet been made available on the market.",
+      "quote_fr": "Il ne doit pas encore avoir été mis à disposition sur le marché.",
+      "rationale": "Qualitative; depends on the product's launch status."
+    },
+    {
+      "key": "superior_performance",
+      "category": "innovation",
+      "evaluation": "llm_assessed",
+      "description_en": "The product outperforms existing products technically, in eco-design, ergonomics or functionality.",
+      "quote_fr": "Il doit se distinguer des produits déjà existants de par ses performances supérieures sur le plan technique, de l'éco-conception, de l'ergonomie ou des fonctionnalités.",
+      "rationale": "Qualitative; needs a comparison with existing solutions."
+    },
+    {
+      "key": "expense_scope",
+      "category": "procedure",
+      "evaluation": "expert_review",
+      "description_en": "Only prototype/pilot design expenses count; production-phase expenses are excluded.",
+      "quote_fr": "Les dépenses qui concernent la phase de production du prototype ou de l'installation pilote du nouveau produit ne sont pas concernées par le CII.",
+      "rationale": "Expense qualification is an accounting judgment."
+    }
+  ],
+  "key_dates": [
+    {
+      "date": "2027-12-31",
+      "kind": "scheme_end",
+      "label_en": "CII: last day for eligible innovation expenses under the current scheme",
+      "quote_fr": "s'applique aux dépenses effectuées jusqu'au 31 décembre 2027"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "pret_honneur_initiative_france",
+  "name": "prêt d'honneur Initiative France",
+  "funding_type": "honour_loan",
+  "summary_en": "Zero‑interest honour loan granted to individuals for creation, takeover or development of a company, without income condition.",
+  "availability": "open",
+  "availability_quote": null,
+  "deadline_iso": null,
+  "deadline_quote": null,
+  "amount_quote": null,
+  "verification_state": "source_verified",
+  "sources": [
+    {
+      "source_id": "pret_honneur_initiative",
+      "url": "https://www.initiative-france.fr/espace-info/entrepreneuriat/454-comment-obtenir-le-pret-d-honneur-a-taux-zero-d-initiative-france.html",
+      "authority": "Initiative France",
+      "retrieved_at": "2026-12-08T20:50:02+00:00",
+      "text_sha256": "3e9b2dd586a8aec8e3471c28d5cc07f87b2bf2427e037dcb72161a459b4fcdf5",
+      "capture": "automated_fetch",
+      "available": true,
+      "access_note": null
+    }
+  ],
+  "requirements": [
+    {
+      "id": "pret_honneur_initiative_france.01_the_applicant_must_have_a_proj",
+      "programme_id": "pret_honneur_initiative_france",
+      "description_en": "The applicant must have a project of creation, takeover or development of a company, any sector.",
+      "category": "applicant",
+      "evaluation": "llm_assessed",
+      "profile_field": null,
+      "operator": null,
+      "value_number": null,
+      "value_text": null,
+      "quote_fr": "Toutes les personnes qui ont un projet de création, reprise et développement d’entreprise, tous secteurs confondus.",
+      "source_id": "pret_honneur_initiative",
+      "source_text_sha256": "3e9b2dd586a8aec8e3471c28d5cc07f87b2bf2427e037dcb72161a459b4fcdf5",
+      "quote_verified": true,
+      "review_status": "draft",
+      "reviewer_note": null,
+      "extraction_note": "unknown profile_field 'project' removed"
+    },
+    {
+      "id": "pret_honneur_initiative_france.02_the_applicant_must_be_located",
+      "programme_id": "pret_honneur_initiative_france",
+      "description_en": "The applicant must be located in France (metropolitan or overseas) to address a local Initiative association.",
+      "category": "location",
+      "evaluation": "deterministic",
+      "profile_field": "located_in_france",
+      "operator": "is_true",
+      "value_number": null,
+      "value_text": null,
+      "quote_fr": "Situées partout en France métropolitaine et en Outre-mer, il y en a forcément une près de chez vous !",
+      "source_id": "pret_honneur_initiative",
+      "source_text_sha256": "3e9b2dd586a8aec8e3471c28d5cc07f87b2bf2427e037dcb72161a459b4fcdf5",
+      "quote_verified": true,
+      "review_status": "draft",
+      "reviewer_note": null,
+      "extraction_note": null
+    }
+  ],
+  "rejected_candidates": [],
+  "catalogue_version": 1,
+  "review_status": "draft",
+  "extraction": {
+    "model_calls": 1,
+    "cached_calls": 0,
+    "total_tokens": 3118,
+    "models": [
+      "openai/gpt-oss-120b"
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "id": "arce",
+  "name": "Aide à la reprise ou à la création d'entreprise (ARCE)",
+  "scheme_scope": "ARCE paid by France Travail to founders receiving ARE.",
+  "funding_type": "benefit_conversion",
+  "summary_en": "Converts part of the founder's remaining unemployment benefit (ARE) into two capital payments to fund the start-up, instead of monthly ARE top-ups.",
+  "availability": "rolling",
+  "availability_quote": null,
+  "deadline_iso": null,
+  "deadline_quote": null,
+  "amount_quote": "Le montant de l'Arce est égal à 60 % du capital restant des droits à l’allocation d’aide au retour à l’emploi (ARE).",
+  "benefit_en": "60% of remaining ARE entitlement, paid in two instalments (at start, then 6 months later). Choosing ARCE ends monthly ARE combination.",
+  "verification_state": "source_verified",
+  "sources": [
+    {
+      "source_id": "arce_service_public",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F15252?lang=fr",
+      "authority": "Service-Public (DILA)",
+      "retrieved_at": "2026-12-08T20:49:59+00:00",
+      "text_sha256": "1c7eddc4c461779ab05317b064ff77e1b2e618a678c42432340e3919fe4ca9a8",
+      "capture": "automated_fetch",
+      "available": true,
+      "access_note": null,
+      "page_verified_date_quote": "Vérifié le 13 août 2026"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "arce.receives_are",
+      "programme_id": "arce",
+      "description_en": "Founder receives unemployment benefit (ARE).",
+      "category": "applicant",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "founder_receives_are",
+          "operator": "is_true",
+          "value_number": null,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "ARCE paid by France Travail to founders receiving ARE.",
+      "group_id": null,
+      "group_logic": "all",
+      "group_label": null,
+      "depends_on_programme": null,
+      "quote_fr": "Bénéficier de l’allocation d’aide au retour à l’emploi (ARE)",
+      "source_id": "arce_service_public",
+      "source_text_sha256": "1c7eddc4c461779ab05317b064ff77e1b2e618a678c42432340e3919fe4ca9a8",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "One of the 3 cumulative conditions listed on the page.",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "arce.created_in_france_after_contract",
+      "programme_id": "arce",
+      "description_en": "Company created or taken over in France after the end of the employment contract.",
+      "category": "timing",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "located_in_france",
+          "operator": "is_true",
+          "value_number": null,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "ARCE paid by France Travail to founders receiving ARE.",
+      "group_id": null,
+      "group_logic": "all",
+      "group_label": null,
+      "depends_on_programme": null,
+      "quote_fr": "Avoir créé ou repris une entreprise en France après la fin de son contrat de travail",
+      "source_id": "arce_service_public",
+      "source_text_sha256": "1c7eddc4c461779ab05317b064ff77e1b2e618a678c42432340e3919fe4ca9a8",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Location is checked; the 'after end of contract' timing is founder-declared (limitation).",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "arce.obtains_acre",
+      "programme_id": "arce",
+      "description_en": "Founder must benefit from ACRE.",
+      "category": "applicant",
+      "evaluation": "deterministic",
+      "conditions": [],
+      "scheme": "ARCE paid by France Travail to founders receiving ARE.",
+      "group_id": null,
+      "group_logic": "all",
+      "group_label": null,
+      "depends_on_programme": "acre",
+      "quote_fr": "Bénéficier de l’aide aux créateurs et repreneurs d’entreprise (Acre)",
+      "source_id": "arce_service_public",
+      "source_text_sha256": "1c7eddc4c461779ab05317b064ff77e1b2e618a678c42432340e3919fe4ca9a8",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Outcome taken from the ACRE assessment (programme dependency).",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "arce.second_payment_not_full_time_cdi",
+      "programme_id": "arce",
+      "description_en": "For the second instalment: not hold a full-time permanent (CDI) job.",
+      "category": "procedure",
+      "evaluation": "expert_review",
+      "conditions": [],
+      "scheme": "ARCE paid by France Travail to founders receiving ARE.",
+      "group_id": null,
+      "group_logic": "all",
+      "group_label": null,
+      "depends_on_programme": null,
+      "quote_fr": "Ne pas exercer un emploi en contrat de travail à durée indéterminée (CDI) à temps plein.",
+      "source_id": "arce_service_public",
+      "source_text_sha256": "1c7eddc4c461779ab05317b064ff77e1b2e618a678c42432340e3919fe4ca9a8",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Applies only to the second payment, 6 months later; shown as a future obligation.",
+      "reviewer_note": null,
+      "extraction_note": null
+    }
+  ],
+  "rejected_candidates": [],
+  "known_limitations": [
+    "Choosing ARCE vs keeping monthly ARE is a personal financial trade-off (cash now vs income security, pension quarters). GrantPilot shows it, the founder decides.",
+    "Timing condition (company created after the end of the employment contract) is founder-declared."
+  ],
+  "key_dates": [],
+  "catalogue_version": 1,
+  "review_status": "curated",
+  "extraction": {
+    "model_calls": 0,
+    "cached_calls": 1,
+    "total_tokens": 0,
+    "models": [
+      "openai/gpt-oss-120b"
+    ],
+    "llm_draft_requirements": 7,
+    "llm_draft_rejected_quotes": 0,
+    "draft_file": "drafts/arce.json"
+  }
+}

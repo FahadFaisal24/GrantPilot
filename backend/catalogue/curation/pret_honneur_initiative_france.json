@@ -1,0 +1,37 @@
+{
+  "programme_id": "pret_honneur_initiative_france",
+  "name": "Prêt d'honneur Initiative France",
+  "scheme_scope": "Zero-interest personal honour loan granted by a local Initiative France association.",
+  "funding_type": "honour_loan",
+  "summary_en": "Zero-interest personal loan with no guarantee, granted to the founder by a local committee; strengthens equity and helps obtain bank loans.",
+  "benefit_en": "Zero-interest personal loan, no guarantee, no means test. Amounts and terms are set by each local association (not published on this page).",
+  "amount_quote": "Notre prêt d’honneur à taux zéro est accessible à toutes et à tous, sans condition de ressources !",
+  "availability": "rolling",
+  "availability_quote": null,
+  "default_source_id": "pret_honneur_initiative",
+  "page_verified_quote": {"pret_honneur_initiative": "Publié le 20 juin 2023"},
+  "known_limitations": [
+    "Source is a 2023 national guidance article; local associations set their own amounts, terms and extra conditions.",
+    "Approval is a committee decision that cannot be predicted from eligibility criteria."
+  ],
+  "groups": {},
+  "requirements": [
+    {"key": "has_project", "category": "applicant", "evaluation": "llm_assessed",
+     "description_en": "Anyone with a business creation, takeover or development project, any sector.",
+     "quote_fr": "Toutes les personnes qui ont un projet de création, reprise et développement d’entreprise, tous secteurs confondus.",
+     "rationale": "Broad; confirmed from the project description."},
+    {"key": "business_plan", "category": "procedure", "evaluation": "deterministic",
+     "description_en": "Have a well-advanced business plan (written project + financial forecast) before meeting an adviser.",
+     "quote_fr": "Votre business plan bien avancé en poche, vous pouvez prendre rendez-vous avec un conseiller du réseau Initiative",
+     "conditions": [{"field": "has_business_plan", "operator": "is_true"}],
+     "rationale": "Practical prerequisite; a missing plan becomes a gap-to-action item."},
+    {"key": "local_association", "category": "procedure", "evaluation": "expert_review",
+     "description_en": "Apply through one of the local Initiative associations.",
+     "quote_fr": "Pour faire une demande de prêt d’honneur, vous devez vous adresser à une des 206 associations locales du réseau Initiative.",
+     "rationale": "Procedure; shown as next action."},
+    {"key": "committee_decision", "category": "procedure", "evaluation": "expert_review",
+     "description_en": "A local committee of business owners and bankers decides whether to grant the loan.",
+     "quote_fr": "Le comité d’agrément, c’est un groupe d’experts de votre territoire qui décide d’accorder (ou non) des prêts d’honneur à taux zéro.",
+     "rationale": "Human decision outside GrantPilot's scope; never predicted."}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "source": {
+    "id": "cii_service_public",
+    "programme_id": "cii",
+    "authority": "Service-Public (DILA)",
+    "kind": "html",
+    "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F35494?lang=fr"
+  },
+  "versions": [
+    {
+      "version": 1,
+      "retrieved_at": "2026-12-08T20:49:53+00:00",
+      "last_checked_at": "2026-12-08T21:01:36+00:00",
+      "capture": "automated_fetch",
+      "final_url": "https://entreprendre.service-public.gouv.fr/vosdroits/F35494?lang=fr",
+      "content_type": "text/html",
+      "raw_sha256": "1f827626e1ba69aae44c7a25245345998b2cc3b6df7aad5e93c9998f94dbcda8",
+      "text_sha256": "01cc8b3c5b9389c094cdd3be3a61b427caa809df04ee6a98b351a37f1b981271",
+      "text_chars": 11067,
+      "snapshot_file": "snapshots/cii_service_public/01cc8b3c5b93.txt",
+      "previous_text_sha256": null
+    }
+  ]
+}

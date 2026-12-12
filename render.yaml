@@ -1,0 +1,34 @@
+# Render Blueprint (free plan). Set GROQ_API_KEY in the Render dashboard; it is
+# not stored here. The free instance sleeps when idle and its disk is ephemeral:
+# demo cases are lost on restart (the UI says so). The fictional demo's AI answers
+# ship in backend/demo/llm_cache_seed.json, so a fresh instance replays them for free.
+services:
+  - type: web
+    name: grantpilot
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: LLM_PROVIDER
+        value: groq
+      - key: PUBLIC_DEMO
+        value: "true"
+      - key: PUBLIC_DEMO_RETENTION_HOURS
+        value: "24"
+      - key: CATALOGUE_REVIEW_ENABLED
+        value: "false"
+      # Abuse protection (see docs/DEPLOYMENT.md). The daily budget stays below the Groq Free
+      # plan's 200K tokens/day; cache hits, including the pre-recorded demo, cost nothing.
+      - key: LLM_DAILY_TOKEN_BUDGET
+        value: "150000"
+      - key: AI_REQUESTS_PER_CLIENT_PER_HOUR
+        value: "10"
+      - key: AI_MAX_CONCURRENT_REQUESTS
+        value: "2"
+      - key: TRUST_PROXY_HEADERS
+        value: "true"
+      - key: LLM_MAX_RATE_LIMIT_WAIT_SECONDS
+        value: "10"

@@ -1,0 +1,43 @@
+# --- Secrets: never commit ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+
+# --- Python ---
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.coverage
+htmlcov/
+
+# --- Local data (SQLite DB, uploads, generated exports) ---
+*.db
+*.sqlite
+*.sqlite3
+# (SQLite DB, LLM cache, LLM call log, uploads, exports)
+backend/data/
+
+# --- Node / frontend ---
+node_modules/
+web/dist/
+*.log
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# --- Source texts whose reuse terms do not allow redistribution ---
+# (hash metadata and verified-quote hashes stay committed; see sources.json "reuse_note")
+backend/catalogue/snapshots/pret_honneur_initiative/*.txt
+backend/catalogue/snapshots/ftt_reglement_2026/*.txt

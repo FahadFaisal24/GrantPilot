@@ -1,0 +1,15 @@
+.git
+**/node_modules
+**/__pycache__
+**/.pytest_cache
+web/dist
+backend/.venv
+backend/.env
+backend/.env.*
+!backend/.env.example
+backend/data
+*.db
+*.sqlite
+backend/catalogue/snapshots/pret_honneur_initiative/*.txt
+backend/catalogue/snapshots/ftt_reglement_2026/*.txt
+backend/catalogue/*.log

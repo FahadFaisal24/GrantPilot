@@ -1,0 +1,24 @@
+{
+  "source": {
+    "id": "pret_honneur_initiative",
+    "programme_id": "pret_honneur_initiative_france",
+    "authority": "Initiative France",
+    "kind": "html",
+    "url": "https://www.initiative-france.fr/espace-info/entrepreneuriat/454-comment-obtenir-le-pret-d-honneur-a-taux-zero-d-initiative-france.html"
+  },
+  "versions": [
+    {
+      "version": 1,
+      "retrieved_at": "2026-12-08T20:50:02+00:00",
+      "last_checked_at": "2026-12-08T21:01:45+00:00",
+      "capture": "automated_fetch",
+      "final_url": "https://www.initiative-france.fr/espace-info/entrepreneuriat/454-comment-obtenir-le-pret-d-honneur-a-taux-zero-d-initiative-france.html",
+      "content_type": "text/html",
+      "raw_sha256": "7a160262dbd7502294c2616f26a11e0f9567e7a4525047511d0d6b7f7d425a5e",
+      "text_sha256": "3e9b2dd586a8aec8e3471c28d5cc07f87b2bf2427e037dcb72161a459b4fcdf5",
+      "text_chars": 7322,
+      "snapshot_file": "snapshots/pret_honneur_initiative/3e9b2dd586a8.txt",
+      "previous_text_sha256": null
+    }
+  ]
+}

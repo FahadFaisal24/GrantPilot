@@ -1,0 +1,170 @@
+{
+  "programme_id": "jei",
+  "name": "Jeune entreprise innovante (JEI)",
+  "scheme_scope": "JEI status - company created on or after 1 January 2023 (pre-seed scope). JEC, JEU and JEII variants on the same page are out of scope.",
+  "funding_type": "tax_status",
+  "summary_en": "Tax/social status for young R&D-intensive SMEs. Gives an exemption from employer social contributions for R&D staff and, by local decision, CFE / property-tax exemptions.",
+  "benefit_en": "Employer social-contribution exemption for R&D staff (companies created before 31 Dec 2028). JEIs created from 1 Jan 2024 no longer get the corporate-tax exemption.",
+  "amount_quote": "Une jeune entreprise innovante créée avant le 31 décembre 2028 peut bénéficier d'une exonération de cotisations patronales d'assurances sociales et d'allocations familiales.",
+  "availability": "rolling",
+  "availability_quote": null,
+  "default_source_id": "jei_service_public",
+  "page_verified_quote": {
+    "jei_service_public": "Vérifié le 01 décembre 2026"
+  },
+  "known_limitations": [
+    "Only the post-2023 JEI rules are encoded; JEC (growth), JEU (university) and JEII (impact) variants on the same page are not assessed.",
+    "Transitional 15% R&D threshold (fiscal years closed before 1 March 2025 under IS / 2024 under IR) is not encoded; it does not apply to companies whose first fiscal year closes after those dates.",
+    "Which expenses count as R&D is a tax qualification question; GrantPilot only checks the founder-declared ratio.",
+    "Conditions must hold at the close of each fiscal year; GrantPilot assesses the current declared situation only."
+  ],
+  "groups": {
+    "sme_financial": {
+      "logic": "any",
+      "label": "SME financial ceiling: turnover OR balance-sheet test"
+    }
+  },
+  "requirements": [
+    {
+      "key": "created_from_2023",
+      "category": "timing",
+      "evaluation": "deterministic",
+      "description_en": "Company created on or after 1 January 2023 (scope of these rules).",
+      "quote_fr": "Entreprise créée à partir du 1er janvier 2023",
+      "conditions": [
+        {
+          "field": "company_registration_date",
+          "operator": "gte",
+          "value_date": "2023-01-01"
+        }
+      ],
+      "rationale": "The page splits JEI rules by creation date. Older companies follow the 11-year variant, which is out of scope."
+    },
+    {
+      "key": "sme_headcount",
+      "category": "size",
+      "evaluation": "deterministic",
+      "description_en": "Fewer than 250 employees.",
+      "quote_fr": "elle doit employer moins de 250 personnes",
+      "conditions": [
+        {
+          "field": "employees",
+          "operator": "lt",
+          "value_number": 250
+        }
+      ],
+      "rationale": "First half of the PME definition; always mandatory."
+    },
+    {
+      "key": "sme_turnover",
+      "category": "size",
+      "evaluation": "deterministic",
+      "group": "sme_financial",
+      "description_en": "Annual turnover below EUR 50 million.",
+      "quote_fr": "réaliser un chiffre d'affaire inférieur à 50 millions €",
+      "conditions": [
+        {
+          "field": "annual_revenue_eur",
+          "operator": "lt",
+          "value_number": 50000000
+        }
+      ],
+      "rationale": "Text says turnover < 50M 'ou' balance sheet < 43M: either test suffices, so both are in an any-group."
+    },
+    {
+      "key": "sme_balance_sheet",
+      "category": "size",
+      "evaluation": "deterministic",
+      "group": "sme_financial",
+      "description_en": "Balance-sheet total below EUR 43 million.",
+      "quote_fr": "doit avoir un bilan total inférieur à 43 millions €",
+      "conditions": [
+        {
+          "field": "balance_sheet_total_eur",
+          "operator": "lt",
+          "value_number": 43000000
+        }
+      ],
+      "rationale": "Alternative to the turnover test (see sme_turnover)."
+    },
+    {
+      "key": "age_under_8",
+      "category": "company_age",
+      "evaluation": "deterministic",
+      "description_en": "Company less than 8 years old.",
+      "quote_fr": "Elle doit avoir été créée depuis moins de 8 ans pour bénéficier des exonérations sociale et fiscale",
+      "conditions": [
+        {
+          "field": "company_age_years",
+          "operator": "lt",
+          "value_number": 8
+        }
+      ],
+      "rationale": "Post-2023 rule (8 years). The 11-year rule applies only to companies created before 2023."
+    },
+    {
+      "key": "rd_ratio_20",
+      "category": "financial",
+      "evaluation": "deterministic",
+      "description_en": "R&D expenses represent at least 20% of total expenses.",
+      "quote_fr": "Elle doit réaliser des dépenses de R&D représentant au moins 20 % des charges.",
+      "conditions": [
+        {
+          "field": "rd_expense_ratio",
+          "operator": "gte",
+          "value_number": 0.2
+        }
+      ],
+      "rationale": "Current threshold. The 5-20% range in the LLM draft belongs to the JEC/JEII variants and was dropped."
+    },
+    {
+      "key": "capital_held_50",
+      "category": "ownership",
+      "evaluation": "deterministic",
+      "description_en": "At least 50% of capital held by natural persons or other eligible holders (eligible SMEs, research bodies, other JEIs, investment companies...).",
+      "quote_fr": "Son capital doit être détenu pour 50 % au minimum par les personnes ou entités suivantes",
+      "conditions": [
+        {
+          "field": "capital_held_by_eligible_holders_ratio",
+          "operator": "gte",
+          "value_number": 0.5
+        }
+      ],
+      "rationale": "The eligible-holder list is long; the founder declares the eligible share, and the cap table should be checked in review."
+    },
+    {
+      "key": "new_activity",
+      "category": "exclusion",
+      "evaluation": "deterministic",
+      "description_en": "Genuinely new activity, not created through a merger, restructuring, extension or takeover of existing activities.",
+      "quote_fr": "Elle exerce une activité nouvelle : c'est-à-dire qu'elle n'a pas été créée dans le cadre d'une concentration",
+      "conditions": [
+        {
+          "field": "is_new_activity_not_restructuring",
+          "operator": "is_true"
+        }
+      ],
+      "rationale": "Binary exclusion declared by the founder."
+    },
+    {
+      "key": "rd_qualification_check",
+      "category": "procedure",
+      "evaluation": "expert_review",
+      "description_en": "Whether declared expenses qualify as R&D is a tax question; the company may request a formal opinion (rescrit) from the tax administration.",
+      "quote_fr": "peut envoyer à l'administration fiscale une demande d'avis",
+      "rationale": "GrantPilot must not decide tax qualification. Surfaces the official route for certainty."
+    }
+  ],
+  "key_dates": [
+    {
+      "date": "2028-12-31",
+      "kind": "scheme_end",
+      "label_en": "JEI social-contribution exemption: only for companies created before this date",
+      "quote_fr": "Une jeune entreprise innovante créée avant le 31 décembre 2028 peut bénéficier d'une exonération de cotisations patronales",
+      "relevant_if": {
+        "field": "company_not_yet_created",
+        "operator": "is_true"
+      }
+    }
+  ]
+}

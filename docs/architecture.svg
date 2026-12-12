@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <title>GrantPilot architecture</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4b5563"/>
+    </marker>
+    <style>
+      .box{fill:#fff;stroke:#9ca3af;stroke-width:1.2;rx:8}
+      .grp{fill:#f3f4f6;stroke:#d1d5db;stroke-width:1.2}
+      .ai{fill:#f1eafc;stroke:#8b6bd6;stroke-width:1.4}
+      .det{fill:#e8f0fc;stroke:#5b84d6;stroke-width:1.4}
+      .human{fill:#fff4dd;stroke:#d99a1e;stroke-width:2}
+      .store{fill:#e7f5ec;stroke:#4f9d6d;stroke-width:1.4}
+      .ext{fill:#fdecea;stroke:#d06a60;stroke-width:1.4}
+      .t{font-size:15px;font-weight:700;fill:#111827}
+      .s{font-size:12px;fill:#374151}
+      .h{font-size:13px;font-weight:700;fill:#6b7280;letter-spacing:.5px}
+      .ln{stroke:#4b5563;stroke-width:1.5;fill:none;marker-end:url(#a)}
+      .dash{stroke-dasharray:5 4}
+      .lbl{font-size:11px;fill:#4b5563}
+    </style>
+  </defs>
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <text x="30" y="38" font-size="22" font-weight="700" fill="#10213f">GrantPilot — architecture</text>
+  <text x="30" y="60" class="s">Deterministic core works without any LLM · AI outputs are provisional until a human approves them · every quote is verified verbatim</text>
+
+  <!-- Offline catalogue pipeline -->
+  <rect x="20" y="80" width="1160" height="150" rx="10" class="grp"/>
+  <text x="34" y="102" class="h">1 · CATALOGUE PIPELINE (offline, results committed to git)</text>
+  <rect x="34" y="114" width="170" height="100" rx="8" class="ext"/>
+  <text x="46" y="138" class="t">Official sources</text>
+  <text x="46" y="158" class="s">Service-Public, DGE, EIC,</text>
+  <text x="46" y="174" class="s">Initiative France, French Tech</text>
+  <text x="46" y="194" class="s">Bpifrance: blocked → manual</text>
+  <rect x="230" y="114" width="190" height="100" rx="8" class="det"/>
+  <text x="242" y="138" class="t">Ingest</text>
+  <text x="242" y="158" class="s">robots.txt respected</text>
+  <text x="242" y="174" class="s">HTML/PDF → text (pypdf)</text>
+  <text x="242" y="190" class="s">SHA-256 versioned snapshots</text>
+  <rect x="446" y="114" width="190" height="100" rx="8" class="ai"/>
+  <text x="458" y="138" class="t">LLM extraction</text>
+  <text x="458" y="158" class="s">gpt-oss-120b (Groq Free)</text>
+  <text x="458" y="174" class="s">structured JSON, split-retry</text>
+  <text x="458" y="190" class="s">→ drafts (not trusted)</text>
+  <rect x="662" y="114" width="230" height="100" rx="8" class="det"/>
+  <text x="674" y="138" class="t">Curation + build</text>
+  <text x="674" y="158" class="s">typed rules, OR-groups, deps</text>
+  <text x="674" y="174" class="s">every quote re-verified verbatim</text>
+  <text x="674" y="190" class="s">build refuses on any error</text>
+  <rect x="918" y="114" width="248" height="100" rx="8" class="human"/>
+  <text x="930" y="138" class="t">✋ Rule review (human)</text>
+  <text x="930" y="158" class="s">validate / reject each rule</text>
+  <text x="930" y="174" class="s">against quote + official page</text>
+  <text x="930" y="190" class="s">logged in review_log.jsonl</text>
+  <path d="M204 164 H228" class="ln"/><path d="M420 164 H444" class="ln"/><path d="M636 164 H660" class="ln"/><path d="M892 164 H916" class="ln"/>
+
+  <!-- Browser -->
+  <rect x="20" y="256" width="260" height="520" rx="10" class="grp"/>
+  <text x="34" y="278" class="h">2 · BROWSER</text>
+  <rect x="34" y="292" width="232" height="470" rx="8" class="box"/>
+  <text x="48" y="318" class="t">React + Vite + TypeScript</text>
+  <text x="48" y="344" class="s">• Facts form (provenance)</text>
+  <text x="48" y="364" class="s">• Results with official quotes</text>
+  <text x="48" y="384" class="s">• Review: approve / override AI</text>
+  <text x="48" y="404" class="s">• Confirm gate</text>
+  <text x="48" y="424" class="s">• Deliverables: ranking, brief,</text>
+  <text x="62" y="442" class="s">draft, dossier, .ics</text>
+  <text x="48" y="462" class="s">• Audit trail (integrity check)</text>
+  <text x="48" y="482" class="s">• Programme rules review</text>
+  <text x="48" y="520" class="s">No API key in the browser.</text>
+  <text x="48" y="538" class="s">Case ids kept in localStorage</text>
+  <text x="48" y="556" class="s">only (no server-side list).</text>
+
+  <!-- Backend -->
+  <rect x="306" y="256" width="620" height="520" rx="10" class="grp"/>
+  <text x="320" y="278" class="h">3 · FASTAPI BACKEND (Python 3.12, Pydantic)</text>
+  <rect x="320" y="292" width="592" height="92" rx="8" class="box"/>
+  <text x="334" y="316" class="t">Orchestrator — the only code path that changes a case</text>
+  <text x="334" y="338" class="s">state: awaiting_review → ready_to_confirm → confirmed (frozen snapshot, SHA-256)</text>
+  <text x="334" y="356" class="s">any later edit re-opens the gate · hash-chained append-only audit log</text>
+  <text x="334" y="374" class="s">public demo mode: banner + auto-deletion after 24 h</text>
+
+  <rect x="320" y="400" width="186" height="140" rx="8" class="det"/>
+  <text x="332" y="424" class="t">Eligibility engine</text>
+  <text x="332" y="444" class="s">deterministic, no LLM</text>
+  <text x="332" y="462" class="s">MET / NOT_MET / MISSING</text>
+  <text x="332" y="480" class="s">unknown ≠ met · OR-groups</text>
+  <text x="332" y="498" class="s">ARCE → ACRE dependency</text>
+  <text x="332" y="516" class="s">never says “eligible”</text>
+
+  <rect x="520" y="400" width="186" height="140" rx="8" class="ai"/>
+  <text x="532" y="424" class="t">AI assessor</text>
+  <text x="532" y="444" class="s">qualitative criteria</text>
+  <text x="532" y="462" class="s">sees description only</text>
+  <text x="532" y="480" class="s">quotes must be verbatim</text>
+  <text x="532" y="498" class="s">else → insufficient evidence</text>
+  <text x="532" y="516" class="s">always provisional</text>
+
+  <rect x="720" y="400" width="192" height="140" rx="8" class="ai"/>
+  <text x="732" y="424" class="t">AI drafter</text>
+  <text x="732" y="444" class="s">French project presentation</text>
+  <text x="732" y="462" class="s">company facts only</text>
+  <text x="732" y="480" class="s">flags invented numbers,</text>
+  <text x="732" y="498" class="s">eligibility claims, hype</text>
+  <text x="732" y="516" class="s">exported only if approved</text>
+
+  <rect x="320" y="556" width="290" height="92" rx="8" class="det"/>
+  <text x="332" y="580" class="t">Deliverables (deterministic)</text>
+  <text x="332" y="600" class="s">ranking with reasons (not by amount)</text>
+  <text x="332" y="618" class="s">key dates: quoted or derived only → .ics</text>
+  <text x="332" y="636" class="s">meeting brief · dossier HTML/MD</text>
+
+  <rect x="624" y="556" width="288" height="92" rx="8" class="box"/>
+  <text x="636" y="580" class="t">LLM layer</text>
+  <text x="636" y="600" class="s">provider-agnostic · strict JSON schema</text>
+  <text x="636" y="618" class="s">client rate limiter (TPM/RPM) · retry-after</text>
+  <text x="636" y="636" class="s">SQLite cache · metadata-only call log</text>
+
+  <rect x="320" y="664" width="592" height="98" rx="8" class="human"/>
+  <text x="334" y="688" class="t">✋ Human checkpoints (founder)</text>
+  <text x="334" y="710" class="s">1. correct facts   2. approve / override every AI verdict (reason required)   3. confirm results</text>
+  <text x="334" y="730" class="s">4. edit + approve AI draft before export   5. choose whether personal data goes into the dossier</text>
+  <text x="334" y="750" class="s">Gate: drafts, brief, ranking, .ics and dossier exist only for confirmed results.</text>
+
+  <!-- Right column: data + providers -->
+  <rect x="952" y="256" width="228" height="520" rx="10" class="grp"/>
+  <text x="966" y="278" class="h">4 · DATA &amp; PROVIDERS</text>
+  <rect x="966" y="292" width="200" height="120" rx="8" class="store"/>
+  <text x="978" y="316" class="t">SQLite (local)</text>
+  <text x="978" y="336" class="s">cases · drafts</text>
+  <text x="978" y="354" class="s">audit events (hash chain)</text>
+  <text x="978" y="372" class="s">founder can delete all</text>
+  <text x="978" y="390" class="s">gitignored backend/data/</text>
+  <rect x="966" y="428" width="200" height="94" rx="8" class="store"/>
+  <text x="978" y="452" class="t">Catalogue (git)</text>
+  <text x="978" y="472" class="s">11 programmes · 59 rules</text>
+  <text x="978" y="490" class="s">snapshots + verified quotes</text>
+  <text x="978" y="508" class="s">key dates with quotes</text>
+  <rect x="966" y="538" width="200" height="224" rx="8" class="ext"/>
+  <text x="978" y="562" class="t">LLM providers</text>
+  <text x="978" y="584" class="s">Groq Free plan (primary)</text>
+  <text x="978" y="602" class="s">openai/gpt-oss-120b</text>
+  <text x="978" y="620" class="s">fallback gpt-oss-20b</text>
+  <text x="978" y="638" class="s">Apache-2.0 open weights</text>
+  <text x="978" y="664" class="s">Ollama (optional, local)</text>
+  <text x="978" y="690" class="s">none: deterministic only</text>
+  <text x="978" y="716" class="s">key server-side only;</text>
+  <text x="978" y="734" class="s">never sent to the browser</text>
+
+  <!-- arrows -->
+  <path d="M266 420 H318" class="ln"/><text x="272" y="412" class="lbl">REST /api</text>
+  <path d="M413 384 V398" class="ln"/><path d="M613 384 V398" class="ln"/><path d="M816 384 V398" class="ln"/>
+  <path d="M413 540 V554" class="ln"/><path d="M660 540 V554" class="ln"/><path d="M816 540 V554" class="ln"/>
+  <path d="M912 340 H964" class="ln"/>
+  <path d="M912 602 H964" class="ln"/>
+  <path d="M1150 214 V238 H1174 V475 H1168" class="ln dash"/><text x="1062" y="250" class="lbl">built catalogue</text>
+</svg>

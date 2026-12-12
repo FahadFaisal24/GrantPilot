@@ -1,0 +1,512 @@
+{
+  "id": "acre",
+  "name": "Aide à la création ou à la reprise d'une entreprise (ACRE)",
+  "scheme_scope": "ACRE for founders who are not micro-entrepreneurs (individual company on a real regime, or company such as SAS/SASU/SARL/EURL under effective control).",
+  "funding_type": "social_exemption",
+  "summary_en": "Partial exemption from the founder's personal social contributions during the first 12 months of activity.",
+  "availability": "rolling",
+  "availability_quote": null,
+  "deadline_iso": null,
+  "deadline_quote": null,
+  "amount_quote": "Le bénéficiaire de l'Acre profite d'une exonération partielle de ses cotisations sociales personnelles pendant 12 mois.",
+  "benefit_en": "Partial exemption of personal social contributions for 12 months; full benefit below 75% of the annual social-security ceiling, decreasing up to 100%, none above.",
+  "verification_state": "source_verified",
+  "sources": [
+    {
+      "source_id": "acre_service_public",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F11677?lang=fr",
+      "authority": "Service-Public (DILA)",
+      "retrieved_at": "2026-12-08T20:49:56+00:00",
+      "text_sha256": "c301bf84d78895c408c908ec91213b4bae38976aa81892b552d574f1da1501d3",
+      "capture": "automated_fetch",
+      "available": true,
+      "access_note": null,
+      "page_verified_date_quote": "Vérifié le 01 juillet 2026"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "acre.sit_paid_job_seeker",
+      "programme_id": "acre",
+      "description_en": "Job seeker receiving unemployment benefit.",
+      "category": "applicant",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "founder_receives_are",
+          "operator": "is_true",
+          "value_number": null,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "ACRE for founders who are not micro-entrepreneurs (individual company on a real regime, or company such as SAS/SASU/SARL/EURL under effective control).",
+      "group_id": "situation",
+      "group_logic": "any",
+      "group_label": "Founder must be in at least ONE of these situations",
+      "depends_on_programme": null,
+      "quote_fr": "Vous êtes demandeur d'emploi indemnisé",
+      "source_id": "acre_service_public",
+      "source_text_sha256": "c301bf84d78895c408c908ec91213b4bae38976aa81892b552d574f1da1501d3",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Non-micro list (second list on the page).",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "acre.sit_unpaid_job_seeker",
+      "programme_id": "acre",
+      "description_en": "Unpaid job seeker registered for more than 6 of the last 18 months.",
+      "category": "applicant",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "founder_unpaid_job_seeker_6_of_18_months",
+          "operator": "is_true",
+          "value_number": null,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "ACRE for founders who are not micro-entrepreneurs (individual company on a real regime, or company such as SAS/SASU/SARL/EURL under effective control).",
+      "group_id": "situation",
+      "group_logic": "any",
+      "group_label": "Founder must be in at least ONE of these situations",
+      "depends_on_programme": null,
+      "quote_fr": "Vous êtes demandeur d'emploi non indemnisé inscrit sur la liste des demandeurs d'emploi depuis plus de 6 mois ces 18 derniers mois",
+      "source_id": "acre_service_public",
+      "source_text_sha256": "c301bf84d78895c408c908ec91213b4bae38976aa81892b552d574f1da1501d3",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": null,
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "acre.sit_rsa_ass",
+      "programme_id": "acre",
+      "description_en": "Receives RSA or ASS.",
+      "category": "applicant",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "founder_receives_rsa_or_ass",
+          "operator": "is_true",
+          "value_number": null,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "ACRE for founders who are not micro-entrepreneurs (individual company on a real regime, or company such as SAS/SASU/SARL/EURL under effective control).",
+      "group_id": "situation",
+      "group_logic": "any",
+      "group_label": "Founder must be in at least ONE of these situations",
+      "depends_on_programme": null,
+      "quote_fr": "Vous touchez le RSA",
+      "source_id": "acre_service_public",
+      "source_text_sha256": "c301bf84d78895c408c908ec91213b4bae38976aa81892b552d574f1da1501d3",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Quote truncated before a tooltip artefact in the page text; the full item also covers ASS.",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "acre.sit_age_18_25",
+      "programme_id": "acre",
+      "description_en": "Aged 18 to 25.",
+      "category": "applicant",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "founder_age",
+          "operator": "gte",
+          "value_number": 18.0,
+          "value_text": null,
+          "value_date": null
+        },
+        {
+          "field": "founder_age",
+          "operator": "lte",
+          "value_number": 25.0,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "ACRE for founders who are not micro-entrepreneurs (individual company on a real regime, or company such as SAS/SASU/SARL/EURL under effective control).",
+      "group_id": "situation",
+      "group_logic": "any",
+      "group_label": "Founder must be in at least ONE of these situations",
+      "depends_on_programme": null,
+      "quote_fr": "Vous avez entre 18 et 25 ans (ou 29 ans si vous êtes reconnu handicapé)",
+      "source_id": "acre_service_public",
+      "source_text_sha256": "c301bf84d78895c408c908ec91213b4bae38976aa81892b552d574f1da1501d3",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Two conditions combined (AND). The disabled 18-29 variant is a separate alternative.",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "acre.sit_age_18_29_disabled",
+      "programme_id": "acre",
+      "description_en": "Aged 18 to 29 with an official disability recognition.",
+      "category": "applicant",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "founder_age",
+          "operator": "gte",
+          "value_number": 18.0,
+          "value_text": null,
+          "value_date": null
+        },
+        {
+          "field": "founder_age",
+          "operator": "lte",
+          "value_number": 29.0,
+          "value_text": null,
+          "value_date": null
+        },
+        {
+          "field": "founder_recognised_disabled",
+          "operator": "is_true",
+          "value_number": null,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "ACRE for founders who are not micro-entrepreneurs (individual company on a real regime, or company such as SAS/SASU/SARL/EURL under effective control).",
+      "group_id": "situation",
+      "group_logic": "any",
+      "group_label": "Founder must be in at least ONE of these situations",
+      "depends_on_programme": null,
+      "quote_fr": "Vous avez entre 18 et 25 ans (ou 29 ans si vous êtes reconnu handicapé)",
+      "source_id": "acre_service_public",
+      "source_text_sha256": "c301bf84d78895c408c908ec91213b4bae38976aa81892b552d574f1da1501d3",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": null,
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "acre.sit_under_30_no_are",
+      "programme_id": "acre",
+      "description_en": "Under 30 and not receiving ARE (insufficient work history).",
+      "category": "applicant",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "founder_age",
+          "operator": "lt",
+          "value_number": 30.0,
+          "value_text": null,
+          "value_date": null
+        },
+        {
+          "field": "founder_receives_are",
+          "operator": "is_false",
+          "value_number": null,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "ACRE for founders who are not micro-entrepreneurs (individual company on a real regime, or company such as SAS/SASU/SARL/EURL under effective control).",
+      "group_id": "situation",
+      "group_logic": "any",
+      "group_label": "Founder must be in at least ONE of these situations",
+      "depends_on_programme": null,
+      "quote_fr": "Vous avez moins de 30 ans et vous ne bénéficiez pas de l'allocation d'aide au retour à l'emploi (ARE)",
+      "source_id": "acre_service_public",
+      "source_text_sha256": "c301bf84d78895c408c908ec91213b4bae38976aa81892b552d574f1da1501d3",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "The page adds 'because work-duration conditions are not met'; supporting document is a sworn statement.",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "acre.sit_insolvent_takeover",
+      "programme_id": "acre",
+      "description_en": "(Ex-)employee taking over a company in safeguard, receivership or liquidation.",
+      "category": "applicant",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "founder_taking_over_insolvent_employer",
+          "operator": "is_true",
+          "value_number": null,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "ACRE for founders who are not micro-entrepreneurs (individual company on a real regime, or company such as SAS/SASU/SARL/EURL under effective control).",
+      "group_id": "situation",
+      "group_logic": "any",
+      "group_label": "Founder must be in at least ONE of these situations",
+      "depends_on_programme": null,
+      "quote_fr": "Vous êtes salarié ou licencié d'une entreprise en procédure de sauvegarde, en redressement judiciaire ou liquidation judiciaire et reprenant une entreprise",
+      "source_id": "acre_service_public",
+      "source_text_sha256": "c301bf84d78895c408c908ec91213b4bae38976aa81892b552d574f1da1501d3",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": null,
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "acre.sit_cape",
+      "programme_id": "acre",
+      "description_en": "Without employment and signed a Cape contract.",
+      "category": "applicant",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "founder_has_cape_contract",
+          "operator": "is_true",
+          "value_number": null,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "ACRE for founders who are not micro-entrepreneurs (individual company on a real regime, or company such as SAS/SASU/SARL/EURL under effective control).",
+      "group_id": "situation",
+      "group_logic": "any",
+      "group_label": "Founder must be in at least ONE of these situations",
+      "depends_on_programme": null,
+      "quote_fr": "Vous êtes sans emploi et avez signé un contrat d'appui au projet d'entreprise - Cape",
+      "source_id": "acre_service_public",
+      "source_text_sha256": "c301bf84d78895c408c908ec91213b4bae38976aa81892b552d574f1da1501d3",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": null,
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "acre.sit_qpv",
+      "programme_id": "acre",
+      "description_en": "Business created in a priority urban neighbourhood (QPV).",
+      "category": "location",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "business_in_qpv",
+          "operator": "is_true",
+          "value_number": null,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "ACRE for founders who are not micro-entrepreneurs (individual company on a real regime, or company such as SAS/SASU/SARL/EURL under effective control).",
+      "group_id": "situation",
+      "group_logic": "any",
+      "group_label": "Founder must be in at least ONE of these situations",
+      "depends_on_programme": null,
+      "quote_fr": "Vous créez ou reprenez une entreprise dans un quartier prioritaire de la politique de la ville (QPPV) ou (QPV)",
+      "source_id": "acre_service_public",
+      "source_text_sha256": "c301bf84d78895c408c908ec91213b4bae38976aa81892b552d574f1da1501d3",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": null,
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "acre.sit_zfrr",
+      "programme_id": "acre",
+      "description_en": "Business located in a ZFRR / ZFRR+ rural revitalisation zone.",
+      "category": "location",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "business_in_zfrr",
+          "operator": "is_true",
+          "value_number": null,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "ACRE for founders who are not micro-entrepreneurs (individual company on a real regime, or company such as SAS/SASU/SARL/EURL under effective control).",
+      "group_id": "situation",
+      "group_logic": "any",
+      "group_label": "Founder must be in at least ONE of these situations",
+      "depends_on_programme": null,
+      "quote_fr": "Vous créez ou reprenez une entreprise implantée dans une commune située dans une zone France ruralités revitalisation (ZFRR) ou France ruralités revitalisation plus (ZFRR+)",
+      "source_id": "acre_service_public",
+      "source_text_sha256": "c301bf84d78895c408c908ec91213b4bae38976aa81892b552d574f1da1501d3",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": null,
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "acre.sit_prepare",
+      "programme_id": "acre",
+      "description_en": "Receives the shared child-education benefit (PreParE).",
+      "category": "applicant",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "founder_receives_prepare",
+          "operator": "is_true",
+          "value_number": null,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "ACRE for founders who are not micro-entrepreneurs (individual company on a real regime, or company such as SAS/SASU/SARL/EURL under effective control).",
+      "group_id": "situation",
+      "group_logic": "any",
+      "group_label": "Founder must be in at least ONE of these situations",
+      "depends_on_programme": null,
+      "quote_fr": "Vous touchez la prestation partagée d'éducation de l'enfant (PreParE).",
+      "source_id": "acre_service_public",
+      "source_text_sha256": "c301bf84d78895c408c908ec91213b4bae38976aa81892b552d574f1da1501d3",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": null,
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "acre.no_acre_last_3_years",
+      "programme_id": "acre",
+      "description_en": "Has not received ACRE in the previous 3 years.",
+      "category": "exclusion",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "founder_had_acre_last_3_years",
+          "operator": "is_false",
+          "value_number": null,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "ACRE for founders who are not micro-entrepreneurs (individual company on a real regime, or company such as SAS/SASU/SARL/EURL under effective control).",
+      "group_id": null,
+      "group_logic": "all",
+      "group_label": null,
+      "depends_on_programme": null,
+      "quote_fr": "Pour bénéficier de l'Acre, vous ne devez pas avoir bénéficié du dispositif au cours des 3 années précédentes",
+      "source_id": "acre_service_public",
+      "source_text_sha256": "c301bf84d78895c408c908ec91213b4bae38976aa81892b552d574f1da1501d3",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Mandatory for everyone, outside the situation list.",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "acre.effective_control",
+      "programme_id": "acre",
+      "description_en": "When creating a company (SAS, SARL...), the founder must exercise effective control of it.",
+      "category": "ownership",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "founder_has_effective_control",
+          "operator": "is_true",
+          "value_number": null,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "ACRE for founders who are not micro-entrepreneurs (individual company on a real regime, or company such as SAS/SASU/SARL/EURL under effective control).",
+      "group_id": null,
+      "group_logic": "all",
+      "group_label": null,
+      "depends_on_programme": null,
+      "quote_fr": "Soit sous la forme d'une société (SARL/EURL, SAS/SASU, SA, etc.) à condition d'en exercer effectivement le contrôle.",
+      "source_id": "acre_service_public",
+      "source_text_sha256": "c301bf84d78895c408c908ec91213b4bae38976aa81892b552d574f1da1501d3",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Effective control has 3 alternative ownership tests (e.g. >50% of capital with at least 35% personally); summarised as a founder-declared answer, flagged in limitations.",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "acre.timing_within_60_days",
+      "programme_id": "acre",
+      "description_en": "Still within 60 days of the activity start date, so ACRE can still be requested.",
+      "category": "timing",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "days_since_activity_start",
+          "operator": "lte",
+          "value_number": 60.0,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "ACRE for founders who are not micro-entrepreneurs (individual company on a real regime, or company such as SAS/SASU/SARL/EURL under effective control).",
+      "group_id": "timing",
+      "group_logic": "any",
+      "group_label": "Timing: still within the 60-day window OR ACRE already obtained",
+      "depends_on_programme": null,
+      "quote_fr": "La demande d'Acre doit être effectuée dans les 60 jours qui suivent la date d'ouverture de l'activité mentionnée par le justificatif de création d'activité.",
+      "source_id": "acre_service_public",
+      "source_text_sha256": "c301bf84d78895c408c908ec91213b4bae38976aa81892b552d574f1da1501d3",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Hard deadline. days_since_activity_start is derived from the registration date.",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "acre.timing_already_obtained",
+      "programme_id": "acre",
+      "description_en": "ACRE was already requested in time and obtained for this company.",
+      "category": "timing",
+      "evaluation": "deterministic",
+      "conditions": [
+        {
+          "field": "founder_obtained_acre_for_this_company",
+          "operator": "is_true",
+          "value_number": null,
+          "value_text": null,
+          "value_date": null
+        }
+      ],
+      "scheme": "ACRE for founders who are not micro-entrepreneurs (individual company on a real regime, or company such as SAS/SASU/SARL/EURL under effective control).",
+      "group_id": "timing",
+      "group_logic": "any",
+      "group_label": "Timing: still within the 60-day window OR ACRE already obtained",
+      "depends_on_programme": null,
+      "quote_fr": "La demande d'Acre doit être effectuée dans les 60 jours qui suivent la date d'ouverture de l'activité mentionnée par le justificatif de création d'activité.",
+      "source_id": "acre_service_public",
+      "source_text_sha256": "c301bf84d78895c408c908ec91213b4bae38976aa81892b552d574f1da1501d3",
+      "quote_verified": true,
+      "review_status": "curated",
+      "curation_rationale": "Alternative to the 60-day window: a founder past the window still benefits if ACRE was requested in time. Logical consequence of the same sentence, not a separate rule on the page.",
+      "reviewer_note": null,
+      "extraction_note": null
+    }
+  ],
+  "rejected_candidates": [],
+  "known_limitations": [
+    "Micro-entrepreneur rules on the same page (different list and rate) are not encoded.",
+    "The three ownership tests behind 'effective control' are summarised as one founder-declared answer; the cap table should be checked.",
+    "The 60-day deadline is computed from the registration date; the actual activity start date on the creation certificate may differ slightly."
+  ],
+  "key_dates": [],
+  "catalogue_version": 1,
+  "review_status": "curated",
+  "extraction": {
+    "model_calls": 3,
+    "cached_calls": 0,
+    "total_tokens": 11423,
+    "models": [
+      "openai/gpt-oss-120b"
+    ],
+    "llm_draft_requirements": 13,
+    "llm_draft_rejected_quotes": 3,
+    "draft_file": "drafts/acre.json"
+  }
+}

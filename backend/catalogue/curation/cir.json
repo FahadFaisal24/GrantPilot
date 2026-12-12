@@ -1,0 +1,41 @@
+{
+  "programme_id": "cir",
+  "name": "Crédit d'impôt recherche (CIR)",
+  "scheme_scope": "CIR for companies performing R&D (fundamental, applied research, experimental development).",
+  "funding_type": "tax_credit",
+  "summary_en": "Tax credit on research and development expenses, claimed with the annual tax return.",
+  "benefit_en": "Percentage of eligible R&D expenses (rate depends on location and amount); see official page.",
+  "availability": "rolling",
+  "default_source_id": "cir_service_public",
+  "page_verified_quote": {"cir_service_public": "Vérifié le 21 février 2025"},
+  "known_limitations": [
+    "Official page was last verified in February 2025 (over a year old); rates and thresholds may have changed - re-check before relying on it.",
+    "R&D qualification is technical and is usually documented by experts; GrantPilot only flags plausibility.",
+    "Retrospective credit on incurred expenses, not upfront funding."
+  ],
+  "groups": {
+    "tax_situation": {"logic": "any", "label": "Tax situation: real regime OR an exempted category"}
+  },
+  "requirements": [
+    {"key": "business_type", "category": "applicant", "evaluation": "llm_assessed",
+     "description_en": "Industrial, commercial or agricultural company (or artisanal company on a real regime with BIC profits).",
+     "quote_fr": "Une entreprise industrielle, commerciale ou agricole peut bénéficier du crédit d'impôt recherche si elle remplit une des conditions suivantes :",
+     "rationale": "Most tech start-ups are commercial companies; confirmed from the description."},
+    {"key": "real_tax_regime", "category": "financial", "evaluation": "deterministic", "group": "tax_situation",
+     "description_en": "Subject to corporate or income tax under a real (normal or simplified) regime.",
+     "quote_fr": "Soit elle est soumise à un régime réel (normal ou simplifié) de l'impôt sur les sociétés (IS) ou de l'impôt sur le revenu IR).",
+     "conditions": [{"field": "subject_to_real_tax_regime", "operator": "is_true"}]},
+    {"key": "exempt_category", "category": "financial", "evaluation": "expert_review", "group": "tax_situation",
+     "description_en": "Alternatively: tax-exempt company in an eligible category (JEI, takeover of a company in difficulty, certain zones).",
+     "quote_fr": "Soit elle est exonérée d'impôt et correspond à l'une des catégories suivantes :",
+     "rationale": "Needs accountant confirmation."},
+    {"key": "rd_activity_nature", "category": "innovation", "evaluation": "expert_review",
+     "description_en": "Activities must be fundamental research, applied research or experimental development.",
+     "quote_fr": "Les activités concernées par le crédit d'impôt recherche sont les suivantes :",
+     "rationale": "Scientific/technical qualification; the LLM may flag plausibility but cannot decide."},
+    {"key": "research_in_eu_eea", "category": "location", "evaluation": "llm_assessed",
+     "description_en": "Research must take place in the EU or an eligible EEA state.",
+     "quote_fr": "Ces activités doivent concerner des recherches qui ont lieu au sein de l'Union européenne",
+     "rationale": "Usually true for a French start-up; checked from the description."}
+  ]
+}

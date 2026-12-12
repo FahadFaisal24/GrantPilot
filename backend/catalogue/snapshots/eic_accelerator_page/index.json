@@ -1,0 +1,24 @@
+{
+  "source": {
+    "id": "eic_accelerator_page",
+    "programme_id": "eic_accelerator",
+    "authority": "European Innovation Council (European Commission)",
+    "kind": "html",
+    "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en"
+  },
+  "versions": [
+    {
+      "version": 1,
+      "retrieved_at": "2026-12-08T20:50:05+00:00",
+      "last_checked_at": "2026-12-08T21:01:48+00:00",
+      "capture": "automated_fetch",
+      "final_url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
+      "content_type": "text/html",
+      "raw_sha256": "d006c968da1fcdf6ada4e12ab0877f059fea78afd6aa73f90bd0aeafc730d49e",
+      "text_sha256": "1785b992354f26560ff827490f7b1d02fb230f7d99ebee4b29c85fdbbdf39648",
+      "text_chars": 11236,
+      "snapshot_file": "snapshots/eic_accelerator_page/1785b992354f.txt",
+      "previous_text_sha256": null
+    }
+  ]
+}

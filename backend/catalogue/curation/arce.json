@@ -1,0 +1,39 @@
+{
+  "programme_id": "arce",
+  "name": "Aide à la reprise ou à la création d'entreprise (ARCE)",
+  "scheme_scope": "ARCE paid by France Travail to founders receiving ARE.",
+  "funding_type": "benefit_conversion",
+  "summary_en": "Converts part of the founder's remaining unemployment benefit (ARE) into two capital payments to fund the start-up, instead of monthly ARE top-ups.",
+  "benefit_en": "60% of remaining ARE entitlement, paid in two instalments (at start, then 6 months later). Choosing ARCE ends monthly ARE combination.",
+  "amount_quote": "Le montant de l'Arce est égal à 60 % du capital restant des droits à l’allocation d’aide au retour à l’emploi (ARE).",
+  "availability": "rolling",
+  "availability_quote": null,
+  "default_source_id": "arce_service_public",
+  "page_verified_quote": {"arce_service_public": "Vérifié le 13 août 2026"},
+  "known_limitations": [
+    "Choosing ARCE vs keeping monthly ARE is a personal financial trade-off (cash now vs income security, pension quarters). GrantPilot shows it, the founder decides.",
+    "Timing condition (company created after the end of the employment contract) is founder-declared."
+  ],
+  "groups": {},
+  "requirements": [
+    {"key": "receives_are", "category": "applicant", "evaluation": "deterministic",
+     "description_en": "Founder receives unemployment benefit (ARE).",
+     "quote_fr": "Bénéficier de l’allocation d’aide au retour à l’emploi (ARE)",
+     "conditions": [{"field": "founder_receives_are", "operator": "is_true"}],
+     "rationale": "One of the 3 cumulative conditions listed on the page."},
+    {"key": "created_in_france_after_contract", "category": "timing", "evaluation": "deterministic",
+     "description_en": "Company created or taken over in France after the end of the employment contract.",
+     "quote_fr": "Avoir créé ou repris une entreprise en France après la fin de son contrat de travail",
+     "conditions": [{"field": "located_in_france", "operator": "is_true"}],
+     "rationale": "Location is checked; the 'after end of contract' timing is founder-declared (limitation)."},
+    {"key": "obtains_acre", "category": "applicant", "evaluation": "deterministic",
+     "depends_on_programme": "acre",
+     "description_en": "Founder must benefit from ACRE.",
+     "quote_fr": "Bénéficier de l’aide aux créateurs et repreneurs d’entreprise (Acre)",
+     "rationale": "Outcome taken from the ACRE assessment (programme dependency)."},
+    {"key": "second_payment_not_full_time_cdi", "category": "procedure", "evaluation": "expert_review",
+     "description_en": "For the second instalment: not hold a full-time permanent (CDI) job.",
+     "quote_fr": "Ne pas exercer un emploi en contrat de travail à durée indéterminée (CDI) à temps plein.",
+     "rationale": "Applies only to the second payment, 6 months later; shown as a future obligation."}
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "french_tech_tremplin",
+  "name": "French Tech Tremplin",
+  "funding_type": "competition",
+  "summary_en": "The French Tech Tremplin competition selects startups that reside in priority urban neighborhoods (QPV) or rural revitalisation zones (ZRR), including those within 300 m of a QPV.",
+  "availability": "unknown",
+  "availability_quote": null,
+  "deadline_iso": null,
+  "deadline_quote": null,
+  "amount_quote": null,
+  "verification_state": "source_verified",
+  "sources": [
+    {
+      "source_id": "ftt_reglement_2026",
+      "url": "https://lafrenchtech.gouv.fr/app/uploads/2023/08/Reglement-French-Tech-Tremplin-Incubation-2026-Entrepreneurs.pdf",
+      "authority": "Mission French Tech",
+      "retrieved_at": "2026-12-08T20:49:44+00:00",
+      "text_sha256": "17c7849d9328ea1e67bbf090c807f2e3fba426c4d4f1bcf9fd06e94727a80768",
+      "capture": "automated_fetch",
+      "available": true,
+      "access_note": null
+    }
+  ],
+  "requirements": [
+    {
+      "id": "french_tech_tremplin.01_applicant_must_reside_in_a_pri",
+      "programme_id": "french_tech_tremplin",
+      "description_en": "Applicant must reside in a priority urban neighbourhood (QPV) or a rural revitalisation zone (ZRR), or be located within 300 m of a QPV.",
+      "category": "location",
+      "evaluation": "llm_assessed",
+      "profile_field": null,
+      "operator": null,
+      "value_number": null,
+      "value_text": null,
+      "quote_fr": "Résider dans un quartier prioritaire de la ville (QPV), tel que défini par les décrets précités, ou dans une zone de revitalisation rurale (ZRR) désormais intégrée au dispositif France Ruralités Revitalisation (FRR) ;",
+      "source_id": "ftt_reglement_2026",
+      "source_text_sha256": "17c7849d9328ea1e67bbf090c807f2e3fba426c4d4f1bcf9fd06e94727a80768",
+      "quote_verified": true,
+      "review_status": "draft",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "french_tech_tremplin.02_the_criterion_also_applies_to",
+      "programme_id": "french_tech_tremplin",
+      "description_en": "The criterion also applies to residents located less than 300 m from the QPV perimeter.",
+      "category": "location",
+      "evaluation": "llm_assessed",
+      "profile_field": null,
+      "operator": null,
+      "value_number": null,
+      "value_text": null,
+      "quote_fr": "Le critère s’applique également aux residents situés à moins de 300 mètres du périmètre QPV, identifies via le SIG Ville ;",
+      "source_id": "ftt_reglement_2026",
+      "source_text_sha256": "17c7849d9328ea1e67bbf090c807f2e3fba426c4d4f1bcf9fd06e94727a80768",
+      "quote_verified": true,
+      "review_status": "draft",
+      "reviewer_note": null,
+      "extraction_note": null
+    }
+  ],
+  "rejected_candidates": [],
+  "catalogue_version": 1,
+  "review_status": "draft",
+  "extraction": {
+    "model_calls": 1,
+    "cached_calls": 0,
+    "total_tokens": 4016,
+    "models": [
+      "openai/gpt-oss-120b"
+    ]
+  }
+}

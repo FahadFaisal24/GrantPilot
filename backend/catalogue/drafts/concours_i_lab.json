@@ -1,0 +1,93 @@
+{
+  "id": "concours_i_lab",
+  "name": "Concours d'innovation - i-Lab",
+  "funding_type": "grant",
+  "summary_en": "The i-Lab competition supports innovative companies created from French public research results.",
+  "availability": "unknown",
+  "availability_quote": null,
+  "deadline_iso": null,
+  "deadline_quote": null,
+  "amount_quote": null,
+  "verification_state": "source_verified",
+  "sources": [
+    {
+      "source_id": "ilab_bpifrance_page",
+      "url": "https://www.bpifrance.fr/nos-appels-a-projets-concours/concours-dinnovation-i-lab",
+      "authority": "Bpifrance",
+      "retrieved_at": null,
+      "text_sha256": null,
+      "capture": null,
+      "available": false,
+      "access_note": "bpifrance.fr returns HTTP 403 to automated clients (CloudFront), including robots.txt. Requires a browser-saved copy in catalogue/manual/."
+    },
+    {
+      "source_id": "ilab_reglement_28",
+      "url": "https://www.bpifrance.fr/download/media-file/622208",
+      "authority": "Bpifrance / Ministère de l'Enseignement supérieur et de la Recherche",
+      "retrieved_at": null,
+      "text_sha256": null,
+      "capture": null,
+      "available": false,
+      "access_note": "bpifrance.fr returns HTTP 403 to automated clients (CloudFront), including robots.txt. Requires a browser-saved copy in catalogue/manual/."
+    },
+    {
+      "source_id": "ilab_dge_page",
+      "url": "https://www.entreprises.gouv.fr/fr/innovation/concours-d-innovation-trois-volets-i-phd-i-lab-et-i-nov",
+      "authority": "Direction générale des Entreprises (Ministère de l'Économie)",
+      "retrieved_at": "2026-12-08T21:00:58+00:00",
+      "text_sha256": "5d07f4e0743b4711371a28922d59e5654485c5ab1567fc0b869ed064f6cc97d4",
+      "capture": "automated_fetch",
+      "available": true,
+      "access_note": null
+    }
+  ],
+  "requirements": [
+    {
+      "id": "concours_i_lab.01_applicants_must_be_companies_c",
+      "programme_id": "concours_i_lab",
+      "description_en": "Applicants must be companies created from public research results.",
+      "category": "applicant",
+      "evaluation": "llm_assessed",
+      "profile_field": null,
+      "operator": null,
+      "value_number": null,
+      "value_text": null,
+      "quote_fr": "Ce volet valorise les résultats de la recherche publique à travers la création d’entreprises à technologies innovantes depuis 1999.",
+      "source_id": "ilab_dge_page",
+      "source_text_sha256": "5d07f4e0743b4711371a28922d59e5654485c5ab1567fc0b869ed064f6cc97d4",
+      "quote_verified": true,
+      "review_status": "draft",
+      "reviewer_note": null,
+      "extraction_note": null
+    },
+    {
+      "id": "concours_i_lab.02_the_company_must_develop_innov",
+      "programme_id": "concours_i_lab",
+      "description_en": "The company must develop innovative technologies.",
+      "category": "innovation",
+      "evaluation": "llm_assessed",
+      "profile_field": null,
+      "operator": null,
+      "value_number": null,
+      "value_text": null,
+      "quote_fr": "Le Concours d'innovation a pour objectif de soutenir et encourager la création et le développement d'entreprises fortement innovantes nées de la recherche de pointe française.",
+      "source_id": "ilab_dge_page",
+      "source_text_sha256": "5d07f4e0743b4711371a28922d59e5654485c5ab1567fc0b869ed064f6cc97d4",
+      "quote_verified": true,
+      "review_status": "draft",
+      "reviewer_note": null,
+      "extraction_note": null
+    }
+  ],
+  "rejected_candidates": [],
+  "catalogue_version": 1,
+  "review_status": "draft",
+  "extraction": {
+    "model_calls": 1,
+    "cached_calls": 0,
+    "total_tokens": 2305,
+    "models": [
+      "openai/gpt-oss-120b"
+    ]
+  }
+}

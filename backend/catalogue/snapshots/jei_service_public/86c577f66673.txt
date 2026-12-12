@@ -1,0 +1,380 @@
+Jeune entreprise innovante (JEI), de croissance (JEC), universitaire (JEU) ou à impact (JEII)
+Vérifié le 01 décembre 2026 - Entreprendre Service Public / Direction de l'information légale et administrative (Premier ministre), Ministère chargé de l'économie
+Une nouvelle entreprise qui investit dans la recherche et le développement (R&D) a le statut de jeune entreprise innovante (JEI), de jeune entreprise universitaire (JEU) ou de jeune entreprise de croissance (JEC) ou de jeune entreprise innovante à impact (JEII). Elle peut bénéficier d'exonérations fiscales et sociales.
+Entreprise créée avant le 1er janvier 2023
+Pour avoir le statut de jeune entreprise innovante (JEI), l'entreprise doit remplir les conditions suivantes :
+Être une PME: titleContent : elle doit employer moins de 250 personnes et réaliser un chiffre d'affaire inférieur à 50 millions € ou doit avoir un bilan total inférieur à 43 millions €
+Pour bénéficier des exonérations fiscales et sociales : elle doit avoir été créée depuis moins de 11 ans (l'entreprise perd définitivement le statut de JEI l'année de son 11e anniversaire)
+Elle doit réaliser des dépenses de R&D représentant au moins 20 % des charges. Le calcul de ce taux ne prend pas en compte les charges de cessions d'actions ou d'obligations, les pertes de change et les charges engagées auprès d'autres JEI réalisant des projets de R&D.
+Son capital doit être détenu pour 50 % au minimum par les personnes ou entités suivantes :
+Personne physique: titleContent : entrepreneur individuel (EI), particulier.
+Société répondant aux mêmes critères de taille qu'une PME: titleContent dont le capital est lui-même détenu à 50 % au moins par des personnes physiques. Cette société n'a pas besoin d'être une JEI.
+Association ou fondation reconnue d'utilité publique à caractère scientifique.
+Établissement public de recherche et d'enseignement ou une de ses filiales.
+Autre société qualifiée de jeune entreprise innovante (JEI).
+Société d'investissement.
+Elle exerce une activité nouvelle : c'est-à-dire qu'elle n'a pas été créée dans le cadre d'une concentration: titleContent, d'une restructuration, d'une extension d'activités déjà existantes ou d'une reprise de telles activités
+Attention
+Dans certains cas, ce n’est pas le nouveau seuil de dépenses de R&D de 20 % mais l’ancien, fixé à 15 % qui continue à s’appliquer :
+Pour les entreprises soumises à l’IR, l’ancien seuil de 15 %de dépenses de R&D continue à s’appliquer jusqu’à l’exercice 2024 inclus. Par exemple, si une entreprise sous IR réalise 17 % de dépenses de recherche en 2024, le seuil minimal de dépenses de recherche pour obtenir le statut de JEI est respecté.
+Pour les entreprises soumises à l’IS, l’ancien seuil de 15 % de dépenses de R&D continue à s’appliquer pour tous les exercices clos avant le 1er mars 2025. Ainsi, quand une entreprise sous IS réalise en 2024 des dépenses de R&D représentant par exemple 16 % de ses charges, le seuil minimal de dépenses de recherche pour obtenir le statut de JEI est respecté.
+Bofip-Impôts n°BOI-BIC-CHAMP-80-20-20-10-180 relatif à la condition du volume de dépenses de recherche (JEI et JEC)
+Entreprise créée à partir du 1er janvier 2023
+Pour avoir le statut de jeune entreprise innovante (JEI), l'entreprise doit remplir les conditions suivantes :
+Être une PME: titleContent : elle doit employer moins de 250 personnes et réaliser un chiffre d'affaire inférieur à 50 millions € ou doit avoir un bilan total inférieur à 43 millions €
+Elle doit avoir été créée depuis moins de 8 ans pour bénéficier des exonérations sociale et fiscale (l'entreprise perd définitivement le statut de JEI l'année de son 8e anniversaire)
+Elle doit réaliser des dépenses de R&D représentant au moins 20 % des charges. Le calcul de ce taux ne prend pas en compte les charges de cessions d'actions ou d'obligations, les pertes de change et les charges engagées auprès d'autres JEI réalisant des projets de R&D.
+Son capital doit être détenu pour 50 % au minimum par les personnes ou entités suivantes :
+Personne physique: titleContent : entrepreneur individuel (EI), particulier.
+Société répondant aux mêmes critères de taille qu'une PME: titleContent dont le capital est lui-même détenu à 50 % au moins par des personnes physiques. Cette société n'a pas besoin d'être une JEI.
+Association ou fondation reconnue d'utilité publique à caractère scientifique.
+Établissement public de recherche et d'enseignement ou une de ses filiales.
+Autre société qualifiée de jeune entreprise innovante (JEI).
+Société d'investissement.
+Elle exerce une activité nouvelle : c'est-à-dire qu'elle n'a pas été créée dans le cadre d'une concentration: titleContent, d'une restructuration, d'une extension d'activités déjà existantes ou d'une reprise de telles activités
+Attention
+Dans certains cas, ce n’est pas le nouveau seuil de dépenses de R&D de 20 % mais l’ancien, fixé à 15 % qui continue à s’appliquer :
+Pour les entreprises soumises à l’IR, l’ancien seuil de 15 % de dépenses de R&D continue à s’appliquer jusqu’à l’exercice 2024 inclus. Par exemple, si une entreprise sous IR réalise 17 % de dépenses de recherche en 2024, le seuil minimal de dépenses de recherche pour obtenir le statut de JEI est respecté.
+Pour les entreprises soumises à l’IS, l’ancien seuil de 15 % de dépenses de R&D continue à s’appliquer pour tous les exercices clos avant le 1er mars 2025. Ainsi, quand une entreprise sous IS réalise en 2024 des dépenses de R&D représentant par exemple 16 % de ses charges, le seuil minimal de dépenses de recherche pour obtenir le statut de JEI est respecté.
+Bofip-Impôts n°BOI-BIC-CHAMP-80-20-20-10-180 relatif à la condition du volume de dépenses de recherche (JEI et JEC)
+Exonération d'impôt sur les bénéfices
+Une JEI: titleContent créée avant le 31 décembre 2023 peut bénéficier d'une exonération d'impôts sur les bénéfices égale à 100 % lors de son 1er exercice bénéficiaire: titleContent.
+Lorsque la JEI ne remplit plus une des conditions requises, elle perd le bénéfice de l'exonération totale d'impôt sur les bénéfices pour son 1er exercice bénéficiaire. En revanche, elle peut bénéficier d'une exonération d'impôt sur les bénéfices à hauteur de 50 % pour l'exercice au cours duquel elle a cessé de remplir une des conditions requises et pour l'exercice suivant.
+Attention
+Les JEI créées à partir du 1er janvier 2024 ne peuvent plus bénéficier d'une exonération d'impôt sur les bénéfices.
+Exonération de taxe sur les propriétés bâties
+Les communes et leurs établissements publics de coopération intercommunale (EPCI) à fiscalité propre peuvent, sur délibération, décider d'exonérer de taxe foncière sur les propriétés bâties sur la totalité de la part qui leur revient les bâtiments appartenant à des JEI: titleContent créées avant le 31 décembre 2028.
+Pour obtenir l'exonération, l'entreprise doit souscrire une déclaration auprès du service des impôts des entreprises (SIE)dont elle dépend :
+Cette déclaration doit être souscrite avant le 1er janvier de la première année au cours de laquelle elle veut bénéficier de cette exonération.
+Elle dure 7 ans.
+Exonération de cotisation foncière des entreprises (CFE)
+Les communes et leurs établissements publics de coopération intercommunale (EPCI) à fiscalité propre peuvent, sur délibération, décider d'exonérer les JEI créées avant le 31 décembre 2028.
+Cette exonération porte sur la part de la cotisation foncière des entreprises (CFE) qui revient à chaque commune ou EPIC doté d'une fiscalité propre.
+Elle dure 7 ans.
+L'entreprise doit faire une demande d'exonération pour chaque établissement auprès du service des impôts des entreprises (SIE) dont l'établissement relève :
+La demande doit être faite au plus tard à l'une des dates suivantes selon la situation de l'entreprise :
+Le 2e jour ouvré: titleContent suivant le 1er mai de l'année précédent celle pour laquelle l'exonération est demandée
+En cas de création d'établissement, de changement d'exploitant ou d'activité en cours d'année : le 2e jour ouvré suivant le 1er mai de l'année suivant celle de la création ou du changement. Vous devez fournir une déclaration provisoire avant le 1er janvier de l'année suivant celle de la création ou du changement.
+Une JEI peut-elle cumuler plusieurs avantages fiscaux ?
+Une JEI: titleContent qui bénéficie de l'exonération d'impôt sur les bénéfices peut aussi demander à bénéficier du crédit d'impôt recherches (CIR).
+En revanche, elle ne pourra pas bénéficier en plus des exonérations et des avantages accordés aux entreprises suivantes :
+Entreprise nouvelle
+Entreprise créée en zone France ruralités revitalisations (FRR)
+Entreprise créée dans un bassin urbain dynamique (BUD)
+Entreprise créée en zone de développement prioritaire (ZDP)
+Si l'entreprise remplit les conditions pour bénéficier de l'un de ces régimes, elle doit opter pour bénéficier du régime de la JEI. En effet, elle est soumise par défaut au régime de l'une des catégorie mentionnées ci-dessus. En optant pour le régime de la JEI, elle renonce aux exonérations que lui procurait son autre régime.
+Cette option peut être prise à l'un des moments suivants :
+Dans les 9 mois suivants le début de son activité
+Dans les 9 premiers mois de l'exercice comptable au cours duquel l'option est exercée
+Cette option est irrévocable: titleContent.
+Une jeune entreprise innovante créée avant le 31 décembre 2028 peut bénéficier d'une exonération de cotisations patronales d'assurances sociales et d'allocations familiales.
+L'exonération s'applique si les 2 conditions suivantes sont respectées :
+La part du montant des rémunérations mensuelles prise en compte ne doit pas dépasser 8 538,07 €.
+Le montant de l'exonération ne doit pas dépasser 240 300 € par établissement et par année civile.
+Les rémunérations concernées sont celles qui sont versées aux personnes suivantes :
+Salariés exerçant une des fonctions suivantes :
+Ingénieur-chercheur
+Technicien
+Gestionnaire de projet de R&D
+Juriste chargés de la protection industrielle et des accords de technologies liées au projet
+Personnel chargé des tests pré-concurrentiels
+Personnel affecté directement à la réalisation d'opérations de conception de prototype ou installation pilote de nouveaux produits
+Mandataires sociaux qui participent, à titre principal, aux activités suivantes :
+Projet de recherche et de développement de l'entreprise
+Réalisation d'opérations de conception de prototypes ou installations pilotes de nouveaux produits
+Pour les établissements créés ou supprimés en cours d'année, la limite des cotisations exonérées par établissement et par année est calculée proportionnellement au nombre de mois de l'année au cours de desquels une rémunération a été versée à un salarié ou mandataire.
+Si, au cours d'une année, l'entreprise ne répond plus à l'une des conditions requises, elle perd le bénéfice de l'exonération pour l'année considérée. Elle le perd aussi pour les années suivantes tant qu'elle ne répond pas à l'ensemble des conditions d'une JEI: titleContent.
+Pour bénéficier de l'exonération, l'employeur doit être à jour de ses obligations déclaratives et de paiement de ses cotisations sociales.
+Pour bénéficier de l'exonération, l'entreprise n'a pas besoin de faire de déclaration préalable auprès de l'Urssaf. L'exonération est applicable tous les mois dès le début de l'exercice à partir du moment ou l'entreprise considère qu'elle satisfait les conditions requises pour bénéficier de cette exonération.
+L'entreprise applique elle-même l'exonération en remplissant le bordereau récapitulatif des cotisations.
+Une entreprise qui souhaite savoir si elle remplit les conditions pour être une JEI: titleContent peut envoyer à l'administration fiscale une demande d'avis.
+Cette demande doit être faite en prenant en compte le modèle suivant :
+Modèle de demande d'avis pour le statut de jeune entreprise innovante (JEI)
+Elle doit être adressée par lettre recommandée avec accusé de réception ou par remise directe contre décharge à la direction départementale des finances publiques dont l'entreprise dépend :
+À savoir
+Cette demande n'est pas une condition préalable pour pouvoir bénéficier des avantages fiscaux et sociaux.
+Entreprise créée avant le 1er janvier 2023
+Pour être une jeune entreprise universitaire (JEU), l'entreprise doit remplir les conditions suivantes :
+Être une PME: titleContent : elle emploie moins de 250 personnes et réalise un chiffre d'affaire inférieur à 50 millions € ou a un bilan total inférieur à 43 million €
+Pour bénéficier de l'exonération fiscale et sociale : elle doit avoir été créée depuis moins de 11 ans (l'entreprise perd définitivement le statut de JEI l'année de son 11e anniversaire)
+Elle doit être dirigée ou détenue à au moins 10 % par des personnes appartenant à l'une des catégories suivantes :
+Étudiant
+Diplômé depuis moins de 5 ans d'un master ou d'un doctorat
+Personne ayant des activité d'enseignement ou de recherche
+Elle doit avoir pour activité principale la valorisation de travaux de recherches auxquels les dirigeants ou associés ont participé au sein d'un établissement d'enseignement supérieur (au cours de leur scolarité ou dans l'exercice de leurs fonctions). Un contrat définissant les conditions de la valorisation doit avoir été conclue avec cet établissement
+Son capital doit être détenu pour 50 % au minimum par les personnes ou entités suivantes :
+Personne physique: titleContent : entrepreneur individuel (EI), particulier.
+Société répondant aux mêmes critères de taille qu'une PME: titleContent dont le capital est lui-même détenu à 50 % au moins par des personnes physiques. Cette société n'a pas besoin d'être une JEI.
+Association ou fondation reconnue d'utilité publique à caractère scientifique.
+Établissement public de recherche et d'enseignement ou une de ses filiales.
+Autre société qualifiée de jeune entreprise innovante (JEI).
+Société d'investissement.
+Elle exerce une activité nouvelle : c'est-à-dire qu'elle n'a pas été créée dans le cadre d'une concentration: titleContent, d'une restructuration, d'une extension d'activités déjà existantes ou d'une reprise de telles activités
+Entreprise créée à partir du 1er janvier 2023
+Pour être une jeune entreprise universitaire (JEU: titleContent), l'entreprise doit remplir les conditions suivantes :
+Être une PME: titleContent : elle emploie moins de 250 personnes et réalise un chiffre d'affaire inférieur à 50 millions € ou a un bilan total inférieur à 43 million €
+Elle doit avoir été créée depuis moins de 8 ans pour bénéficier des exonérations sociales et fiscales (l'entreprise perd définitivement le statut de JEI l'année de son 8e anniversaire)
+Elle doit être dirigée ou détenue à au moins 10 % par des personnes appartenant à l'une des catégories suivantes :
+Étudiant
+Diplômé depuis moins de 5 ans d'un master ou d'un doctorat
+Personne ayant des activité d'enseignement ou de recherche
+Elle doit avoir pour activité principale la valorisation de travaux de recherches auxquels les dirigeants ou associés ont participé au sein d'un établissement d'enseignement supérieur (au cours de leur scolarité ou dans l'exercice de leurs fonctions). Un contrat définissant les conditions de la valorisation doit avoir été conclue avec cet établissement
+Son capital doit être détenu pour 50 % au minimum par les personnes ou entités suivantes :
+Personne physique: titleContent : entrepreneur individuel (EI), particulier.
+Société répondant aux mêmes critères de taille qu'une PME: titleContent dont le capital est lui-même détenu à 50 % au moins par des personnes physiques. Cette société n'a pas besoin d'être une JEI.
+Association ou fondation reconnue d'utilité publique à caractère scientifique.
+Établissement public de recherche et d'enseignement ou une de ses filiales.
+Autre société qualifiée de jeune entreprise innovante (JEI).
+Société d'investissement.
+Elle exerce une activité nouvelle : c'est-à-dire qu'elle n'a pas été créée dans le cadre d'une concentration: titleContent, d'une restructuration, d'une extension d'activités déjà existantes ou d'une reprise de telles activités
+Exonération d'impôt sur les bénéfices
+Une JEU: titleContent créée avant le 31 décembre 2023 peut bénéficier d'une exonération d'impôts sur les bénéfices égale à 100 % lors de son 1er exercice bénéficiaire: titleContent.
+Elle peut ensuite bénéficier d'une exonération d'impôts sur les bénéfices égale à 50 % pour l'exercice bénéficiaire suivant.
+Lorsque la JEU ne remplit plus une des conditions requises, elle perd le bénéfice de l'exonération totale d'impôt sur les bénéfices pour son premier exercice bénéficiaire. En revanche, elle pourra bénéficier d'une exonération d'impôt sur les bénéfices à hauteur de 50 %pour l'exercice au cours duquel elle a cessé de remplir une des conditions requises et pour l'exercice suivant.
+À savoir
+Les JEU créées à partir du 1er janvier 2024 ne peuvent plus bénéficier d'une exonération d'impôt sur les bénéfices.
+Exonération de taxe sur les propriétés bâties
+Les communes et leurs établissements publics de coopération intercommunale (EPCI) à fiscalité propre peuvent, sur délibération, décider d'exonérer de taxe foncière sur les propriétés bâties sur la totalité de la part qui leur revient les bâtiments appartenant à des JEU: titleContent, créées avant le 31 décembre 2028.
+Pour obtenir l'exonération, l'entreprise doit souscrire une déclaration auprès du service des impôts des entreprises (SIE) dont elle dépend :
+Cette déclaration doit être faite avant le 1er janvier de la première année au cours de laquelle elle veut bénéficier de cette exonération.
+Elle dure 7 ans.
+Exonération de cotisation foncière des entreprises (CFE)
+Les communes et leurs établissements publics de coopération intercommunale (EPCI) à fiscalité propre peuvent, sur délibération, décider d'exonérer les JEU créées avant le 31 décembre 2028.
+Cette exonération porte sur la part de la cotisation foncière des entreprises qui revient à chaque commune ou EPIC doté d'une fiscalité propre.
+Elle dure 7 ans.
+L'entreprise faire une demande d'exonération pour chaque établissement auprès du service des impôts des entreprises (SIE) dont l'établissement relève :
+La demande doit être faite au plus tard à l'une des dates suivantes selon la situation de l'entreprise :
+Le 2e jour ouvré: titleContent suivant le 1er mai de l'année précédent celle pour laquelle l'exonération est demandée
+En cas de création d'établissement, de changement d'exploitant ou d'activité en cours d'année : le 2e jour ouvré suivant le 1er mai de l'année suivant celle de la création ou du changement. Vous devez fournir une déclaration provisoire avant le 1er janvier de l'année suivant celle de la création ou du changement.
+Le cumul d'exonérations est-il possible ?
+Une JEU: titleContent qui bénéficie de l'exonération d'impôt sur les bénéfices peut aussi demander à bénéficier du crédit d'impôt recherches (CIR).
+En revanche, elle ne pourra pas bénéficier en plus des exonérations et avantages accordés aux entreprises suivantes :
+Entreprise nouvelle
+Entreprise créée en zone de revitalisation rurale (ZFRR)
+Entreprise créée dans un bassin urbain dynamique (BUD)
+Entreprise créée en zone de développement prioritaire (ZDP)
+Si l'entreprise remplit les conditions pour bénéficier de l'un de ces régimes, elle doit opter pour bénéficier du statut de la JEU. En effet, elle est soumise par défaut au régime de l'une des catégorie mentionnées ci-dessus. En optant pour le régime de la JEU, elle renonce aux exonérations que lui procurait son autre régime.
+Cette option peut être prise à l'un des moments suivants :
+Dans les 9 mois suivants le début de son activité
+Dans les 9 premiers mois de l'exercice comptable au cours duquel l'option est exercée
+Cette option est irrévocable: titleContent.
+Une jeune entreprise universitaire (JEU) créée avant le 31 décembre 2028 peut bénéficier d'une exonération de cotisations patronales d'assurances sociales et d'allocations familiales.
+L'exonération s'applique si les 2 conditions suivantes sont respectées :
+La part du montant des rémunérations mensuelles prise en compte ne doit pas dépasser 8 538,07 €.
+Le montant de l'exonération ne doit pas dépasser 240 300 € par établissement et par année civile.
+Les rémunérations concernées sont celles qui sont versées aux personnes suivantes :
+Salariés exerçant une des fonctions suivantes :
+Ingénieur-chercheur
+Technicien
+Gestionnaire de projet de R&D
+Juriste chargés de la protection industrielle et des accords de technologies liées au projet
+Personnel chargé des tests pré-concurrentiels
+Personnel affecté directement à la réalisation d'opérations de conception de prototype ou installation pilote de nouveaux produits
+Mandataires sociaux qui participent, à titre principal, aux activités suivantes :
+Projet de recherche et de développement de l'entreprise
+Réalisation d'opérations de conception de prototypes ou installations pilotes de nouveaux produits
+Pour les établissements créés ou supprimés en cours d'année, la limite des cotisations exonérées par établissement et par année est calculée proportionnellement au nombre de mois de l'année au cours de desquels une rémunération a été versée à un salarié ou mandataire.
+Si, au cours d'une année, l'entreprise ne répond plus à l'une des conditions requises, elle perd le bénéfice de l'exonération pour l'année considérée. Elle le perd aussi pour les années suivantes tant qu'elle ne répond pas à l'ensemble des conditions d'une JEU: titleContent.
+Pour bénéficier de l'exonération, l'employeur doit être à jour de ses obligations déclaratives et de paiement de ses cotisations sociales.
+Pour bénéficier de l'exonération, l'entreprise n'a pas besoin de faire de déclaration préalable auprès de l'Urssaf. L'exonération est applicable tous les mois dès le début de l'exercice à partir du moment où l'entreprise considère qu'elle satisfait les conditions requises pour bénéficier de cette exonération.
+L'entreprise applique elle-même l'exonération en remplissant le bordereau récapitulatif des cotisations.
+Une entreprise qui souhaite savoir si elle remplit les conditions pour être une JEU: titleContent peut envoyer à l'administration fiscale une demande d'avis.
+Cette demande doit être faite en prenant en compte le modèle suivant :
+Modèle de demande d'avis pour les statut de jeune entreprise universitaire (JEU)
+Elle doit être adressée par lettre recommandée avec accusé de réception ou par remise directe contre décharge à la direction départementale des finances publiques dont l'entreprise dépend :
+À savoir
+Cette demande n'est pas une condition préalable pour pouvoir bénéficier des avantages fiscaux et sociaux.
+Pour avoir le statut de jeune entreprise de croissance (JEC), l'entreprise doit remplir les conditions suivantes :
+Être une PME: titleContent : elle emploie moins de 250 personnes et réalise un chiffre d'affaire inférieur à 50 millions € ou a un bilan total inférieur à 43 millions €
+Elle doit avoir été créée depuis moins de 8 ans pour bénéficier des exonérations sociale et fiscale (l'entreprise perd définitivement le statut de JEI l'année de son 8e anniversaire)
+Elle a réalisé des dépenses de R&D représentant entre 5 à 20 % des charges. Les pertes de change et les charges nettes sur cessions de valeurs mobilières de placement, fiscalement déductibles pour l'exercice comptable en cours ne sont pas prises en compte. Les charges engagées auprès d’autres jeunes entreprises de croissance ou jeunes entreprises innovantes réalisant des projets de recherche et de développement ne sont également pas prises en compte
+Elle remplit les critères de performance économique suivants :
+L'effectif de l'entreprise a augmenté d'au moins 100 % et d'au moins 10 salariés en équivalents temps plein (ETP), par rapport à celui constaté à la clôture de l’exercice qui précède l’avant dernier exercice .
+Le montant de ses dépenses de recherche au cours de l'exercice pour lequel l'effectif a augmenté n'a pas diminué par rapport à celui de l'exercice précédent
+Son capital doit être détenu pour 50 % au minimum par les personnes ou entités suivantes :
+Personne physique: titleContent : entrepreneur individuel (EI), particulier.
+Société répondant aux mêmes critères de taille qu'une PME: titleContent dont le capital est lui-même détenu à 50 % au moins par des personnes physiques. Cette société n'a pas besoin d'être une JEI.
+Association ou fondation reconnue d'utilité publique à caractère scientifique.
+Établissement public de recherche et d'enseignement ou une de ses filiales.
+Autre société qualifiée de jeune entreprise innovante (JEI).
+Société d'investissement.
+Elle exerce une activité nouvelle : c'est-à-dire qu'elle n'a pas été créée dans le cadre d'une concentration: titleContent, d'une restructuration, d'une extension d'activités déjà existantes ou d'une reprise de telles activités.
+Attention
+Dans certains cas, ce n’est pas le nouveau plafond de dépenses de R&D de 20 % mais l’ancien, fixé à 15 % qui continue à s’appliquer :
+Pour les entreprises soumises à l’IR, l’ancien plafond de 15 % de dépenses de R&D continue à s’appliquer jusqu’à l’exercice 2024 inclus. Par exemple, si une entreprise sous IR réalise 17 % de dépenses de recherche en 2024, le plafond de dépenses de recherche pour obtenir le statut de JEC n’est pas respecté.
+Pour les entreprises soumises à l’IS, l’ancien palfond de 15 % de dépenses de R&D continue à s’appliquer pour tous les exercices clos avant le 1er mars 2025. Ainsi, quand une entreprise sous IS réalise en 2024 des dépenses de R&D représentant par exemple 16 % de ses charges, le seuil minimal de dépenses de recherche pour obtenir le statut de JEC n’est pas respecté.
+Bofip-Impôts n°BOI-BIC-CHAMP-80-20-20-10-180 relatif à la condition du volume de dépenses de recherche (JEI et JEC)
+Exonération d'impôt sur les bénéfices
+Une JEC: titleContent créée avant le 1er janvier 2024 peut bénéficier d'une exonération d'impôts sur les bénéfices égale à 100 % lors de son 1er exercice bénéficiaire: titleContent.
+Elle peut ensuite bénéficier d'une exonération d'impôts sur les bénéfices égale à 50 % pour l'exercice bénéficiaire suivant.
+L'exonération d'impôt sur les bénéfices s'applique aux exercices clos à partir du 1er juin 2024.
+Lorsque la JEC ne remplit plus une des conditions requises, elle perd le bénéfice de l'exonération totale d'impôt sur les bénéfices pour son 1er exercice bénéficiaire. En revanche, elle peut bénéficier d'une exonération d'impôt sur les bénéfices à hauteur de 50 %pour l'exercice au cours duquel elle a cessé de remplir une des conditions requises et pour l'exercice suivant.
+À savoir
+Les JEC créées à partir du 1er janvier 2024 ne peuvent pas bénéficier d'une exonération d'impôt sur les bénéfices.
+Exonération de taxe sur les propriétés bâties
+Les communes et leurs établissements publics de coopération intercommunale (EPCI) à fiscalité propre peuvent, sur délibération, décider d'exonérer de taxe foncière sur les propriétés bâties sur la totalité de la part qui leur revient les bâtiments appartenant à des JEC: titleContent, créées avant le 31 décembre 2028.
+Pour obtenir l'exonération, l'entreprise doit souscrire une déclaration auprès du service des impôts des entreprises (SIE) dont elle dépend :
+Cette déclaration doit être souscrite avant le 1er janvier de la première année au cours de laquelle elle veut bénéficier de cette exonération.
+Elle dure 7 ans.
+Exonération de cotisation foncière des entreprises (CFE)
+Les communes et leurs établissements publics de coopération intercommunale (EPCI) à fiscalité propre peuvent, sur délibération, décider d'exonérer les JEC créées avant le 31 décembre 2028.
+Cette exonération porte sur la part de la cotisation foncière des entreprises (CFE) qui revient à chaque commune ou EPIC doté d'une fiscalité propre.
+Elle dure 7 ans.
+L'entreprise faire une demande d'exonération pour chaque établissement auprès du service des impôts des entreprises (SIE) dont l'établissement relève :
+La demande doit être faite au plus tard à l'une des dates suivantes selon la situation de l'entreprise :
+Le 2e jour ouvré: titleContent suivant le 1er mai de l'année précédent celle pour laquelle l'exonération est demandée
+En cas de création d'établissement, de changement d'exploitant ou d'activité en cours d'année : le 2e jour ouvré suivant le 1er mai de l'année suivant celle de la création ou du changement. Une déclaration provisoire doit être fournie avant le 1er janvier de l'année suivant celle de la création ou du changement.
+Le cumul d'exonérations est-il possible ?
+Une JEI: titleContent qui bénéficie de l'exonération d'impôt sur les bénéfices peut aussi demander à bénéficier du crédit d'impôt recherches (CIR).
+En revanche, elle ne pourra pas bénéficier en plus des exonérations et des avantages accordés aux entreprises suivantes :
+Entreprise nouvelle
+Entreprise créée en zone France ruralités revitalisations (FRR)
+Entreprise créée dans un bassin urbain dynamique (BUD)
+Entreprise créée en zone de développement prioritaire (ZDP)
+Si l'entreprise remplit les conditions pour bénéficier de l'un de ces régimes, elle doit opter pour bénéficier du régime de la JEI. En effet, elle est soumise par défaut au régime de l'une des catégorie mentionnées ci-dessus. En optant pour le régime de la JEI, elle renonce aux exonérations que lui procurait son autre régime.
+Cette option peut être prise à l'un des moments suivants :
+Dans les 9 mois suivants le début de son activité
+Dans les 9 premiers mois de l'exercice comptable au cours duquel l'option est exercée
+Cette option est irrévocable: titleContent.
+Une jeune entreprise de croissance (JEC) créée avant le 31 décembre 2028 peut bénéficier d'une exonération de cotisations patronales d'assurances sociales et d'allocations familiales.
+L'exonération s'applique si les 2 conditions suivantes sont respectées :
+La part du montant des rémunérations mensuelles prise en compte ne doit pas dépasser 8 538,07 €.
+Le montant de l'exonération ne doit pas dépasser 240 300 € par établissement et par année civile.
+Les rémunérations concernées sont celles qui sont versées aux personnes suivantes :
+Salariés exerçant une des fonctions suivantes :
+Ingénieur-chercheur
+Technicien
+Gestionnaire de projet de R&D
+Juriste chargés de la protection industrielle et des accords de technologies liées au projet
+Personnel chargé des tests pré-concurrentiels
+Personnel affecté directement à la réalisation d'opérations de conception de prototype ou installation pilote de nouveaux produits
+Mandataires sociaux qui participent, à titre principal, aux activités suivantes :
+Projet de recherche et de développement de l'entreprise
+Réalisation d'opérations de conception de prototypes ou installations pilotes de nouveaux produits
+Pour les établissements créés ou supprimés en cours d'année, la limite des cotisations exonérées par établissement et par année est calculée proportionnellement au nombre de mois de l'année au cours de desquels une rémunération a été versée à un salarié ou mandataire.
+Si, au cours d'une année, l'entreprise ne répond plus à l'une des conditions requises, elle perd le bénéfice de l'exonération pour l'année considérée. Elle le perd aussi pour les années suivantes tant qu'elle ne répond pas à l'ensemble des conditions d'une JEC: titleContent.
+Pour bénéficier de l'exonération, l'employeur doit être à jour de ses obligations déclaratives et de paiement de ses cotisations sociales.
+Pour bénéficier de l'exonération, l'entreprise n'a pas besoin de faire de déclaration préalable auprès de l'Urssaf. L'exonération est applicable tous les mois dès le début de l'exercice à partir du moment ou l'entreprise considère qu'elle satisfait les conditions requises pour bénéficier de cette exonération.
+L'entreprise applique elle-même l'exonération en remplissant le bordereau récapitulatif des cotisations.
+Un nouveau statut de jeune entreprise innovante à impact (JEII: titleContent) est créé, dans le but de soutenir les PME: titleContent engagées dans des projets de recherche à forte utilité sociale ou environnementale. Étant une sous-catégorie du dispositif JEI: titleContent, les JEII bénéficient de l’ensemble des avantages accordés aux JEI.
+Pour avoir le statut de jeune entreprise innovante à impact (JEII), l'entreprise doit remplir les conditions suivantes :
+Être une PME: titleContent : elle doit employer moins de 250 personnes et réaliser un chiffre d'affaire inférieur à 50 millions € ou doit avoir un bilan total inférieur à 43 millions €
+Pour bénéficier des exonérations fiscales et sociales : elle doit avoir été créée depuis :
+Moins de 8 ans (l'entreprise perd définitivement le statut de JEII l'année de son 8e anniversaire) si l’entreprise est créée après le 1er janvier 2023
+Moins de 11 ans (l'entreprise perd définitivement le statut de JEII l'année de son 11e anniversaire) si l’entreprise est créée avant le 1er janvier 2023
+Elle doit réaliser des dépenses de R&D représentant entre 5 % et 20 % des charges. Le calcul de ce taux ne prend pas en compte les charges de cessions d'actions ou d'obligations, les pertes de change et les charges engagées auprès d'autres JEI réalisant des projets de R&D.
+Son capital doit être détenu pour 50 % au minimum par les personnes ou entités suivantes :
+Personne physique: titleContent : entrepreneur individuel (EI), particulier.
+Société répondant aux mêmes critères de taille qu'une PME: titleContent dont le capital est lui-même détenu à 50 % au moins par des personnes physiques. Cette société n'a pas besoin d'être une JEI.
+Association ou fondation reconnue d'utilité publique à caractère scientifique.
+Établissement public de recherche et d'enseignement ou une de ses filiales.
+Autre société qualifiée de jeune entreprise innovante (JEI).
+Société d'investissement.
+Elle exerce une activité nouvelle : c'est-à-dire qu'elle n'a pas été créée dans le cadre d'une concentration: titleContent, d'une restructuration, d'une extension d'activités déjà existantes ou d'une reprise de telles activités
+Pour prétendre au statut JEII, l’entreprise doit également répondre aux critères ESUS « Entreprise solidaire d’utilité sociale » ou aux conditions requises des sociétés commerciales pour relever de l’économie sociale et solidaire (ESS).
+Voici les démarches à suivre pour demander l’agrément ESUS :
+Qu'est-ce que l'agrément « Entreprise solidaire d’utilité sociale » ?
+En savoir plus
+Code du travail : article L3332-17-1
+Conditions relatives à l’agrément « entreprise solidaire d’utilité sociale » (JEII)
+LOI n° 2014-856 du 31 juillet 2014 relative à l'économie sociale et solidaire (1)
+Conditions requises des sociétés commerciales pour relever de l’ESS : article 1 (JEII)
+Exonération d'impôt sur les bénéfices
+Une JEII: titleContent créée avant le 31 décembre 2023 peut bénéficier d'une exonération d'impôts sur les bénéfices égale à 100 % lors de son 1er exercice bénéficiaire: titleContent.
+Lorsque la JEII ne remplit plus une des conditions requises, elle perd le bénéfice de l'exonération totale d'impôt sur les bénéfices pour son 1er exercice bénéficiaire. En revanche, elle peut bénéficier d'une exonération d'impôt sur les bénéfices à hauteur de 50 %pour l'exercice au cours duquel elle a cessé de remplir une des conditions requises et pour l'exercice suivant.
+Attention
+Les JEII créées à partir du 1er janvier 2024 ne peuvent plus bénéficier d'une exonération d'impôt sur les bénéfices.
+Exonération de taxe sur les propriétés bâties
+Les communes et leurs établissements publics de coopération intercommunale (EPCI) à fiscalité propre peuvent, sur délibération, décider d'exonérer de taxe foncière sur les propriétés bâties sur la totalité de la part qui leur revient les bâtiments appartenant à des JEII: titleContent créées avant le 31 décembre 2028.
+Pour obtenir l'exonération, l'entreprise doit souscrire une déclaration auprès du service des impôts des entreprises (SIE) dont elle dépend :
+Cette déclaration doit être souscrite avant le 1er janvier de la première année au cours de laquelle elle veut bénéficier de cette exonération.
+Elle dure 7 ans.
+Attention
+L’exonération de taxe sur les propriétés bâties impose de respecter toutes les conditions de la JEII. Toutefois, jusqu’au 1er janvier 2026, ce n’est pas le nouveau seuil de dépenses de recherche qui s’applique 20 % mais l’ancien, s’élevant à15 %.
+Exonération de cotisation foncière des entreprises (CFE)
+Les communes et leurs établissements publics de coopération intercommunale (EPCI) à fiscalité propre peuvent, sur délibération, décider d'exonérer les JEII créées avant le 31 décembre 2028.
+Cette exonération porte sur la part de la cotisation foncière des entreprises (CFE) qui revient à chaque commune ou EPIC doté d'une fiscalité propre.
+Elle dure 7 ans.
+L'entreprise doit faire une demande d'exonération pour chaque établissement auprès du service des impôts des entreprises (SIE)dont l'établissement relève :
+La demande doit être faite au plus tard à l'une des dates suivantes selon la situation de l'entreprise :
+Le 2e jour ouvré: titleContent suivant le 1er mai de l'année précédent celle pour laquelle l'exonération est demandée
+En cas de création d'établissement, de changement d'exploitant ou d'activité en cours d'année : le 2e jour ouvré suivant le 1er mai de l'année suivant celle de la création ou du changement. Vous devez fournir une déclaration provisoire avant le 1er janvier de l'année suivant celle de la création ou du changement.
+Une JEII peut-elle cumuler plusieurs avantages fiscaux ?
+Une JEII: titleContent qui bénéficie de l'exonération d'impôt sur les bénéfices peut aussi demander à bénéficier du crédit d'impôt recherches (CIR).
+En revanche, elle ne pourra pas bénéficier en plus des exonérations et des avantages accordés aux entreprises suivantes :
+Entreprise nouvelle
+Entreprise créée en zone France ruralités revitalisations (FRR)
+Entreprise créée dans un bassin urbain dynamique (BUD)
+Entreprise créée en zone de développement prioritaire (ZDP)
+Si l'entreprise remplit les conditions pour bénéficier de l'un de ces régimes, elle doit opter pour bénéficier du régime de la JEI. En effet, elle est soumise par défaut au régime de l'une des catégorie mentionnées ci-dessus. En optant pour le régime de la JEI, elle renonce aux exonérations que lui procurait son autre régime.
+Cette option peut être prise à l'un des moments suivants :
+Dans les 9 mois suivants le début de son activité
+Dans les 9 premiers mois de l'exercice comptable au cours duquel l'option est exercée
+Cette option est irrévocable: titleContent.
+Une jeune entreprise innovante à impact créée avant le 31 décembre 2028 peut bénéficier d'une exonération de cotisations patronales d'assurances sociales et d'allocations familiales.
+L'exonération s'applique si les 2 conditions suivantes sont respectées :
+La part du montant des rémunérations mensuelles prise en compte ne doit pas dépasser 8 538,07 €.
+Le montant de l'exonération ne doit pas dépasser 240 300 € par établissement et par année civile.
+Les rémunérations concernées sont celles qui sont versées aux personnes suivantes :
+Salariés exerçant une des fonctions suivantes :
+Ingénieur-chercheur
+Technicien
+Gestionnaire de projet de R&D
+Juriste chargés de la protection industrielle et des accords de technologies liées au projet
+Personnel chargé des tests pré-concurrentiels
+Personnel affecté directement à la réalisation d'opérations de conception de prototype ou installation pilote de nouveaux produits
+Mandataires sociaux qui participent, à titre principal, aux activités suivantes :
+Projet de recherche et de développement de l'entreprise
+Réalisation d'opérations de conception de prototypes ou installations pilotes de nouveaux produits
+Pour les établissements créés ou supprimés en cours d'année, la limite des cotisations exonérées par établissement et par année est calculée proportionnellement au nombre de mois de l'année au cours de desquels une rémunération a été versée à un salarié ou mandataire.
+Si, au cours d'une année, l'entreprise ne répond plus à l'une des conditions requises, elle perd le bénéfice de l'exonération pour l'année considérée. Elle le perd aussi pour les années suivantes tant qu'elle ne répond pas à l'ensemble des conditions d'une JEI: titleContent.
+Pour bénéficier de l'exonération, l'employeur doit être à jour de ses obligations déclaratives et de paiement de ses cotisations sociales.
+Pour bénéficier de l'exonération, l'entreprise n'a pas besoin de faire de déclaration préalable auprès de l'Urssaf. L'exonération est applicable tous les mois dès le début de l'exercice à partir du moment ou l'entreprise considère qu'elle satisfait les conditions requises pour bénéficier de cette exonération.
+L'entreprise applique elle-même l'exonération en remplissant le bordereau récapitulatif des cotisations.
+Code général des impôts : articles 44 sexies-0 A et sexies A
+Exonérations fiscales
+Bofip-Impôts n°BOI-BIC-CHAMP-80-20-20-10-180 relatif à la condition du volume de dépenses de recherche (JEI et JEC)
+Exonérations fiscales
+Décret n°2008-1560 du 31 décembre 2008 sur la convention liant une jeune entreprise innovante et un établissement d'enseignement supérieur
+Décret n°2004-581 du 21 juin 2004 instituant une exonération des cotisations patronales de sécurité sociale en faveur de la jeune entreprise innovante
+Bofip-Impôts n° BOI-BIC-CHAMP-80-20-20 relatif à l'exonération des JEI
+Bofip-Impôts n° BOI-lettre-000186-20140728- Modèle de demande d'avis au titre du dispositif de jeune entreprise innovante (JEI)
+Lettre circulaire n°2009-091 du 8 décembre 2009 sur l'exonération de cotisations patronales pour les JEU (PDF - 0)
+Lettre circulaire n°2015-0000048 du 20 octobre 2015 sur l'exonération de cotisations patronales pour les jeunes entreprises innovantes (PDF - 0)
+Code du travail : article L3332-17-1
+Conditions relatives à l’agrément « entreprise solidaire d’utilité sociale » (JEII)
+LOI n° 2014-856 du 31 juillet 2014 relative à l'économie sociale et solidaire (1)
+Conditions requises des sociétés commerciales pour relever de l’ESS : article 1 (JEII)
+Connaître les aides fiscales à l’innovation dont on peut bénéficier
+Simulateur
+Modèle de demande d'avis pour les statut de jeune entreprise universitaire (JEU)
+Modèle de document
+Modèle de demande d'avis pour le statut de jeune entreprise innovante (JEI)
+Modèle de document
+Crédit d’impôt recherche (CIR)
+Zones France ruralités revitalisation (ZFRR) et Zones France ruralités revitalisation (ZFRR+) : exonérations fiscales
+PME :
+Petite et moyenne entreprise
+JEI :
+Jeune entreprise innovante
+JEU :
+Jeune entreprise universitaire
+JEC :
+Jeune entreprise de croissance
+JEII :
+Jeune entreprise innovante à impact
+Individu qui possède une personnalité juridique, ce qui lui permet de conclure des actes juridiques
+Soit fusion de 2 ou plusieurs entreprises initialement indépendantes, soit acquisition du contrôle d'une entreprise (total ou partiel) par des personnes détenant déjà le contrôle d'une entreprise ou par une ou plusieurs entreprises
+L'entreprise a produit des bénéfices (les produits sont supérieurs aux charges)
+Jour effectivement travaillé dans une entreprise ou une administration. On en compte 5 par semaine.
+Définitif, sur lequel on ne peut revenir
+PME :
+Petite et moyenne entreprise
+JEI :
+Jeune entreprise innovante
+JEU :
+Jeune entreprise universitaire
+JEC :
+Jeune entreprise de croissance
+JEII :
+Jeune entreprise innovante à impact

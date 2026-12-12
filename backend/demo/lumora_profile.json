@@ -1,0 +1,28 @@
+{
+  "profile_id": "demo-lumora",
+  "display_name": "Lumora Health Labs (FICTIONAL demo company)",
+  "synthetic": true,
+  "description": "Lumora Health Labs is a fictional pre-seed start-up based in Lyon. It is building an AI system that reads hospital discharge letters and medical reports in French and turns them into structured, coded data for clinicians and hospital information systems. The product is a new software platform, not yet on the market: a working prototype has been tested on synthetic documents (technology readiness around level 4). The team of 4 develops its own document-understanding models and evaluation datasets. The founders want to scale to hospitals across France and Europe within three years. A written business plan with a three-year financial forecast exists.",
+  "values": {
+    "company_registration_date": {"value": "2025-03-14", "provenance": "founder_declared"},
+    "employees": {"value": 4, "provenance": "founder_declared"},
+    "annual_revenue_eur": {"value": 80000, "provenance": "founder_declared"},
+    "located_in_france": {"value": true, "provenance": "founder_declared"},
+    "region": {"value": "Auvergne-Rhône-Alpes", "provenance": "founder_declared"},
+    "legal_form": {"value": "SAS", "provenance": "founder_declared"},
+    "capital_held_by_eligible_holders_ratio": {"value": 1.0, "provenance": "founder_declared"},
+    "is_new_activity_not_restructuring": {"value": true, "provenance": "founder_declared"},
+    "subject_to_real_tax_regime": {"value": true, "provenance": "founder_declared"},
+    "member_state_eu_or_associated": {"value": true, "provenance": "founder_declared"},
+    "company_not_yet_created": {"value": false, "provenance": "founder_declared"},
+    "project_trl": {"value": 4, "provenance": "founder_declared"},
+    "founder_age": {"value": 27, "provenance": "founder_declared"},
+    "founder_receives_are": {"value": true, "provenance": "founder_declared"},
+    "founder_had_acre_last_3_years": {"value": false, "provenance": "founder_declared"},
+    "founder_has_effective_control": {"value": true, "provenance": "founder_declared"},
+    "has_business_plan": {"value": true, "provenance": "founder_declared"},
+    "business_in_qpv": {"value": false, "provenance": "founder_declared"},
+    "business_in_zfrr": {"value": false, "provenance": "founder_declared"}
+  },
+  "_note": "rd_expense_ratio and balance_sheet_total_eur are intentionally missing: the demo shows the human checkpoint where the founder supplies the R&D ratio and JEI is reassessed."
+}

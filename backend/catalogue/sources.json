@@ -1,0 +1,108 @@
+{
+  "_note": "Official sources only. Third-party aggregators may be used for discovery but never as evidence. Each URL is fetched, snapshotted and hashed by scripts/ingest_sources.py.",
+  "sources": [
+    {
+      "id": "bft_bpifrance",
+      "programme_id": "bourse_french_tech",
+      "authority": "Bpifrance",
+      "kind": "html",
+      "url": "https://www.bpifrance.fr/catalogue-offres/bourse-french-tech",
+      "fetch": "manual_only",
+      "access_note": "bpifrance.fr returns HTTP 403 to automated clients (CloudFront), including robots.txt. Requires a browser-saved copy in catalogue/manual/."
+    },
+    {
+      "id": "bft_emergence_bpifrance",
+      "programme_id": "bourse_french_tech_emergence",
+      "authority": "Bpifrance",
+      "kind": "html",
+      "url": "https://www.bpifrance.fr/Toutes-nos-solutions/Aides-concours-et-labels/Aides-a-l-innovation-projets-individuels/Bourse-French-Tech-Emergence",
+      "fetch": "manual_only",
+      "access_note": "bpifrance.fr returns HTTP 403 to automated clients (CloudFront), including robots.txt. Requires a browser-saved copy in catalogue/manual/."
+    },
+    {
+      "id": "ilab_bpifrance_page",
+      "programme_id": "concours_i_lab",
+      "authority": "Bpifrance",
+      "kind": "html",
+      "url": "https://www.bpifrance.fr/nos-appels-a-projets-concours/concours-dinnovation-i-lab",
+      "fetch": "manual_only",
+      "access_note": "bpifrance.fr returns HTTP 403 to automated clients (CloudFront), including robots.txt. Requires a browser-saved copy in catalogue/manual/."
+    },
+    {
+      "id": "ilab_reglement_28",
+      "programme_id": "concours_i_lab",
+      "authority": "Bpifrance / Ministère de l'Enseignement supérieur et de la Recherche",
+      "kind": "pdf",
+      "url": "https://www.bpifrance.fr/download/media-file/622208",
+      "fetch": "manual_only",
+      "access_note": "bpifrance.fr returns HTTP 403 to automated clients (CloudFront), including robots.txt. Requires a browser-saved copy in catalogue/manual/."
+    },
+    {
+      "id": "ilab_dge_page",
+      "programme_id": "concours_i_lab",
+      "authority": "Direction générale des Entreprises (Ministère de l'Économie)",
+      "kind": "html",
+      "url": "https://www.entreprises.gouv.fr/fr/innovation/concours-d-innovation-trois-volets-i-phd-i-lab-et-i-nov"
+    },
+    {
+      "id": "ftt_reglement_2026",
+      "programme_id": "french_tech_tremplin",
+      "authority": "Mission French Tech",
+      "kind": "pdf",
+      "url": "https://lafrenchtech.gouv.fr/app/uploads/2023/08/Reglement-French-Tech-Tremplin-Incubation-2026-Entrepreneurs.pdf",
+      "redistribute_text": false,
+      "reuse_note": "La French Tech legal notice is contradictory (Etalab 2.0 in the footer, reproduction forbidden without permission in the IP section). Only hash metadata and verified-quote hashes are stored; recapture the text locally with scripts/ingest_sources.py."
+    },
+    {
+      "id": "jei_service_public",
+      "programme_id": "jei",
+      "authority": "Service-Public (DILA)",
+      "kind": "html",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31188?lang=fr"
+    },
+    {
+      "id": "cir_service_public",
+      "programme_id": "cir",
+      "authority": "Service-Public (DILA)",
+      "kind": "html",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23533?lang=fr"
+    },
+    {
+      "id": "cii_service_public",
+      "programme_id": "cii",
+      "authority": "Service-Public (DILA)",
+      "kind": "html",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F35494?lang=fr"
+    },
+    {
+      "id": "acre_service_public",
+      "programme_id": "acre",
+      "authority": "Service-Public (DILA)",
+      "kind": "html",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F11677?lang=fr"
+    },
+    {
+      "id": "arce_service_public",
+      "programme_id": "arce",
+      "authority": "Service-Public (DILA)",
+      "kind": "html",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F15252?lang=fr"
+    },
+    {
+      "id": "pret_honneur_initiative",
+      "programme_id": "pret_honneur_initiative_france",
+      "authority": "Initiative France",
+      "kind": "html",
+      "url": "https://www.initiative-france.fr/espace-info/entrepreneuriat/454-comment-obtenir-le-pret-d-honneur-a-taux-zero-d-initiative-france.html",
+      "redistribute_text": false,
+      "reuse_note": "Initiative France legal notice: all rights reserved, reproduction requires prior permission. Only hash metadata and verified-quote hashes are stored; recapture the text locally with scripts/ingest_sources.py."
+    },
+    {
+      "id": "eic_accelerator_page",
+      "programme_id": "eic_accelerator",
+      "authority": "European Innovation Council (European Commission)",
+      "kind": "html",
+      "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en"
+    }
+  ]
+}
