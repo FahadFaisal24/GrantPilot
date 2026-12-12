@@ -7,6 +7,8 @@ services:
     name: grantpilot
     runtime: docker
     plan: free
+    # Deploy only when triggered manually, so the judged version stays fixed.
+    autoDeploy: false
     dockerfilePath: ./Dockerfile
     healthCheckPath: /api/health
     envVars:

@@ -22,4 +22,5 @@ RUN useradd --create-home app && mkdir -p backend/data && chown -R app backend/d
 USER app
 WORKDIR /app/backend
 EXPOSE 8000
-CMD ["sh", "-c", "uvicorn app.main:app --host 0.0.0.0 --port ${PORT}"]
+# exec: uvicorn replaces the shell as PID 1 and receives the stop signal (graceful shutdown).
+CMD ["sh", "-c", "exec uvicorn app.main:app --host 0.0.0.0 --port ${PORT}"]
