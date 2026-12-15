@@ -1,5 +1,5 @@
-import { useEffect, useState } from 'react'
-import { api } from '../../api'
+import { useEffect, useState, type ReactNode } from 'react'
+import { api, STATIC } from '../../api'
 import { Badge, ErrorBox, Spinner } from '../../components/ui'
 import { OUTCOME, fmtDate } from '../../labels'
 import type { Deliverables, Draft } from '../../types'
@@ -51,11 +51,12 @@ export default function DeliverablesTab({ ctx }: { ctx: CaseCtx }) {
           <span className="hint">From the snapshot confirmed on {fmtDate(c.confirmed_at)}</span>
         </div>
         <div className="buttons">
-          <a className="btn primary" href={api.exportUrl(c.id, 'html', false, personal)} target="_blank" rel="noreferrer">Open printable dossier (save as PDF)</a>
-          <a className="btn" href={api.exportUrl(c.id, 'html', true, personal)}>Download HTML</a>
-          <a className="btn" href={api.exportUrl(c.id, 'md', true, personal)}>Download Markdown</a>
-          <a className={`btn ${b.key_dates.length ? '' : 'disabled'}`} href={b.key_dates.length ? api.exportUrl(c.id, 'ics') : undefined}
-            aria-disabled={!b.key_dates.length}>Add key dates to calendar (.ics)</a>
+          <ExportLink caseId={c.id} fmt="html" open personal={personal} className="btn primary" onError={setError}>
+            Open printable dossier (save as PDF)</ExportLink>
+          <ExportLink caseId={c.id} fmt="html" personal={personal} className="btn" onError={setError}>Download HTML</ExportLink>
+          <ExportLink caseId={c.id} fmt="md" personal={personal} className="btn" onError={setError}>Download Markdown</ExportLink>
+          <ExportLink caseId={c.id} fmt="ics" personal={false} disabled={!b.key_dates.length}
+            className={`btn ${b.key_dates.length ? '' : 'disabled'}`} onError={setError}>Add key dates to calendar (.ics)</ExportLink>
         </div>
         <label className="check"><input type="checkbox" checked={personal} onChange={e => setPersonal(e.target.checked)} />
           Include my personal situation (age, unemployment benefits, ACRE history…). Leave this off if you will share the dossier.</label>
@@ -109,9 +110,10 @@ export default function DeliverablesTab({ ctx }: { ctx: CaseCtx }) {
         <p>The AI writes a short presentation from your description and company facts only (not your personal
           situation). GrantPilot then checks it: numbers that are not in your facts, unknown facts and risky claims are
           flagged. It stays out of the dossier until you approve it.</p>
-        <button className="primary" disabled={!!busy || !d.llm.configured || !c.profile.description.trim()}
+        <button className="primary" disabled={!!busy || !d.llm.configured || d.llm.mode === 'replay' || !c.profile.description.trim()}
           onClick={() => act('new', () => api.newDraft(c.id))}>
-          {busy === 'new' ? <Spinner label="Drafting… (up to a minute)" /> : !d.llm.configured ? 'AI is turned off on this server' : 'Draft with AI'}
+          {busy === 'new' ? <Spinner label="Drafting… (up to a minute)" /> : d.llm.mode === 'replay' ? 'AI drafting needs the server version (run locally)'
+            : !d.llm.configured ? 'AI is turned off on this server' : 'Draft with AI'}
         </button>
         {d.drafts.map(dr => <DraftCard key={dr.id} dr={dr} caseId={c.id} busy={busy} act={act} />)}
       </section>
@@ -159,4 +161,37 @@ function DraftCard({ dr, caseId, busy, act }: {
       )}
     </article>
   )
+}
+
+/** Server build: a plain link to the export endpoint. Static build: the file is generated in the browser. */
+function ExportLink({ caseId, fmt, personal, open = false, disabled = false, className, onError, children }: {
+  caseId: string; fmt: 'md' | 'html' | 'ics'; personal: boolean; open?: boolean; disabled?: boolean
+  className: string; onError: (msg: string) => void; children: ReactNode
+}) {
+  if (!STATIC) {
+    return (
+      <a className={className} aria-disabled={disabled} href={disabled ? undefined : api.exportUrl(caseId, fmt, !open, personal)}
+        {...(open ? { target: '_blank', rel: 'noreferrer' } : {})}>{children}</a>
+    )
+  }
+  async function generate() {
+    // Open the tab synchronously (inside the click) so pop-up blockers allow it, then fill it.
+    const tab = open ? window.open('', '_blank') : null
+    try {
+      const f = await api.exportFile(caseId, fmt, personal)
+      const url = URL.createObjectURL(new Blob([f.content], { type: `${f.media_type};charset=utf-8` }))
+      if (tab) tab.location.href = url
+      else {
+        const a = document.createElement('a')
+        a.href = url
+        a.download = f.filename
+        a.click()
+      }
+      setTimeout(() => URL.revokeObjectURL(url), 60_000)
+    } catch (e) {
+      tab?.close()
+      onError((e as Error).message)
+    }
+  }
+  return <button type="button" className={className} disabled={disabled} onClick={generate}>{children}</button>
 }

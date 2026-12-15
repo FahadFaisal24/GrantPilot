@@ -12,7 +12,7 @@ import os
 from datetime import datetime, timezone
 from pathlib import Path
 
-from .ingest import CATALOGUE_DIR
+from .paths import CATALOGUE_DIR
 from .schemas import Programme
 
 PROG_DIR = CATALOGUE_DIR / "programmes"

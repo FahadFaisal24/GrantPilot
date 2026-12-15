@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { api, savedCases } from '../api'
+import { api, savedCases, STATIC } from '../api'
 import { go } from '../nav'
 import { ErrorBox, Spinner } from '../components/ui'
 import { fmtDate } from '../labels'
@@ -56,8 +56,9 @@ export default function Home() {
               <textarea rows={5} value={description} onChange={e => setDescription(e.target.value)} maxLength={8000}
                 placeholder="What you build, how innovative it is, its stage, team, research links, market plans…" />
             </label>
-            <p className="hint">Your data is stored only in this GrantPilot server's local database. You add company
-              and founder facts on the next screen.</p>
+            <p className="hint">{STATIC ? 'Your data stays in this browser: nothing is sent to a server.'
+              : 'Your data is stored only in this GrantPilot server’s local database.'} You add company and founder
+              facts on the next screen.</p>
             <button className="primary" disabled={!!busy || !name.trim()}>
               {busy === 'new' ? <Spinner label="Creating…" /> : 'Create case'}
             </button>

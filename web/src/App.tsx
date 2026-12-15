@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
-import { api } from './api'
+import { api, STATIC } from './api'
+import { onEngineState } from './static/client'
 import type { AppConfig } from './types'
 import Home from './pages/Home'
 import CasePage from './pages/CasePage'
@@ -20,8 +21,10 @@ function useHash(): string {
 export default function App() {
   const hash = useHash()
   const [config, setConfig] = useState<AppConfig | null>(null)
-  const [offline, setOffline] = useState(false)
-  useEffect(() => { api.config().then(setConfig).catch(() => setOffline(true)) }, [])
+  const [offline, setOffline] = useState<string | null>(null)
+  const [engine, setEngine] = useState<string | null>(STATIC ? 'Starting…' : null)
+  useEffect(() => { api.config().then(setConfig).catch(e => setOffline((e as Error).message)) }, [])
+  useEffect(() => (STATIC ? onEngineState(s => setEngine(s.ready || s.error ? null : s.progress)) : undefined), [])
 
   const caseMatch = hash.match(/^#\/case\/([\w-]+)(?:\/(\w+))?/)
   const progMatch = hash.match(/^#\/catalogue\/([\w-]+)/)
@@ -39,12 +42,28 @@ export default function App() {
           <a href="#/catalogue" className={hash.startsWith('#/catalogue') ? 'active' : ''}>Programme rules</a>
         </nav>
         <span className="llm" title="AI provider used for qualitative criteria (optional)">
-          {config ? (config.llm.configured ? `AI: ${config.llm.provider} · ${config.llm.primary_model ?? ''}` : 'AI off: deterministic checks only') : ''}
+          {config ? (config.llm.mode === 'replay' ? 'AI: recorded answers (fictional demo only)'
+            : config.llm.configured ? `AI: ${config.llm.provider} · ${config.llm.primary_model ?? ''}` : 'AI off: deterministic checks only') : ''}
         </span>
       </header>
       {offline && (
         <div className="alert tone-bad container" role="alert">
-          Cannot reach the GrantPilot backend. Start it with <code>uvicorn app.main:app --port 8000</code> from <code>backend/</code>.
+          {STATIC ? <>{offline} Reload the page to try again.</>
+            : <>Cannot reach the GrantPilot backend. Start it with <code>uvicorn app.main:app --port 8000</code> from <code>backend/</code>.</>}
+        </div>
+      )}
+      {engine && !offline && (
+        <div className="alert tone-info container" role="status">
+          <span><b>Starting GrantPilot in your browser.</b> {engine} The first visit takes about 20–40 seconds; later
+            visits are faster.</span>
+        </div>
+      )}
+      {config?.static_site && (
+        <div className="alert tone-warn container" role="note">
+          <span><b>Static version.</b> GrantPilot runs entirely in your browser: your cases are stored on this device only
+            and nothing is sent to a server. There is no AI server here: the fictional demo replays its recorded AI
+            answers, and for your own description the qualitative criteria stay “to assess” (you can decide them
+            yourself). For live AI, run GrantPilot locally with a free Groq key (see the README).</span>
         </div>
       )}
       {config?.public_demo && (

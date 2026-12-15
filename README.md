@@ -12,6 +12,20 @@ exported until the founder confirms the results.
 
 ![Architecture](docs/architecture.png)
 
+## Live demo
+
+**https://fahadfaisal24.github.io/GrantPilot/** (static version: no account, no key, nothing to install).
+
+- The whole engine (eligibility rules, evidence checks, human checkpoint, audit trail, exports) runs **in your
+  browser**: Python compiled to WebAssembly with [Pyodide](https://pyodide.org). There is no server.
+- Your cases stay on your device, in the browser's storage.
+- The first visit downloads about 15 MB and takes 20–40 seconds to start. Later visits are faster.
+- **AI in the static version:** a static site cannot keep an API key secret, so it calls no AI.
+  - The fictional demo replays the AI answers recorded with `openai/gpt-oss-120b` (Groq Free plan), and you still
+    approve or override each one.
+  - For your own description, the qualitative criteria stay "to assess", and you can decide them yourself.
+  - For live AI, including the French draft, run GrantPilot locally (below) with a free Groq key.
+
 ## What makes it trustworthy
 
 | Principle | How it is enforced |
@@ -71,6 +85,15 @@ python -m uvicorn app.main:app --port 8000   # serves the UI at http://localhost
    printable dossier.
 7. **Audit trail:** every step, with an integrity check.
 
+### Static build (as deployed on GitHub Pages)
+
+```bash
+cd backend && python scripts/build_static_bundle.py   # packs the backend for the browser into web/public/py/
+cd ../web && npm ci && VITE_STATIC=1 npm run build    # Windows PowerShell: $env:VITE_STATIC="1"; npm run build
+```
+
+`.github/workflows/pages.yml` runs the tests, then this build, and publishes `web/dist` on every push to `main`.
+
 ## Configuration (`backend/.env`)
 
 | Variable | Default | Purpose |
@@ -91,7 +114,7 @@ python -m uvicorn app.main:app --port 8000   # serves the UI at http://localhost
 ## Tests
 
 ```bash
-cd backend && python -m pytest -q      # 126 tests, no network: LLM providers are simulated
+cd backend && python -m pytest -q      # 131 tests, no network: LLM providers are simulated
 cd web && npm run build && npm run lint
 ```
 

@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from .ingest import CATALOGUE_DIR
+from .paths import CATALOGUE_DIR
 from .schemas import Programme
 
 PROGRAMMES_DIR = CATALOGUE_DIR / "programmes"

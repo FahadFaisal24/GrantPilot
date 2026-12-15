@@ -73,7 +73,7 @@ def key_dates(snapshot: dict[str, Any], programmes: list[Programme]) -> list[Key
 # ------------------------------------------------------------------ iCalendar
 
 def _esc(text: str) -> str:
-    return text.replace("\\", "\\\\").replace(";", "\;").replace(",", "\\,").replace("\n", "\\n")
+    return text.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
 
 
 def _fold(line: str) -> str:

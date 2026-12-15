@@ -35,6 +35,10 @@ Cache hits are listed separately because they consume no provider tokens.
   that customer inputs and outputs are not used to train models. Processing takes place in the United States.
 - **Settings:** `reasoning_effort=low`, strict JSON-schema output, temperature 0 (assessor) and 0.3 (drafter).
 
+**Static version (GitHub Pages):** makes **no AI calls at all**. It has no key, so it plays back the 5 recorded
+demo answers (0 tokens) and reports "AI not available" for any other description. Every AI call counted below
+comes from the server version, which is run locally or deployed with Docker.
+
 ## 2. Calls and tokens
 
 ### Per run (one founder case)

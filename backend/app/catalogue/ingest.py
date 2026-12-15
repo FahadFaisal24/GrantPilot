@@ -24,8 +24,7 @@ from bs4 import BeautifulSoup
 from pypdf import PdfReader
 
 USER_AGENT = "GrantPilotResearchBot/0.1 (student project; respects robots.txt)"
-CATALOGUE_DIR = Path(__file__).resolve().parents[2] / "catalogue"
-SNAPSHOT_DIR = CATALOGUE_DIR / "snapshots"
+from .paths import CATALOGUE_DIR, SNAPSHOT_DIR  # noqa: E402,F401  (re-exported for existing imports)
 
 _NOISE_TAGS = ["script", "style", "noscript", "nav", "header", "footer", "form", "svg", "iframe", "button", "aside"]
 

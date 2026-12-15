@@ -1,12 +1,34 @@
 import type { AppConfig, AssessorRun, Audit, CaseView, CatalogueEntry, Deliverables, Draft, FieldSpec, Programme } from './types'
 
+import { staticCall, type StaticFile } from './static/client'
+
+/** Static build (GitHub Pages): the Python backend runs in the browser instead of on a server. */
+export const STATIC = import.meta.env.VITE_STATIC === '1'
+
 export class ApiError extends Error {
   status: number
   constructor(status: number, message: string) { super(message); this.status = status }
 }
 
+function errorMessage(body: unknown, fallback: string): string {
+  const d = (body as { detail?: unknown } | null)?.detail
+  const msg = typeof d === 'string' ? d : Array.isArray(d) ? d.map((x: { msg?: string }) => x.msg).join('; ') : fallback
+  return msg || fallback
+}
+
 async function call<T>(path: string, init?: RequestInit & { json?: unknown }): Promise<T> {
   const { json, ...rest } = init ?? {}
+  if (STATIC) {
+    let r
+    try {
+      r = await staticCall((rest.method ?? 'GET').toUpperCase(), path, {}, json !== undefined ? JSON.stringify(json) : null)
+    } catch (e) {
+      throw new ApiError(0, (e as Error).message)
+    }
+    if (r.status === 204) return undefined as T
+    if (r.status >= 400) throw new ApiError(r.status, errorMessage(r.json, `Error ${r.status}`))
+    return r.json as T
+  }
   let res: Response
   try {
     res = await fetch(`/api${path}`, {
@@ -20,9 +42,7 @@ async function call<T>(path: string, init?: RequestInit & { json?: unknown }): P
   if (res.status === 204) return undefined as T
   const body = await res.json().catch(() => ({}))
   if (!res.ok) {
-    const d = body?.detail
-    const msg = typeof d === 'string' ? d : Array.isArray(d) ? d.map((x: { msg?: string }) => x.msg).join('; ') : res.statusText
-    throw new ApiError(res.status, msg || `HTTP ${res.status}`)
+    throw new ApiError(res.status, errorMessage(body, res.statusText || `HTTP ${res.status}`))
   }
   return body as T
 }
@@ -58,6 +78,12 @@ export const api = {
   deleteDraft: (id: string, did: string) => call<void>(`/cases/${id}/drafts/${did}`, { method: 'DELETE' }),
   exportUrl: (id: string, fmt: 'md' | 'html' | 'ics', download = true, personal = false) =>
     `/api/cases/${id}/export.${fmt}?download=${download}&personal=${personal}`,
+  /** Static build only: the export is generated in the browser. */
+  exportFile: async (id: string, fmt: 'md' | 'html' | 'ics', personal = false): Promise<StaticFile> => {
+    const r = await staticCall('GET', `/cases/${id}/export.${fmt}`, { personal: String(personal) })
+    if (!r.file) throw new ApiError(r.status, errorMessage(r.json, `Error ${r.status}`))
+    return r.file
+  },
 }
 
 /** Case ids are remembered only in this browser (no server-side case list). */

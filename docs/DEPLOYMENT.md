@@ -1,15 +1,50 @@
-# Deployment (free, for judges)
+# Deployment
 
-The app runs as **one container**: FastAPI serves the API and the built React UI. The `Dockerfile` sets
-`PUBLIC_DEMO=true` (banner, cases auto-deleted after 24 h), `CATALOGUE_REVIEW_ENABLED=false`, and the abuse
-protections below. **No secret is baked into the image**, and neither are the two source texts that may not be
-redistributed (see `.dockerignore`).
+## Live: GitHub Pages (static, free, no card, no secret)
 
-> The Dockerfile has not yet been built locally because Docker is not installed on the development machine. The
-> first cloud build is its first test. The single-service mode it uses (`uvicorn app.main:app` serving `web/dist`)
-> was tested locally.
+**https://fahadfaisal24.github.io/GrantPilot/**
 
-## Option A: Render (free web service)
+GrantPilot's Python backend also runs **in the browser** with Pyodide (CPython compiled to WebAssembly):
+- `backend/app/static_api.py` answers the same API paths as the FastAPI server, with the same request
+  validation and the same payloads. A test checks this against the server.
+- The UI sends its requests to a Web Worker instead of to `/api`.
+- Cases are stored in a SQLite file kept in the browser's IndexedDB, so nothing is sent to a server.
+- Pyodide and its packages are loaded from the jsDelivr CDN (pinned to 314.0.8). The GrantPilot code
+  (`grantpilot.zip`, about 100 KB) and the `sqlmodel` wheel are served by GitHub Pages.
+
+**AI:** the static site holds no API key, so it calls no AI provider (`app/llm/replay.py`).
+- The fictional demo's 5 qualitative verdicts are replayed from `backend/demo/llm_cache_seed.json`. They are
+  still provisional until the visitor approves or overrides them.
+- Other descriptions get "AI not available here", and the criteria stay "to assess".
+- The AI draft needs the server version.
+
+**How it deploys:** `.github/workflows/pages.yml` runs on every push to `main`:
+1. backend tests;
+2. `scripts/build_static_bundle.py`;
+3. `VITE_STATIC=1 npm run build`;
+4. publishes `web/dist`.
+
+One-time setup: in the GitHub repository, go to **Settings → Pages → Build and deployment → Source** and select
+**GitHub Actions**.
+
+**Tested locally:** in headless Edge, served under `/GrantPilot/`, the full demo walkthrough works:
+- the engine starts in about 15 s;
+- the AI assessment uses 0 calls and 0 tokens, with 5 recorded answers;
+- review, confirmation and deliverables work;
+- the case is still there after a reload;
+- there are no console errors.
+
+## Server version (live AI): Docker
+
+The server version runs as **one container**: FastAPI serves the API and the built React UI. The `Dockerfile` sets
+`PUBLIC_DEMO=true` (banner, cases deleted after 24 h), `CATALOGUE_REVIEW_ENABLED=false` and the abuse protections
+below. No secret is baked into the image, and neither are the two source texts that may not be redistributed.
+The Dockerfile has not been built yet, because Docker is not installed on the development machine.
+
+Render and Hugging Face may ask for a card or a paid plan for Docker services. The static version above needs
+neither.
+
+### Option A: Render (free web service)
 
 1. Push the repository to GitHub. Check first that `backend/.env` and `backend/data/` are not committed; both are
    gitignored.
@@ -30,7 +65,7 @@ Free-plan notes (check Render's current free-tier terms before relying on them):
   - the UI explains a vanished case instead of showing a bare error;
   - the banner warns that cases are deleted on restart.
 
-## Option B: Hugging Face Spaces (Docker)
+### Option B: Hugging Face Spaces (Docker)
 
 1. Create a Space with the **Docker** SDK, then push this repository to it.
 2. In *Settings → Variables and secrets*, add the secret `GROQ_API_KEY` and the variable `PORT=7860` (the port
@@ -56,7 +91,7 @@ Free-plan notes (check Render's current free-tier terms before relying on them):
 
 ## Judge instructions (for Devpost)
 
-> Open <URL>, click **Open the fictional demo**, and follow the 7 steps in the README's "Try the demo". No account
-> or key is needed. Please do not enter real personal data: this is a public demo. Cases are deleted after 24 h of
-> inactivity and whenever the free server restarts (it sleeps after a period without visits, so the first load
-> can take about a minute).
+> Open https://fahadfaisal24.github.io/GrantPilot/ (the first load takes 20–40 seconds while the engine starts in
+> your browser), then click **Open the fictional demo** and follow "Try the demo" in the README. No account or key
+> is needed, and nothing you enter leaves your browser. The demo's AI step replays recorded answers. To see live AI,
+> run GrantPilot locally with a free Groq key (README, "Quick start").

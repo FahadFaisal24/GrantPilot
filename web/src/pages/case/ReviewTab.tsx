@@ -69,7 +69,11 @@ function AiRunner({ ctx }: { ctx: CaseCtx }) {
         the official criterion text, and must quote your description word for word as evidence. Quotes that cannot be
         found are discarded automatically. Every verdict is provisional until you review it.
       </p>
-      {llm?.configured ? (
+      {llm?.mode === 'replay' ? (
+        <p className="hint">Static version: nothing leaves your browser. For the fictional demo, the AI answers recorded
+          with {llm.primary_model} (Groq Free plan) are replayed; for any other description no AI verdict is available
+          here, and the criteria stay “to assess”.</p>
+      ) : llm?.configured ? (
         <p className="hint">Provider: <b>{llm.provider}</b> ({llm.plan ?? ''} plan) · model {llm.primary_model}
           {llm.fallback_model && ` (fallback ${llm.fallback_model})`}. Your description is sent to this provider
           {llm.provider === 'groq' && ' (processed in the United States; not used for training under its terms)'}. Your
@@ -84,7 +88,7 @@ function AiRunner({ ctx }: { ctx: CaseCtx }) {
           const ok = await ctx.run('ai', async () => { const r = await api.runAi(c.id); run = r.run; return r.case })
           if (ok) setLast(run)
         }}>
-        {busy === 'ai' ? <Spinner label="Assessing… (can take up to a minute on the free tier)" /> : noDesc ? 'Add a project description first' : 'Send description and assess'}
+        {busy === 'ai' ? <Spinner label="Assessing… (can take up to a minute on the free tier)" /> : noDesc ? 'Add a project description first' : llm?.mode === 'replay' ? 'Assess (recorded answers)' : 'Send description and assess'}
       </button>
       {last && (
         <div className="runreport">

@@ -2,51 +2,17 @@
 Orchestrator, which writes the audit trail."""
 from __future__ import annotations
 
-from typing import Any, Callable, Iterator, Optional
+from typing import Callable, Iterator
 
 from fastapi import APIRouter, Depends, HTTPException, Response
-from pydantic import BaseModel, Field
 from sqlmodel import Session
 
-from ..catalogue.schemas import FIELD_SPECS, OPERATORS_BY_TYPE, Programme
+from ..catalogue.schemas import Programme
 from ..cases.orchestrator import Orchestrator
 from ..llm.service import LLMService
 from .guard import AIGuard
-
-
-class CreateCase(BaseModel):
-    display_name: str = Field(min_length=1, max_length=200)
-    description: str = Field(default="", max_length=20000)
-    values: dict[str, Any] = {}
-
-
-class CreateDemo(BaseModel):
-    as_of: Optional[str] = None
-
-
-class UpdateProfile(BaseModel):
-    values: dict[str, Any] = {}
-    description: Optional[str] = Field(default=None, max_length=20000)
-    display_name: Optional[str] = Field(default=None, max_length=200)
-
-
-class Approve(BaseModel):
-    note: Optional[str] = Field(default=None, max_length=1000)
-
-
-class RuleReview(BaseModel):
-    status: str
-    note: Optional[str] = Field(default=None, max_length=1000)
-
-
-class EditDraft(BaseModel):
-    title: str = Field(min_length=1, max_length=300)
-    paragraphs: list[str] = Field(min_length=1, max_length=20)
-
-
-class Override(BaseModel):
-    status: str
-    note: str = Field(min_length=1, max_length=1000)
+from .schemas import Approve, CreateCase, CreateDemo, EditDraft, Override, RuleReview, UpdateProfile
+from .views import catalogue_list, find_programme, profile_fields as profile_fields_view
 
 
 def build_router(get_session: Callable[[], Iterator[Session]], programmes: list[Programme],
@@ -85,28 +51,17 @@ def build_router(get_session: Callable[[], Iterator[Session]], programmes: list[
     # ---------------------------------------------------------- catalogue
     @router.get("/catalogue")
     def catalogue() -> list[dict]:
-        return [{
-            "id": p.id, "name": p.name, "funding_type": p.funding_type, "summary_en": p.summary_en,
-            "benefit_en": p.benefit_en, "availability": p.availability,
-            "verification_state": p.verification_state, "review_status": p.review_status,
-            "requirements": len(p.requirements),
-            "validated_requirements": sum(r.review_status == "validated" for r in p.requirements),
-            "sources": [{"url": s.url, "authority": s.authority, "retrieved_at": s.retrieved_at,
-                         "available": s.available} for s in p.sources],
-            "known_limitations": p.known_limitations,
-        } for p in programmes]
+        return catalogue_list(programmes)
 
     @router.get("/catalogue/{programme_id}")
     def programme(programme_id: str) -> dict:
-        for p in programmes:
-            if p.id == programme_id:
-                return p.model_dump(mode="json")
-        raise HTTPException(404, f"programme '{programme_id}' not found")
+        if (p := find_programme(programmes, programme_id)) is None:
+            raise HTTPException(404, f"programme '{programme_id}' not found")
+        return p.model_dump(mode="json")
 
     @router.get("/profile-fields")
     def profile_fields() -> list[dict]:
-        return [{"name": n, "type": t, "min": lo, "max": hi, "description": d, "operators": OPERATORS_BY_TYPE[t]}
-                for n, (t, lo, hi, d) in FIELD_SPECS.items()]
+        return profile_fields_view()
 
     # ---------------------------------------------------------- cases
     @router.post("/cases", status_code=201)

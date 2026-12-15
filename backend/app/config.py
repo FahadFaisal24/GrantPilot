@@ -9,7 +9,11 @@ import os
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from dotenv import load_dotenv
+try:
+    from dotenv import load_dotenv
+except ImportError:  # the in-browser build has no .env and does not ship python-dotenv
+    def load_dotenv(*_args, **_kwargs) -> bool:
+        return False
 
 BACKEND_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BACKEND_DIR / "data"

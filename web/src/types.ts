@@ -57,8 +57,8 @@ export interface ProgrammeRun {
 export interface AssessorRun { provider: string; programmes: ProgrammeRun[]; calls: number; cache_hits: number; total_tokens: number }
 export interface AuditEvent { seq: number; ts: string; actor: string; action: string; detail: Record<string, unknown>; hash: string }
 export interface Audit { chain_valid: boolean; broken_at_seq: number | null; events: AuditEvent[] }
-export interface LlmStatus { provider: string; configured: boolean; primary_model?: string | null; fallback_model?: string | null; plan?: string }
-export interface AppConfig { catalogue_review_enabled: boolean; llm: LlmStatus; public_demo?: boolean; retention_hours?: number | null }
+export interface LlmStatus { provider: string; configured: boolean; primary_model?: string | null; fallback_model?: string | null; plan?: string; mode?: string }
+export interface AppConfig { catalogue_review_enabled: boolean; llm: LlmStatus; public_demo?: boolean; retention_hours?: number | null; static_site?: boolean }
 
 export interface Condition { field: string; operator: string; value_number: number | null; value_text: string | null; value_date: string | null }
 export interface Requirement {

@@ -46,7 +46,10 @@ Source pages are not given to the model at runtime: only curated, verified rule 
   - Never sent: founder personal data (age, unemployment benefits, disability, ACRE history).
 - **Provider:** Groq, United States. Groq's terms state that inputs are not used for training. Founders are told
   before the description is sent ("Send description and assess").
-- **Storage:** local SQLite. A case can be deleted with its audit trail and drafts. In public-demo mode, cases are
+- **Static version (GitHub Pages):** everything runs in the visitor's browser and cases are stored in its own
+  storage (IndexedDB). Nothing is sent to GrantPilot or to an AI provider. The browser downloads Pyodide from the
+  jsDelivr CDN, which sees an ordinary file request.
+- **Storage (server version):** local SQLite. A case can be deleted with its audit trail and drafts. In public-demo mode, cases are
   deleted automatically after 24 h of inactivity, and a banner asks users not to enter real personal data.
 - **Exports:** personal data is left out unless the founder opts in.
 - **Logs:** the LLM call log holds metadata only (purpose, model, tokens, latency), never prompt or response text.
